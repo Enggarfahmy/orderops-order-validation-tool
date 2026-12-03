@@ -6,6 +6,10 @@ Built with **Python · Streamlit · pandas · DuckDB (SQL) · openpyxl**, with a
 
 **Live Demo: [orderops-tool.streamlit.app](https://orderops-tool.streamlit.app/)** — open it and click **Try with sample data + payments** to see the full audit instantly, no files needed.
 
+![OrderOps validation dashboard](docs/dashboard.png)
+
+*Validation dashboard on the sample data: 1,000 orders audited, 194 flagged (19.4%), with the full per-rule breakdown.*
+
 ## The Problem
 
 Online sellers export hundreds or thousands of orders into spreadsheets. Hidden inside those files are errors that quietly leak money:
@@ -43,6 +47,10 @@ The bundled sample (1,000 orders + 920 payments, generated with seed 42) was aud
 | Orphan payments (money in, no order) | 15 payments · Rp2,903,000 |
 
 Issues found per rule — exactly the planted targets: R01 ×25 · R02 ×40 · R03 ×15 · R04 ×12 · R05 ×15 · R06 ×20 · R07 ×25 · R08 ×20 · R09 ×12 · R10 ×10.
+
+![Payment reconciliation results](docs/reconciliation.png)
+
+*Payment reconciliation: 748 matched, 20 amount mismatches, 30 paid-but-unrecorded orders, 15 orphan payments — each with its Rupiah total.*
 
 ## Validation Rules
 
