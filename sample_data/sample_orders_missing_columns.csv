@@ -1,0 +1,6 @@
+order_id,order_date,customer_name,customer_phone,customer_email,product_name,quantity,unit_price,discount_amount,total_amount,channel,order_status
+ORD-2001,2026-11-10,Andi Setiawan,081211112222,andi@example.id,Headset Bluetooth TWS,1,210000,10000,215000,Tokopedia,completed
+ORD-2002,2026-11-10,Rina Sari,085622223333,rina@example.id,Powerbank 10000mAh,2,160000,20000,318000,Shopee,shipped
+ORD-2003,2026-11-11,Eko Prasetyo,081333334444,,Kabel USB-C Braided,3,45000,0,150000,Lazada,completed
+ORD-2004,2026-11-11,Maya Putri,087744445555,maya@example.id,Stand Laptop Aluminium,1,185000,15000,190000,TikTok Shop,processing
+ORD-2005,2026-11-12,Yusuf Hidayat,082255556666,yusuf@example.id,Webcam Full HD 1080p,1,390000,30000,382000,Tokopedia,pending

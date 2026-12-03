@@ -1,0 +1,16 @@
+order_id,order_date,customer_name,customer_phone,customer_email,product_name,quantity,unit_price,discount_amount,shipping_cost,total_amount,channel,order_status,payment_status
+ORD-3001,12/01/2025,Budi Santoso,+62 812-3456-7890,budi@example.id,Kopi Arabika Gayo 250g,2,100000,10000,15000,205000,tokopedia,delivered,paid
+ORD-3002,12 Jan 2025,Siti Rahmawati,085711223344,,Teh Hijau Matcha Premium,1,150000,0,18000,168000,shopee,delivered,cod_pending
+ORD-3003,"Jan 12, 2025",Agus Wijaya,6281398765432,agus@example.id,Tumbler Stainless 500ml,1,120000,0,15000,135000,whatsapp,pending,unpaid
+ORD-3001,15-01-2025,Budi Santoso,081234567890,budi@example.id,Kopi Arabika Gayo 250g,1,100000,0,15000,115000,tokopedia,shipped,paid
+ORD-3004,2025-01-16,Rizky Pratama,087855667788,rizky@example.id,Mouse Wireless Ergonomis,2,150000,20000,18000,310000,tokopedia,delivered,paid
+ORD-3005,2025-01-17,Dewi Lestari,082144556677,dewi@example.id,Kemeja Batik Pekalongan,1.5,100000,0,15000,165000,offline,confirmed,paid
+ORD-3006,2025-01-18,Nadia Kusuma,085233445566,nadia@example.id,Tas Ransel Kanvas,1,200000,250000,15000,-35000,shopee,confirmed,paid
+ORD-3007,2099-05-01,Hendro Gunawan,081566778899,hendro@example.id,Keyboard Mechanical 75%,1,650000,50000,30000,630000,tokopedia,shipped,paid
+ORD-3008,31/02/2025,Putri Maharani,089612341234,putri@example.id,Skincare Serum Vitamin C,2,115000,10000,14000,234000,tiktok_shop,delivered,paid
+ORD-3009,2025-01-19,Fajar Nugroho,021-5551234,fajar@example.id,Sepatu Lari Ringan,1,480000,40000,28000,468000,shopee,delivered,paid
+ORD-3010,2025-01-20,Dimas Saputra,081122334455,not-an-email,Lampu Meja LED Belajar,1,140000,10000,20000,150000,tokopedia,confirmed,paid
+ORD-3011,2025-01-21,Lina Marlina,083877889900,lina@example.id,Botol Minum Kaca 1L,4,55000,0,16000,236000,shopee,cancelled,paid
+ORD-3012,2025-01-22,Eko Prasetyo,,eko@example.id,Webcam Full HD 1080p,1,390000,30000,20000,380000,tokopedia,delivered,paid
+ORD-3013,2025-01-23,Sari Dewi,081712345678,sari@example.id,Stand Laptop Aluminium,1,185000,15000,20000,190000,Tokopedia,delivered,paid
+ORD-3014,12/01/2025,Budi Santoso,081234567890,budi@example.id,Kopi Arabika Gayo 250g,2,100000,10000,15000,205000,tokopedia,delivered,paid

@@ -1,0 +1,1001 @@
+order_id,order_date,customer_name,customer_phone,customer_email,product_name,quantity,unit_price,discount_amount,shipping_cost,total_amount,channel,order_status,payment_status
+ORD-10341,22 Nov 2026,Irfan Marlina,+6287858743159,irfan.marlina341@mail.id,Madu Hutan Sumbawa 500ml,1,164000,0,12000,176000,tiktok_shop,shipped,paid
+ORD-10271,2026-09-27,Sri Saputra,085341474764,sri.saputra271@gmail.com,Charger GaN 65W Fast,2,260000,0,9000,529000,tiktok_shop,delivered,paid
+ORD-10306,2026-10-11,Dimas Lestari,+6287747135338,dimas.lestari306@example.id,Sarung Tenun Samarinda,1,185000,0,18000,203000,tokopedia,delivered,paid
+ORD-10781,2026-09-02,Rani Nugroho,081296585062,rani.nugroho781@mail.id,Teh Hijau Matcha Premium,3,120000,0,12000,372000,tokopedia,shipped,paid
+ORD-10392,2026-09-07,Joko Nugroho,085269895766,joko.nugroho392@yahoo.co.id,Keyboard Mechanical 75%,1,650000,0,0,650000,tokopedia,confirmed,paid
+ORD-10062,27-10-2026,Sri Setiawan,0815-1387-4790,sri.setiawan62@yahoo.co.id,Mukena Katun Rayon,1,196000,19000,0,195000,tokopedia,delivered,paid
+ORD-10957,2026-11-29,Angga Kusuma,081322152370,,Rak Buku Kayu Minimalis,1,340000,0,12000,352000,tiktok_shop,delivered,paid
+ORD-10672,2026-09-01,Reza Santoso,085350043946,reza.santoso672@yahoo.co.id,Keripik Pisang Lampung 500g,1,48000,0,25000,73000,tokopedia,delivered,paid
+ORD-10024,07 Sep 2026,Arief Rahmawati,083815917225,arief.rahmawati24@example.id,Tas Ransel Kanvas,2,320000,64000,25000,601000,tokopedia,delivered,paid
+ORD-10109,30 Feb 2026,Agus Putra,081263211150,agus.putra109@gmail.com,Headset Bluetooth ANC,1,390000,0,9000,399000,whatsapp,shipped,paid
+ORD-10143,2026-09-14,Reza Wicaksono,082242542167,,Skincare Serum Vitamin C,2,116000,0,9000,241000,tokopedia,delivered,unpaid
+ORD-10735,2026-09-11,Rahmat Purba,0811-2752-1857,rahmat.purba735@example.id,Tas Ransel Kanvas,1,320000,0,18000,338000,shopee,confirmed,paid
+ORD-10181,13 Okt 2026,Lestari Permata,0877-9738-0687,lestari.permata181@example.id,Powerbank 10000mAh Slim,3,210000,0,30000,,shopee,pending,unpaid
+ORD-10313,2026-09-10,Nadia Marlina,082130164926,nadia.marlina313@gmail.com,Rak Buku Kayu Minimalis,1,340000,0,9000,349000,tokopedia,delivered,paid
+ORD-10274,2026-10-29,Fajar Purba,089566604960,fajar.purba274@gmail.com,Mouse Wireless Ergonomis,2,150000,0,12000,312000,shopee,pending,unpaid
+ORD-10382,2026-09-18,Kartika Hidayat,081952613620,kartika.hidayat382@gmail.com,Tas Ransel Kanvas,1,320000,0,0,320000,tiktok_shop,delivered,cod_pending
+ORD-10853,15-10-2026,Citra Ananda,+6285772555645,citra.ananda853@mail.id,Keyboard Mechanical 75%,2,650000,0,25000,1325000,tokopedia,pending,unpaid
+ORD-10673,20/09/2026,Joko Hakim,089510927505,joko.hakim673@yahoo.co.id,Sarung Tenun Samarinda,1,185000,0,22000,207000,tokopedia,delivered,paid
+ORD-10020,2026-09-06,Reza Firmansyah,087798231132,reza.firmansyah20@example.id,Keyboard Mechanical 75%,2,650000,0,15000,1315000,shopee,delivered,paid
+ORD-10275,12/11/2026,Siti Ramadhan,081992050405,siti.ramadhan275@gmail.com,Rak Buku Kayu Minimalis,3,340000,153000,12000,879000,tokopedia,delivered,paid
+ORD-10597,25/10/2026,Lestari Santoso,087764888712,lestari.santoso597@example.id,Keripik Pisang Lampung 500g,1,48000,2000,15000,61000,shopee,delivered,paid
+ORD-10639,21 Nov 2026,Gita Ananda,0857-1614-1035,gita.ananda639@mail.id,Skincare Serum Vitamin C,2,116000,11000,9000,230000,tokopedia,pending,unpaid
+ORD-10349,2026-10-05,Sri Yulianto,089535204672,sri.yulianto349@outlook.com,Kopi Arabika Gayo 250g,1,86000,0,18000,104000,shopee,shipped,paid
+ORD-10167,2026-11-22,Wahyu Setiawan,,wahyu.setiawan167@yahoo.co.id,Set Alat Masak Silikon,1,158000,0,35000,193000,offline,cancelled,unpaid
+ORD-10526,2026-09-04,Fitri Hakim,085860138147,,Lampu Meja LED Belajar,1,140000,0,30000,170000,whatsapp,shipped,paid
+ORD-10138,2026-11-20,Tari Yulianto,+6285829834119,tari.yulianto138@outlook.com,Mukena Katun Rayon,1,196000,0,30000,226000,shopee,cancelled,paid
+ORD-10565,2026-10-11,Intan Mahendra,0813-2538-7340,intan.mahendra565@example.id,Mouse Wireless Ergonomis,1,150000,0,12000,162000,shopee,delivered,paid
+ORD-10014,2026-09-05,Hadi Cahyono,089641944441,hadi.cahyono14@outlook.com,Mouse Wireless Ergonomis,2,150000,30000,30000,300000,shopee,delivered,paid
+ORD-10276,2026-10-27,Ahmad Cahyono,083897909064,ahmad.cahyono276@outlook.com,Sandal Kulit Pria,2,224000,67000,15000,396000,offline,shipped,paid
+ORD-10302,2026-11-22,Indah Adiputra,081726540343,indah.adiputra302@mail.id,Bantal Leher Memory Foam,1,92000,0,18000,110000,shopee,confirmed,paid
+ORD-10038,20 Sep 2026,Dian Purba,081738716269,dian.purba38@outlook.com,Jaket Parasut Windbreaker,1,278000,0,25000,278000,tokopedia,confirmed,paid
+ORD-10136,2026-11-05,Bambang Permana,081234567,bambang.permana136@example.id,Charger GaN 65W Fast,1,260000,26000,35000,269000,tokopedia,shipped,paid
+ORD-10033,2026-10-31,Wahyu Kartono,081348089166,wahyu.kartono33@example.id,Tumbler Stainless 500ml,2,96000,0,18000,210000,shopee,delivered,paid
+ORD-10430,2026-10-01,Tari Wicaksono,082179786819,tari.wicaksono430@yahoo.co.id,Lampu Meja LED Belajar,1,140000,21000,0,119000,whatsapp,delivered,paid
+ORD-10760,2026-11-28,Fajar Setiawan,+6282132955139,fajar.setiawan760@example.id,Mukena Katun Rayon,2,196000,58000,0,334000,shopee,delivered,paid
+ORD-10259,16-11-2026,Irfan Permana,081713416548,,Sepatu Lari Ringan,3,480000,72000,25000,1393000,tiktok_shop,shipped,paid
+ORD-10065,2026-11-15,Rani Setiawan,081769934576,rani.setiawan65@outlook.com,Sandal Kulit Pria,1,224000,11000,22000,245000,whatsapp,cancelled,failed
+ORD-10008,03/11/2026,Arief Budiman,081530514014,arief.budiman8@mail.id,Powerbank 10000mAh Slim,1,210000,10000,30000,230000,tokopedia,cancelled,failed
+ORD-10903,2026-11-21,Adi Subekti,082237183114,adi.subekti903@gmail.com,Lampu Meja LED Belajar,1,140000,0,35000,175000,offline,confirmed,paid
+ORD-10470,2026-09-11,Nurul Ramadhan,081378690958,nurul.ramadhan470@outlook.com,Powerbank 10000mAh Slim,1,210000,0,22000,232000,tokopedia,shipped,paid
+ORD-10429,2026-09-06,Ayu Susanto,085767953319,ayu.susanto429@example.id,Lampu Meja LED Belajar,1,140000,0,18000,158000,tiktok_shop,delivered,paid
+ORD-10846,2026-09-18,Budi Subekti,089511318177,budi.subekti846@mail.id,Tumbler Stainless 500ml,4,96000,0,18000,402000,tiktok_shop,delivered,paid
+ORD-10071,25-11-2026,Adi Santoso,085283363160,adi.santoso71@example.id,Charger GaN 65W Fast,1,260000,13000,18000,240000,tokopedia,delivered,paid
+ORD-10168,2026-09-10,Sari Budiman,,sari.budiman168@gmail.com,Mukena Katun Rayon,1,196000,0,35000,231000,tokopedia,delivered,paid
+ORD-10536,2026-11-28,Siti Puspita,085221762188,siti.puspita536@gmail.com,Kopi Arabika Gayo 250g,2,86000,0,0,172000,shopee,shipped,paid
+ORD-10616,2026-10-12,Gita Utama,082193842238,gita.utama616@mail.id,Kemeja Batik Pekalongan,1,246000,0,22000,268000,shopee,delivered,paid
+ORD-10001,2026-11-21,Bagus Ananda,083842868828,bagus.ananda1@outlook.com,Tumbler Stainless 500ml,2,96000,0,0,192000,shopee,delivered,paid
+ORD-10729,2026-11-21,Fitri Yulianto,+6281521760181,fitri.yulianto729@gmail.com,Powerbank 10000mAh Slim,3,210000,0,30000,660000,tiktok_shop,shipped,paid
+ORD-10564,30/11/2026,Rani Ramadhan,081381611045,rani.ramadhan564@gmail.com,Sarung Tenun Samarinda,3,185000,0,22000,577000,tokopedia,delivered,paid
+ORD-10770,2026-11-11,Bayu Firmansyah,0838-2914-5387,bayu.firmansyah770@outlook.com,Tumbler Stainless 500ml,1,96000,0,30000,126000,offline,delivered,paid
+ORD-10523,11/11/2026,Sari Ramadhan,081235356407,sari.ramadhan523@gmail.com,Sarung Tenun Samarinda,1,185000,27000,30000,188000,tokopedia,returned,refunded
+ORD-10858,2026-11-25,Sari Budiman,+6281335895959,sari.budiman858@example.id,Tumbler Stainless 500ml,1,96000,0,18000,114000,tokopedia,shipped,paid
+ORD-10896,2026-09-04,Lestari Saputra,+6281249320837,lestari.saputra896@gmail.com,Headset Bluetooth ANC,1,390000,39000,30000,381000,tokopedia,delivered,paid
+ORD-10768,2026-11-27,Bayu Santoso,0817-8022-0858,bayu.santoso768@yahoo.co.id,Botol Minum Kaca 1L,1,56000,0,18000,74000,shopee,delivered,paid
+ORD-10624,11/09/2026,Kartika Santoso,+6285232033022,kartika.santoso624@yahoo.co.id,Powerbank 10000mAh Slim,1,210000,0,30000,240000,offline,delivered,paid
+ORD-10001,2026-11-21,Bagus Ananda,083842868828,bagus.ananda1@outlook.com,Tumbler Stainless 500ml,2,96000,0,0,192000,shopee,delivered,paid
+ORD-10812,2026-11-12,Nadia Wibowo,+6287782338977,nadia.wibowo812@outlook.com,Teh Hijau Matcha Premium,2,120000,36000,35000,239000,tokopedia,delivered,paid
+ORD-10683,2026-11-14,Intan Firmansyah,081527513454,intan.firmansyah683@gmail.com,Charger GaN 65W Fast,4,260000,156000,15000,899000,shopee,delivered,paid
+ORD-10494,2026-10-10,Taufik Purba,089524681002,taufik.purba494@outlook.com,Rak Buku Kayu Minimalis,1,340000,17000,30000,353000,tokopedia,delivered,paid
+ORD-10745,2026-09-30,Putri Cahyono,085848066060,putri.cahyono745@gmail.com,Bantal Leher Memory Foam,1,92000,9000,9000,92000,tokopedia,shipped,paid
+ORD-10282,2026-09-29,Adi Permata,0857-9504-8563,adi.permata282@outlook.com,Headset Bluetooth ANC,2,390000,0,12000,792000,tokopedia,confirmed,paid
+ORD-10439,2026-10-20,Ayu Prasetyo,6289521390049,ayu.prasetyo439@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,0,15000,165000,tokopedia,delivered,paid
+ORD-10316,2026-11-14,Yudi Kurniawan,089645503367,yudi.kurniawan316@mail.id,Powerbank 10000mAh Slim,2,210000,0,25000,445000,tokopedia,delivered,paid
+ORD-10307,2026-09-11,Fajar Halim,+6282145330756,fajar.halim307@gmail.com,Kopi Arabika Gayo 250g,3,86000,38000,0,220000,tiktok_shop,shipped,paid
+ORD-10727,2026-11-13,Adi Pratama,085712173155,adi.pratama727@gmail.com,Mukena Katun Rayon,1,196000,9000,25000,212000,tokopedia,delivered,paid
+ORD-10351,2026-10-05,Yudi Puspita,081382905989,yudi.puspita351@example.id,Keripik Pisang Lampung 500g,2,48000,0,15000,111000,tokopedia,cancelled,failed
+ORD-10687,2026-10-22,Ratna Marlina,082134704966,ratna.marlina687@outlook.com,Mukena Katun Rayon,1,196000,19000,30000,207000,tokopedia,shipped,paid
+ORD-10883,2026-10-06,Wahyu Kurniawan,083877318657,wahyu.kurniawan883@yahoo.co.id,Rak Buku Kayu Minimalis,1,340000,0,25000,365000,shopee,confirmed,paid
+ORD-10113,2027-03-10,Nadia Siregar,6281162405812,nadia.siregar113@mail.id,Headset Bluetooth ANC,1,390000,0,22000,412000,tiktok_shop,delivered,paid
+ORD-10635,2026-10-19,Bagus Marlina,081355922853,bagus.marlina635@mail.id,Rak Buku Kayu Minimalis,2,340000,0,0,680000,shopee,cancelled,unpaid
+ORD-10035,2026-09-14,Yudi Rahmawati,+6282233607110,yudi.rahmawati35@mail.id,Teh Hijau Matcha Premium,2,120000,0,30000,270000,shopee,delivered,paid
+ORD-10630,29/10/2026,Siti Hidayat,083843207452,,Tas Ransel Kanvas,1,320000,0,25000,345000,tokopedia,shipped,paid
+ORD-10865,2026-09-05,Gita Gunawan,085711060092,gita.gunawan865@example.id,Sambal Roa Manado 200g,3,62000,0,22000,208000,shopee,delivered,paid
+ORD-10363,2026-11-12,Rina Kurniawan,+6287724161873,rina.kurniawan363@mail.id,Mukena Katun Rayon,2,196000,0,12000,404000,tiktok_shop,delivered,paid
+ORD-10204,2026-09-30,Kartika Firmansyah,081510145801,kartika.firmansyah204@outlook.com,Skincare Serum Vitamin C,1,116000,5000,0,111000,shopee,delivered,paid
+ORD-10262,2026-10-31,Andi Wicaksono,6281373380252,andi.wicaksono262@mail.id,Blender Mini Portable USB,1,175000,0,12000,187000,shopee,delivered,paid
+ORD-10514,2026-11-06,Taufik Halim,087752869025,,Mouse Wireless Ergonomis,1,150000,22000,22000,150000,tiktok_shop,delivered,paid
+ORD-10810,2026-10-23,Rizky Pratama,089549468472,rizky.pratama810@gmail.com,Botol Minum Kaca 1L,3,56000,16000,0,152000,shopee,delivered,paid
+ORD-10785,31/10/2026,Gita Lestari,6282224150817,gita.lestari785@mail.id,Sandal Kulit Pria,4,224000,0,0,896000,tokopedia,delivered,paid
+ORD-10385,21/09/2026,Dedi Lestari,+6281264839908,dedi.lestari385@example.id,Madu Hutan Sumbawa 500ml,1,164000,24000,15000,155000,tiktok_shop,delivered,paid
+ORD-10201,16/10/2026,Angga Susanto,0858-3923-6638,angga.susanto201@mail.id,Sepatu Lari Ringan,1,480000,0,22000,502000,tokopedia,delivered,paid
+ORD-10114,2027-04-05,Ayu Wicaksono,085327905932,ayu.wicaksono114@yahoo.co.id,Sandal Kulit Pria,2,224000,67000,30000,411000,tokopedia,confirmed,paid
+ORD-10415,2026-09-13,Lestari Kurniawan,085264464708,lestari.kurniawan415@outlook.com,Sandal Kulit Pria,2,224000,0,30000,478000,tiktok_shop,delivered,paid
+ORD-10886,2026-10-03,Irfan Anggraini,081394742934,,Tumbler Stainless 500ml,1,96000,9000,22000,109000,shopee,confirmed,paid
+ORD-10623,2026-11-02,Angga Kusuma,0812-9514-3291,,Mouse Wireless Ergonomis,1,150000,15000,35000,170000,whatsapp,pending,unpaid
+ORD-10765,2026-09-03,Bayu Putra,0822-9849-8728,bayu.putra765@gmail.com,Skincare Serum Vitamin C,2,116000,34000,25000,223000,tokopedia,confirmed,paid
+ORD-10031,2026-10-11,Sari Hakim,085278064830,sari.hakim31@mail.id,Mukena Katun Rayon,1,196000,0,15000,211000,tokopedia,cancelled,unpaid
+ORD-10352,05 Sep 2026,Dedi Santoso,081579946108,dedi.santoso352@mail.id,Rak Buku Kayu Minimalis,4,340000,0,12000,1372000,tokopedia,delivered,paid
+ORD-10465,19-09-2026,Hendro Nugraha,087832328873,hendro.nugraha465@outlook.com,Botol Minum Kaca 1L,1,56000,0,12000,68000,shopee,delivered,paid
+ORD-10106,32-11-2026,Fitri Ramadhan,082281673763,,Sarung Tenun Samarinda,3,185000,0,22000,577000,tiktok_shop,shipped,paid
+ORD-10799,2026-11-19,Mega Marlina,6281337320680,mega.marlina799@outlook.com,Skincare Serum Vitamin C,1,116000,11000,15000,120000,shopee,shipped,paid
+ORD-10715,2026-09-13,Adi Hidayat,6285283435357,adi.hidayat715@gmail.com,Sarung Tenun Samarinda,1,185000,0,12000,197000,offline,delivered,paid
+ORD-10695,2026-09-02,Ayu Susanto,085321403835,ayu.susanto695@outlook.com,Jaket Parasut Windbreaker,2,278000,0,22000,578000,tokopedia,delivered,paid
+ORD-10368,2026-10-12,Maya Kurniawan,+6289587340611,maya.kurniawan368@example.id,Teh Hijau Matcha Premium,2,120000,24000,25000,241000,shopee,delivered,paid
+ORD-10360,2026-09-05,Dedi Gunawan,089535718350,dedi.gunawan360@mail.id,Rak Buku Kayu Minimalis,1,340000,34000,18000,324000,shopee,delivered,paid
+ORD-10495,04/10/2026,Mega Wicaksono,085892804241,mega.wicaksono495@example.id,Lampu Meja LED Belajar,1,140000,14000,0,126000,shopee,delivered,paid
+ORD-10547,2026-09-26,Lestari Putra,+6281142925764,lestari.putra547@example.id,Blender Mini Portable USB,1,175000,0,22000,197000,tiktok_shop,delivered,paid
+ORD-10281,2026-10-29,Hadi Pratama,+6281239919562,hadi.pratama281@outlook.com,Powerbank 10000mAh Slim,1,210000,31000,22000,201000,tiktok_shop,delivered,paid
+ORD-10646,02/09/2026,Nurul Santoso,+6285329421410,nurul.santoso646@yahoo.co.id,Sarung Tenun Samarinda,2,185000,0,18000,388000,shopee,shipped,paid
+ORD-10509,11 Okt 2026,Nurul Rahmawati,0895-4306-4092,,Mouse Wireless Ergonomis,1,150000,22000,22000,150000,whatsapp,delivered,paid
+ORD-10010,2026-09-14,Rina Nugroho,089691734598,rina.nugroho10@yahoo.co.id,Bantal Leher Memory Foam,4,92000,36000,0,332000,tokopedia,delivered,paid
+ORD-10723,2026-10-04,Citra Budiman,081367516899,citra.budiman723@yahoo.co.id,Keyboard Mechanical 75%,1,650000,32000,30000,648000,tokopedia,shipped,paid
+ORD-10699,09-10-2026,Reza Nugraha,085723948250,reza.nugraha699@example.id,Sepatu Lari Ringan,2,480000,144000,9000,825000,tiktok_shop,confirmed,paid
+ORD-10448,2026-09-23,Budi Anggraini,081296551756,budi.anggraini448@example.id,Lampu Meja LED Belajar,2,140000,14000,0,266000,shopee,delivered,paid
+ORD-10789,2026-09-18,Angga Ramadhan,087793949256,angga.ramadhan789@gmail.com,Mouse Wireless Ergonomis,2,150000,0,9000,309000,shopee,delivered,paid
+ORD-10030,2026-11-30,Kartika Adiputra,089682269803,,Set Alat Masak Silikon,2,158000,0,25000,341000,shopee,shipped,paid
+ORD-10169,2026-11-18,Maya Setiawan,081110887495,maya.setiawan169@gmail.com,,2,175000,35000,18000,333000,shopee,confirmed,paid
+ORD-10310,2026-09-29,Wulan Setiawan,082218437082,wulan.setiawan310@yahoo.co.id,Blender Mini Portable USB,3,175000,0,25000,550000,tokopedia,delivered,paid
+ORD-10538,2026-09-03,Lestari Wicaksono,082237023185,lestari.wicaksono538@mail.id,Teh Hijau Matcha Premium,1,120000,0,25000,145000,offline,confirmed,paid
+ORD-10721,2026-09-19,Rina Laksana,085386263395,rina.laksana721@mail.id,Teh Hijau Matcha Premium,3,120000,0,25000,385000,offline,delivered,paid
+ORD-10824,2026-11-30,Bagus Ramadhan,087776203639,,Sepatu Lari Ringan,2,480000,0,22000,982000,tiktok_shop,confirmed,paid
+ORD-10739,2026-11-18,Ratna Susanto,081131258513,ratna.susanto739@gmail.com,Keyboard Mechanical 75%,2,650000,130000,0,1170000,tokopedia,confirmed,paid
+ORD-10674,2026-09-14,Lestari Ramadhan,081928773624,lestari.ramadhan674@example.id,Mukena Katun Rayon,1,196000,0,18000,214000,shopee,delivered,paid
+ORD-10003,2026-10-14,Ayu Firmansyah,085822981052,ayu.firmansyah3@example.id,Teh Hijau Matcha Premium,2,120000,24000,9000,225000,offline,delivered,paid
+ORD-10013,2026-11-06,Lestari Hakim,082240158366,lestari.hakim13@outlook.com,Skincare Serum Vitamin C,2,116000,0,9000,241000,tiktok_shop,delivered,paid
+ORD-10249,2026-11-08,Hendro Putra,083861411224,hendro.putra249@mail.id,Teh Hijau Matcha Premium,1,120000,6000,12000,126000,tokopedia,shipped,paid
+ORD-10741,2026-11-03,Kartika Siregar,085835911301,kartika.siregar741@example.id,Keripik Pisang Lampung 500g,1,48000,4000,18000,62000,shopee,delivered,paid
+ORD-10402,2026-11-12,Tari Permana,081137952515,tari.permana402@example.id,Tumbler Stainless 500ml,4,96000,0,0,384000,shopee,delivered,paid
+ORD-10289,2026-09-14,Agus Purba,081717122263,agus.purba289@yahoo.co.id,Botol Minum Kaca 1L,2,56000,0,0,112000,tiktok_shop,delivered,paid
+ORD-10956,2026-10-27,Indah Kartono,081953320084,indah.kartono956@example.id,Blender Mini Portable USB,2,175000,35000,18000,333000,tiktok_shop,delivered,paid
+ORD-10777,2026-11-20,Galih Adiputra,089593706754,galih.adiputra777@gmail.com,Mouse Wireless Ergonomis,2,150000,0,35000,335000,shopee,delivered,paid
+ORD-10197,2026-09-27,Wahyu Wicaksono,085791907952,wahyu.wicaksono197@yahoo.co.id,Keyboard Mechanical 75%,2,650000,0,22000,1322000,tokopedia,shipped,paid
+ORD-10736,2026-10-19,Yudi Mahendra,081246905154,yudi.mahendra736@gmail.com,Sambal Roa Manado 200g,4,62000,0,9000,257000,tokopedia,shipped,paid
+ORD-10441,2026-09-20,Wahyu Wicaksono,082219668169,wahyu.wicaksono441@gmail.com,Sarung Tenun Samarinda,3,185000,55000,0,500000,shopee,shipped,paid
+ORD-10011,2026-10-17,Galih Maharani,6281242329237,,Tumbler Stainless 500ml,2,96000,0,35000,227000,tiktok_shop,delivered,paid
+ORD-10142,2026-09-19,Fitri Anggraini,085220607151,fitri.anggraini142@example.id,Set Alat Masak Silikon,1,158000,0,35000,193000,shopee,cancelled,paid
+ORD-10225,2026-11-10,Dimas Gunawan,+6287823677772,dimas.gunawan225@gmail.com,Teh Hijau Matcha Premium,3,120000,0,12000,372000,shopee,delivered,paid
+ORD-10692,2026-10-18,Bayu Saputra,081376566782,bayu.saputra692@yahoo.co.id,Keyboard Mechanical 75%,2,650000,195000,12000,1117000,tiktok_shop,delivered,paid
+ORD-10256,2026-09-02,Dian Mahendra,085296267144,,Headset Bluetooth ANC,1,390000,0,30000,420000,shopee,delivered,paid
+ORD-10714,14-10-2026,Fitri Pratama,6287715370440,fitri.pratama714@mail.id,Skincare Serum Vitamin C,1,116000,11000,9000,114000,offline,shipped,paid
+ORD-10376,2026-11-24,Nanda Anggraini,083832859916,nanda.anggraini376@outlook.com,Sepatu Lari Ringan,1,480000,72000,0,408000,shopee,shipped,paid
+ORD-10166,08 Okt 2026,Bayu Kusuma,,bayu.kusuma166@mail.id,Bantal Leher Memory Foam,2,92000,27000,22000,179000,shopee,confirmed,paid
+ORD-10788,17/10/2026,Yudi Putra,081355729498,yudi.putra788@outlook.com,Sarung Tenun Samarinda,1,185000,0,30000,215000,tokopedia,delivered,paid
+ORD-10640,2026-10-31,Sari Gunawan,085849441620,sari.gunawan640@outlook.com,Charger GaN 65W Fast,2,260000,78000,35000,477000,shopee,delivered,paid
+ORD-10690,08 Okt 2026,Gita Budiman,081157712141,,Tas Ransel Kanvas,1,320000,0,35000,355000,tiktok_shop,confirmed,paid
+ORD-10269,2026-09-20,Dewi Adiputra,085266488410,dewi.adiputra269@example.id,Powerbank 10000mAh Slim,2,210000,0,25000,445000,whatsapp,delivered,paid
+ORD-10018,2026-10-29,Fitri Rahmawati,089530776478,fitri.rahmawati18@gmail.com,Charger GaN 65W Fast,2,260000,0,22000,542000,shopee,shipped,paid
+ORD-10237,2026-10-01,Hendro Permana,6281995387542,hendro.permana237@example.id,Jaket Parasut Windbreaker,1,278000,0,15000,293000,tiktok_shop,delivered,paid
+ORD-10374,2026-09-30,Dedi Pratama,081721517819,dedi.pratama374@outlook.com,Mouse Wireless Ergonomis,3,150000,0,0,450000,tokopedia,confirmed,paid
+ORD-10133,2026-11-23,Siti Saputra,+447911123456,siti.saputra133@yahoo.co.id,Sepatu Lari Ringan,2,480000,48000,22000,934000,shopee,delivered,paid
+ORD-10483,2026-09-06,Angga Nugroho,+6281122952493,,Keyboard Mechanical 75%,2,650000,0,12000,1312000,tiktok_shop,delivered,paid
+ORD-10332,2026-09-06,Maya Pratama,6285376080806,,Charger GaN 65W Fast,3,260000,39000,12000,753000,offline,pending,unpaid
+ORD-10805,2026-11-17,Adi Hakim,085286294869,adi.hakim805@yahoo.co.id,Jaket Parasut Windbreaker,1,278000,13000,0,265000,tokopedia,cancelled,failed
+ORD-10217,2026-09-29,Nanda Anggraini,6285819251149,,Sandal Kulit Pria,3,224000,0,9000,681000,tokopedia,delivered,paid
+ORD-10258,06/10/2026,Rina Permana,083845050544,,Sambal Roa Manado 200g,1,62000,0,35000,97000,tiktok_shop,delivered,cod_pending
+ORD-10665,20-09-2026,Sari Halim,081760841764,sari.halim665@example.id,Mukena Katun Rayon,2,196000,58000,25000,359000,tiktok_shop,delivered,paid
+ORD-10028,04/09/2026,Sari Kusuma,085854058573,sari.kusuma28@example.id,Headset Bluetooth ANC,2,390000,39000,35000,776000,shopee,delivered,paid
+ORD-10798,2026-09-29,Lestari Nugroho,085784008439,lestari.nugroho798@outlook.com,Sepatu Lari Ringan,1,480000,48000,35000,467000,shopee,delivered,paid
+ORD-10250,2026-10-21,Hadi Maharani,6281273782705,,Kopi Arabika Gayo 250g,1,86000,0,18000,104000,shopee,delivered,paid
+ORD-10372,2026-11-11,Dedi Setiawan,085897543303,dedi.setiawan372@outlook.com,Skincare Serum Vitamin C,1,116000,0,25000,141000,shopee,pending,unpaid
+ORD-10546,2026-11-20,Bagus Laksana,+6285731076551,bagus.laksana546@outlook.com,Sarung Tenun Samarinda,2,185000,0,12000,382000,tiktok_shop,delivered,paid
+ORD-10242,2026-09-20,Andi Pratama,081167392300,andi.pratama242@outlook.com,Sarung Tenun Samarinda,1,185000,0,15000,200000,shopee,delivered,paid
+ORD-10912,2026-10-24,Yudi Marlina,082245279856,,Botol Minum Kaca 1L,1,56000,0,22000,78000,tiktok_shop,confirmed,paid
+ORD-10737,2026-10-07,Eka Kurniawan,081320385959,eka.kurniawan737@yahoo.co.id,Keripik Pisang Lampung 500g,1,48000,0,25000,73000,shopee,cancelled,unpaid
+ORD-10969,04/10/2026,Citra Wicaksono,083815134794,citra.wicaksono29@example.id,Madu Hutan Sumbawa 500ml,2,164000,32000,9000,305000,tokopedia,shipped,paid
+ORD-10771,2026-10-20,Kartika Puspita,6281545065845,kartika.puspita771@yahoo.co.id,Charger GaN 65W Fast,1,260000,0,12000,272000,tiktok_shop,delivered,paid
+ORD-10717,2026-10-17,Fitri Puspita,6287793172511,fitri.puspita717@example.id,Blender Mini Portable USB,3,175000,0,22000,547000,shopee,delivered,paid
+ORD-10312,2026-09-10,Nanda Mahendra,085839917031,nanda.mahendra312@example.id,Sarung Tenun Samarinda,2,185000,37000,0,333000,tokopedia,delivered,paid
+ORD-10141,07/10/2026,Taufik Laksana,089552552488,taufik.laksana141@example.id,Botol Minum Kaca 1L,1,56000,8000,35000,83000,tokopedia,cancelled,paid
+ORD-10486,2026-10-16,Intan Rahmawati,082179021601,intan.rahmawati486@example.id,Kemeja Batik Pekalongan,1,246000,24000,12000,234000,tokopedia,delivered,paid
+ORD-10821,2026-09-19,Ahmad Laksana,087779677116,,Lampu Meja LED Belajar,1,140000,0,12000,152000,shopee,delivered,paid
+ORD-10662,10 Nov 2026,Joko Cahyono,085395923168,,Sandal Kulit Pria,1,224000,0,18000,242000,shopee,delivered,paid
+ORD-10644,2026-10-04,Bagus Nugraha,081324949509,bagus.nugraha644@yahoo.co.id,Set Alat Masak Silikon,3,158000,47000,22000,449000,shopee,delivered,paid
+ORD-10914,2026-11-30,Dedi Laksana,+6283849566968,dedi.laksana914@mail.id,Keripik Pisang Lampung 500g,1,48000,4000,15000,59000,tiktok_shop,shipped,paid
+ORD-10051,2026-11-15,Wulan Subekti,+6285223492385,wulan.subekti51@example.id,Tas Ransel Kanvas,1,320000,48000,35000,297000,shopee,delivered,paid
+ORD-10407,2026-11-13,Wulan Nugroho,082153067834,wulan.nugroho407@outlook.com,Lampu Meja LED Belajar,2,140000,42000,9000,247000,shopee,delivered,paid
+ORD-10023,18/09/2026,Eka Hakim,081584252420,eka.hakim23@yahoo.co.id,Mukena Katun Rayon,1,196000,29000,18000,185000,tokopedia,delivered,paid
+ORD-10355,14/10/2026,Wulan Budiman,081257716774,wulan.budiman355@gmail.com,Mouse Wireless Ergonomis,1,150000,0,35000,185000,tiktok_shop,confirmed,paid
+ORD-10121,2026-10-02,Bagus Ananda,+62218899001,,Kemeja Batik Pekalongan,1,246000,0,30000,276000,shopee,shipped,paid
+ORD-10825,2026-09-10,Gita Kartono,089655008192,gita.kartono825@outlook.com,Rak Buku Kayu Minimalis,2,340000,102000,22000,600000,whatsapp,delivered,paid
+ORD-10645,2026-09-01,Galih Budiman,0821-6209-6010,galih.budiman645@example.id,Rak Buku Kayu Minimalis,3,340000,0,35000,1055000,tiktok_shop,shipped,paid
+ORD-10888,2026-10-19,Ratna Hakim,081563116625,,Charger GaN 65W Fast,1,260000,0,25000,285000,tokopedia,delivered,paid
+ORD-10056,2026-10-07,Taufik Nugraha,087819553585,,Sambal Roa Manado 200g,2,62000,0,25000,167000,shopee,delivered,paid
+ORD-10048,2026-10-04,Hadi Marlina,083884597009,,Tumbler Stainless 500ml,1,96000,4000,30000,157000,tokopedia,delivered,paid
+ORD-10270,2026-09-16,Fitri Hakim,081576805406,fitri.hakim270@example.id,Blender Mini Portable USB,4,175000,0,25000,725000,shopee,delivered,paid
+ORD-10818,2026-10-14,Rani Wijaya,081516071701,,Jaket Parasut Windbreaker,3,278000,125000,30000,739000,tiktok_shop,delivered,paid
+ORD-10327,25/09/2026,Lina Puspita,081145045256,lina.puspita327@outlook.com,Tumbler Stainless 500ml,1,96000,0,9000,105000,tiktok_shop,cancelled,unpaid
+ORD-10563,2026-09-25,Reza Susanto,081286536905,reza.susanto563@outlook.com,Kopi Arabika Gayo 250g,1,86000,8000,12000,90000,offline,delivered,paid
+ORD-10266,2026-09-22,Angga Anggraini,085249034245,angga.anggraini266@outlook.com,Lampu Meja LED Belajar,1,140000,21000,12000,131000,tokopedia,delivered,cod_pending
+ORD-10239,2026-11-13,Rizky Lestari,081970570772,rizky.lestari239@example.id,Kopi Arabika Gayo 250g,1,86000,0,9000,95000,tokopedia,delivered,cod_pending
+ORD-10444,2026-09-22,Sri Pratama,081968876111,sri.pratama444@yahoo.co.id,Kemeja Batik Pekalongan,2,246000,73000,25000,444000,tiktok_shop,delivered,paid
+ORD-10829,2026-11-07,Sari Kurniawan,6285241124196,sari.kurniawan829@mail.id,Sambal Roa Manado 200g,1,62000,0,35000,97000,tokopedia,delivered,paid
+ORD-10277,06-11-2026,Sri Yulianto,081568095862,sri.yulianto277@example.id,Rak Buku Kayu Minimalis,2,340000,34000,12000,658000,whatsapp,delivered,paid
+ORD-10613,2026-11-25,Wulan Adiputra,083830601948,wulan.adiputra613@gmail.com,Rak Buku Kayu Minimalis,1,340000,17000,0,323000,whatsapp,confirmed,paid
+ORD-10098,2026-09-09,Maya Ramadhan,085246866075,maya.ramadhan98@gmail.com,Botol Minum Kaca 1L,1,56000,-10000,0,66000,tokopedia,pending,unpaid
+ORD-10305,2026-11-19,Angga Kusuma,085375211190,angga.kusuma305@example.id,Mukena Katun Rayon,2,196000,39000,22000,375000,tiktok_shop,cancelled,unpaid
+ORD-10434,2026-09-08,Eka Mahendra,081969132953,,Keyboard Mechanical 75%,2,650000,0,30000,1330000,shopee,delivered,paid
+ORD-10525,05/10/2026,Rahmat Wicaksono,0821-8832-2404,rahmat.wicaksono525@outlook.com,Tas Ransel Kanvas,1,320000,0,15000,335000,tiktok_shop,shipped,paid
+ORD-10572,2026-10-05,Dimas Permana,085338269460,dimas.permana572@gmail.com,Mukena Katun Rayon,1,196000,0,30000,226000,shopee,delivered,paid
+ORD-10297,2026-11-05,Nadia Ramadhan,089515885670,nadia.ramadhan297@example.id,Blender Mini Portable USB,1,175000,0,12000,187000,offline,confirmed,paid
+ORD-10666,2026-10-30,Nadia Nugraha,083867413657,nadia.nugraha666@yahoo.co.id,Botol Minum Kaca 1L,2,56000,0,18000,130000,tokopedia,delivered,paid
+ORD-10515,2026-09-24,Irfan Purba,0822-1278-2955,,Sambal Roa Manado 200g,2,62000,0,9000,133000,offline,delivered,paid
+ORD-10951,2026-11-22,Ayu Wibowo,0815-2576-7007,ayu.wibowo951@outlook.com,Rak Buku Kayu Minimalis,2,340000,68000,25000,637000,tiktok_shop,shipped,paid
+ORD-10221,2026-09-11,Rani Gunawan,089627919925,rani.gunawan221@outlook.com,Charger GaN 65W Fast,1,260000,39000,12000,233000,shopee,delivered,paid
+ORD-10484,2026-10-06,Rani Prasetyo,6285731549640,rani.prasetyo484@outlook.com,Skincare Serum Vitamin C,1,116000,0,9000,125000,tiktok_shop,confirmed,paid
+ORD-10961,2026-10-01,Gita Susanto,0857-2034-0193,gita.susanto961@yahoo.co.id,Bantal Leher Memory Foam,2,92000,0,35000,219000,tiktok_shop,delivered,paid
+ORD-10104,2026-13-45,Hadi Setiawan,0821-4040-6092,hadi.setiawan104@example.id,Kemeja Batik Pekalongan,1,246000,24000,35000,257000,shopee,delivered,paid
+ORD-10959,2026-09-29,Dimas Lestari,+6287896959001,dimas.lestari959@example.id,Skincare Serum Vitamin C,4,116000,46000,30000,448000,whatsapp,delivered,paid
+ORD-10738,2026-11-27,Joko Purba,6285395033882,joko.purba738@yahoo.co.id,Botol Minum Kaca 1L,1,56000,0,0,56000,shopee,delivered,paid
+ORD-10304,2026-10-30,Rizky Utama,081349010740,rizky.utama304@yahoo.co.id,Set Alat Masak Silikon,2,158000,0,22000,338000,shopee,shipped,paid
+ORD-10105,not-a-date,Ratna Purba,081731776452,ratna.purba105@outlook.com,Tas Ransel Kanvas,2,320000,0,25000,665000,tokopedia,shipped,paid
+ORD-10284,2026-11-26,Rani Hakim,087871389561,,Mouse Wireless Ergonomis,4,150000,0,35000,635000,tiktok_shop,delivered,paid
+ORD-10941,26-09-2026,Tari Prasetyo,+6289690656304,tari.prasetyo941@outlook.com,Blender Mini Portable USB,1,175000,17000,22000,180000,tokopedia,shipped,paid
+ORD-10442,2026-11-20,Andi Nugroho,081571228059,andi.nugroho442@gmail.com,Kemeja Batik Pekalongan,1,246000,24000,15000,237000,shopee,delivered,paid
+ORD-10759,07/09/2026,Ahmad Wibowo,083842046782,ahmad.wibowo759@yahoo.co.id,Powerbank 10000mAh Slim,2,210000,21000,25000,424000,tokopedia,delivered,paid
+ORD-10784,12 Okt 2026,Rani Wicaksono,085788449352,rani.wicaksono784@gmail.com,Kopi Arabika Gayo 250g,3,86000,0,15000,273000,shopee,delivered,paid
+ORD-10787,07/10/2026,Dian Kusuma,+6281968258950,dian.kusuma787@yahoo.co.id,Tumbler Stainless 500ml,2,96000,28000,9000,173000,shopee,confirmed,paid
+ORD-10830,2026-10-07,Joko Ramadhan,085343204963,joko.ramadhan830@mail.id,Lampu Meja LED Belajar,2,140000,0,25000,305000,tiktok_shop,confirmed,paid
+ORD-10774,18/11/2026,Galih Maharani,089660078131,galih.maharani774@outlook.com,Botol Minum Kaca 1L,1,56000,2000,12000,66000,tokopedia,delivered,paid
+ORD-10386,2026-10-27,Reza Setiawan,6285371410640,reza.setiawan386@gmail.com,Powerbank 10000mAh Slim,2,210000,21000,22000,421000,tokopedia,pending,unpaid
+ORD-10081,2026-09-19,Ratna Adiputra,0838-2941-9691,ratna.adiputra81@yahoo.co.id,Kemeja Batik Pekalongan,2.5,246000,0,12000,627000,shopee,confirmed,paid
+ORD-10126,2026-09-08,Bagus Subekti,08123,bagus.subekti126@yahoo.co.id,Headset Bluetooth ANC,3,390000,117000,18000,1071000,whatsapp,delivered,paid
+ORD-10457,20 Okt 2026,Sri Permata,089614390822,sri.permata457@outlook.com,Bantal Leher Memory Foam,2,92000,0,9000,193000,tokopedia,delivered,paid
+ORD-10427,2026-10-20,Dimas Ramadhan,081938300713,dimas.ramadhan427@gmail.com,Sambal Roa Manado 200g,1,62000,0,0,62000,shopee,delivered,paid
+ORD-10468,2026-10-31,Fitri Wibowo,+6281785864089,,Lampu Meja LED Belajar,2,140000,42000,30000,268000,whatsapp,delivered,paid
+ORD-10477,2026-09-07,Fajar Pratama,6287795395644,fajar.pratama477@example.id,Botol Minum Kaca 1L,1,56000,0,35000,91000,shopee,shipped,paid
+ORD-10884,2026-10-06,Fajar Santoso,085323038943,fajar.santoso884@example.id,Skincare Serum Vitamin C,1,116000,0,30000,146000,tokopedia,shipped,paid
+ORD-10513,2026-10-12,Lina Ananda,081296083599,lina.ananda513@yahoo.co.id,Kopi Arabika Gayo 250g,1,86000,12000,18000,92000,shopee,delivered,paid
+ORD-10238,2026-09-01,Andi Purba,0878-6632-4902,,Sarung Tenun Samarinda,3,185000,0,35000,590000,tokopedia,confirmed,paid
+ORD-10843,2026-09-17,Wulan Adiputra,+6281979785033,wulan.adiputra843@mail.id,Kemeja Batik Pekalongan,1,246000,12000,30000,264000,shopee,confirmed,paid
+ORD-10116,2027-06-22,Dedi Nugraha,6285716416148,dedi.nugraha116@gmail.com,Headset Bluetooth ANC,1,390000,19000,30000,401000,whatsapp,delivered,paid
+ORD-10383,2026-10-23,Galih Ramadhan,+6283830395330,galih.ramadhan383@yahoo.co.id,Kopi Arabika Gayo 250g,2,86000,17000,18000,173000,tokopedia,shipped,paid
+ORD-10215,13 Nov 2026,Siti Hakim,082278293320,,Kopi Arabika Gayo 250g,1,86000,4000,22000,104000,tokopedia,delivered,paid
+ORD-10418,2026-11-30,Putri Prasetyo,6281547877483,putri.prasetyo418@outlook.com,Keripik Pisang Lampung 500g,2,48000,14000,25000,107000,tokopedia,delivered,paid
+ORD-10591,2026-10-04,Ayu Ananda,081760858151,,Lampu Meja LED Belajar,3,140000,0,30000,450000,shopee,confirmed,paid
+ORD-10779,2026-11-18,Bagus Rahmawati,081795388938,bagus.rahmawati779@yahoo.co.id,Tas Ransel Kanvas,1,320000,48000,35000,307000,shopee,delivered,paid
+ORD-10255,2026-11-13,Yudi Laksana,082296889858,yudi.laksana255@mail.id,Blender Mini Portable USB,1,175000,26000,0,149000,tokopedia,delivered,paid
+ORD-10007,2026-11-22,Lina Hidayat,083828740864,lina.hidayat7@example.id,Set Alat Masak Silikon,2,158000,31000,25000,310000,tokopedia,returned,refunded
+ORD-10493,2026-10-26,Bagus Purba,6287852219420,bagus.purba493@gmail.com,Teh Hijau Matcha Premium,1,120000,18000,18000,120000,whatsapp,delivered,paid
+ORD-10323,2026-09-07,Budi Purba,+6281122225702,budi.purba323@outlook.com,Madu Hutan Sumbawa 500ml,1,164000,0,15000,179000,tokopedia,shipped,paid
+ORD-10601,2026-10-11,Dedi Rahmawati,087738129989,,Kopi Arabika Gayo 250g,1,86000,8000,12000,90000,shopee,shipped,paid
+ORD-10689,02/10/2026,Dewi Susanto,081510187899,dewi.susanto689@example.id,Lampu Meja LED Belajar,1,140000,21000,35000,154000,shopee,delivered,paid
+ORD-10932,19 Sep 2026,Joko Anggraini,+6285890330313,joko.anggraini932@gmail.com,Kopi Arabika Gayo 250g,1,86000,0,9000,95000,tokopedia,delivered,paid
+ORD-10151,2026-10-24,Sri Utama,+6289582144402,sri.utama151@yahoo.co.id,Rak Buku Kayu Minimalis,2,340000,0,35000,715000,tokopedia,returned,paid
+ORD-10478,16/11/2026,Wulan Kartono,+6285352441045,wulan.kartono478@example.id,Sepatu Lari Ringan,2,480000,144000,22000,838000,shopee,shipped,paid
+ORD-10023,18/09/2026,Eka Hakim,081584252420,eka.hakim23@yahoo.co.id,Mukena Katun Rayon,1,196000,29000,18000,185000,tokopedia,delivered,paid
+ORD-10296,2026-11-22,Reza Yulianto,082215352233,reza.yulianto296@gmail.com,Keripik Pisang Lampung 500g,1,48000,7000,18000,59000,shopee,delivered,paid
+ORD-10809,2026-11-05,Angga Maharani,082153726665,angga.maharani809@mail.id,Tumbler Stainless 500ml,2,96000,0,12000,204000,shopee,shipped,paid
+ORD-10862,2026-10-08,Eka Ramadhan,083822403336,eka.ramadhan862@example.id,Sandal Kulit Pria,2,224000,22000,12000,438000,shopee,confirmed,paid
+ORD-10648,2026-10-13,Bayu Laksana,6282217055329,bayu.laksana648@mail.id,Set Alat Masak Silikon,1,158000,23000,12000,147000,offline,delivered,paid
+ORD-10184,2026-10-19,Angga Ramadhan,089588147469,angga.ramadhan184@mail.id,Bantal Leher Memory Foam,1,92000,0,35000,127000,blibli,pending,unpaid
+ORD-10364,2026-11-24,Budi Susanto,6287857288136,budi.susanto364@example.id,Headset Bluetooth ANC,1,390000,58000,25000,357000,whatsapp,delivered,paid
+ORD-10458,2026-11-05,Siti Pratama,081224893677,siti.pratama458@gmail.com,Headset Bluetooth ANC,1,390000,58000,35000,367000,tiktok_shop,shipped,paid
+ORD-10388,2026-09-07,Dedi Nugraha,6287863424009,dedi.nugraha388@example.id,Jaket Parasut Windbreaker,1,278000,0,0,278000,tiktok_shop,delivered,cod_pending
+ORD-10620,2026-09-03,Reza Hakim,+6285241728577,reza.hakim620@outlook.com,Tumbler Stainless 500ml,1,96000,0,30000,126000,shopee,delivered,paid
+ORD-10942,2026-09-22,Indah Kartono,081532231222,,Skincare Serum Vitamin C,3,116000,52000,12000,308000,tokopedia,cancelled,unpaid
+ORD-10479,2026-09-02,Bambang Subekti,+6285260065117,bambang.subekti479@yahoo.co.id,Kemeja Batik Pekalongan,1,246000,24000,15000,237000,whatsapp,confirmed,paid
+ORD-10688,2026-09-29,Fitri Marlina,081532965874,fitri.marlina688@example.id,Teh Hijau Matcha Premium,2,120000,0,12000,252000,shopee,confirmed,paid
+ORD-10930,2026-11-24,Fitri Pratama,087731136969,fitri.pratama930@outlook.com,Mouse Wireless Ergonomis,2,150000,45000,12000,267000,tokopedia,pending,unpaid
+ORD-10797,02/10/2026,Fitri Halim,085874250209,fitri.halim797@gmail.com,Sepatu Lari Ringan,3,480000,0,30000,1470000,tiktok_shop,confirmed,paid
+ORD-10693,2026-09-23,Irfan Wijaya,082119321974,irfan.wijaya693@mail.id,Sambal Roa Manado 200g,4,62000,0,35000,283000,shopee,confirmed,paid
+ORD-10232,2026-09-04,Taufik Prasetyo,0817-8557-9195,taufik.prasetyo232@mail.id,Bantal Leher Memory Foam,1,92000,4000,0,88000,shopee,delivered,paid
+ORD-10908,2026-10-05,Mega Kurniawan,085378087711,mega.kurniawan908@example.id,Sepatu Lari Ringan,3,480000,0,22000,1462000,shopee,shipped,paid
+ORD-10127,2026-11-10,Fajar Halim,08123456789012345,fajar.halim127@yahoo.co.id,Charger GaN 65W Fast,3,260000,0,12000,792000,tiktok_shop,shipped,paid
+ORD-10378,2026-09-12,Citra Kusuma,089671469875,citra.kusuma378@gmail.com,Skincare Serum Vitamin C,3,116000,0,22000,370000,tokopedia,confirmed,paid
+ORD-10836,2026-11-28,Dimas Anggraini,+6283826595059,dimas.anggraini836@mail.id,Mouse Wireless Ergonomis,2,150000,0,9000,309000,shopee,delivered,paid
+ORD-10331,2026-10-04,Dewi Lestari,+6282143513553,dewi.lestari331@gmail.com,Kemeja Batik Pekalongan,3,246000,110000,30000,658000,tokopedia,confirmed,paid
+ORD-10083,18/11/2026,Ahmad Subekti,085271477426,ahmad.subekti83@mail.id,Keripik Pisang Lampung 500g,2.5,48000,0,30000,150000,tiktok_shop,delivered,paid
+ORD-10348,2026-11-18,Sri Marlina,+6285297034430,sri.marlina348@mail.id,Keyboard Mechanical 75%,3,650000,0,12000,1962000,shopee,shipped,paid
+ORD-10599,2026-11-27,Fajar Kusuma,6281782897088,fajar.kusuma599@example.id,Botol Minum Kaca 1L,2,56000,5000,25000,132000,whatsapp,confirmed,paid
+ORD-10286,2026-11-28,Wulan Maharani,0838-6340-1206,,Jaket Parasut Windbreaker,2,278000,0,25000,581000,tokopedia,delivered,cod_pending
+ORD-10946,2026-10-12,Adi Hakim,089651763267,adi.hakim946@outlook.com,Sarung Tenun Samarinda,1,185000,9000,18000,194000,whatsapp,delivered,paid
+ORD-10438,2026-11-22,Arief Pratama,+6285320798726,arief.pratama438@example.id,Sambal Roa Manado 200g,1,62000,6000,0,56000,offline,shipped,paid
+ORD-10619,2026-10-11,Sari Saputra,081354977061,,Jaket Parasut Windbreaker,1,278000,41000,15000,252000,tokopedia,shipped,paid
+ORD-10558,2026-09-16,Sri Laksana,087873532708,sri.laksana558@outlook.com,Headset Bluetooth ANC,3,390000,0,25000,1195000,shopee,delivered,paid
+ORD-10554,2026-11-23,Bagus Ramadhan,+6285286830962,bagus.ramadhan554@yahoo.co.id,Set Alat Masak Silikon,4,158000,63000,35000,604000,whatsapp,delivered,paid
+ORD-10881,2026-11-21,Wahyu Nugroho,087763786357,,Sepatu Lari Ringan,2,480000,144000,9000,825000,whatsapp,delivered,paid
+ORD-10287,2026-11-29,Putri Permana,082136962876,putri.permana287@example.id,Rak Buku Kayu Minimalis,1,340000,51000,12000,301000,tokopedia,shipped,paid
+ORD-10539,2026-11-16,Tari Utama,085214968366,tari.utama539@outlook.com,Set Alat Masak Silikon,2,158000,47000,30000,299000,shopee,delivered,paid
+ORD-10152,12/11/2026,Bagus Budiman,089637133023,bagus.budiman152@example.id,Blender Mini Portable USB,1,175000,26000,15000,164000,tiktok_shop,returned,paid
+ORD-10893,2026-09-21,Lina Pratama,082233516421,lina.pratama893@yahoo.co.id,Lampu Meja LED Belajar,1,140000,0,0,140000,shopee,delivered,paid
+ORD-10485,2026-09-25,Fitri Kartono,6281123245372,,Mukena Katun Rayon,1,196000,29000,12000,179000,tokopedia,cancelled,unpaid
+ORD-10117,2027-08-05,Sri Setiawan,085779696025,sri.setiawan117@mail.id,Tumbler Stainless 500ml,1,96000,0,35000,131000,shopee,delivered,paid
+ORD-10413,2026-09-14,Gita Utama,081350549608,gita.utama413@mail.id,Skincare Serum Vitamin C,2,116000,23000,12000,221000,offline,delivered,paid
+ORD-10876,2026-11-08,Indah Hakim,081966917057,indah.hakim876@gmail.com,Mouse Wireless Ergonomis,1,150000,22000,18000,146000,shopee,confirmed,paid
+ORD-10279,2026-11-10,Rizky Purba,085841541166,rizky.purba279@outlook.com,Jaket Parasut Windbreaker,1,278000,13000,30000,295000,shopee,cancelled,failed
+ORD-10650,2026-11-14,Andi Nugroho,087897863486,andi.nugroho650@mail.id,Botol Minum Kaca 1L,3,56000,0,15000,183000,tiktok_shop,delivered,paid
+ORD-10064,2026-11-16,Nadia Halim,+6281347077298,,Lampu Meja LED Belajar,3,140000,42000,18000,391000,whatsapp,delivered,paid
+ORD-10097,2026-09-10,Citra Setiawan,+6287885663295,citra.setiawan97@outlook.com,Sambal Roa Manado 200g,2,62000,-10000,22000,156000,whatsapp,pending,unpaid
+ORD-10278,2026-09-07,Adi Kartono,6289672986894,,Tumbler Stainless 500ml,2,96000,0,15000,207000,shopee,delivered,paid
+ORD-10074,10/10/2026,Lestari Anggraini,085727637794,lestari.anggraini74@mail.id,Tas Ransel Kanvas,1,320000,32000,22000,320000,tokopedia,pending,unpaid
+ORD-10633,2026-11-07,Joko Nugraha,087732902142,joko.nugraha633@yahoo.co.id,Keyboard Mechanical 75%,1,650000,65000,9000,594000,tokopedia,confirmed,paid
+ORD-10655,2026-11-08,Citra Puspita,081162854477,citra.puspita655@outlook.com,Sarung Tenun Samarinda,1,185000,18000,35000,202000,tiktok_shop,confirmed,paid
+ORD-10828,2026-09-01,Kartika Cahyono,089584858214,kartika.cahyono828@gmail.com,Madu Hutan Sumbawa 500ml,2,164000,32000,25000,321000,tokopedia,delivered,paid
+ORD-10874,2026-10-30,Arief Prasetyo,6281598029193,arief.prasetyo874@gmail.com,Tas Ransel Kanvas,1,320000,32000,35000,323000,tokopedia,delivered,paid
+ORD-10632,2026-09-12,Ayu Wibowo,085729154679,ayu.wibowo632@mail.id,Mukena Katun Rayon,1,196000,0,30000,226000,shopee,delivered,paid
+ORD-10754,2026-10-20,Dedi Setiawan,081555694444,dedi.setiawan754@outlook.com,Blender Mini Portable USB,3,175000,0,30000,555000,tiktok_shop,confirmed,paid
+ORD-10095,2026-11-28,Indah Firmansyah,087724208709,indah.firmansyah95@outlook.com,Tumbler Stainless 500ml,1,96000,0,-15000,81000,shopee,pending,unpaid
+ORD-10808,2026-09-30,Andi Mahendra,083812163344,,Headset Bluetooth ANC,1,390000,0,15000,405000,tokopedia,delivered,paid
+ORD-10952,2026-11-22,Lestari Santoso,0896-1500-3131,lestari.santoso952@mail.id,Rak Buku Kayu Minimalis,3,340000,0,12000,1032000,shopee,cancelled,unpaid
+ORD-10593,06/09/2026,Wulan Yulianto,082181869344,wulan.yulianto593@yahoo.co.id,Teh Hijau Matcha Premium,2,120000,0,12000,252000,whatsapp,cancelled,failed
+ORD-10938,2026-11-09,Lestari Hakim,+6283897974419,,Lampu Meja LED Belajar,4,140000,0,18000,578000,tokopedia,delivered,cod_pending
+ORD-10868,2026-11-29,Nanda Kusuma,081727433651,nanda.kusuma868@gmail.com,Tumbler Stainless 500ml,1,96000,0,22000,118000,tokopedia,delivered,paid
+ORD-10534,2026-11-15,Tari Santoso,+6287893726413,tari.santoso534@yahoo.co.id,Keyboard Mechanical 75%,1,650000,97000,18000,571000,whatsapp,delivered,paid
+ORD-10811,05-11-2026,Rani Prasetyo,+6282160847002,rani.prasetyo811@yahoo.co.id,Keripik Pisang Lampung 500g,2,48000,14000,9000,91000,offline,cancelled,unpaid
+ORD-10498,2026-11-15,Agus Permana,085886551556,agus.permana498@mail.id,Kemeja Batik Pekalongan,2,246000,0,22000,514000,tokopedia,confirmed,paid
+ORD-10681,2026-10-02,Gita Budiman,081915488046,gita.budiman681@example.id,Keyboard Mechanical 75%,1,650000,0,9000,659000,tokopedia,delivered,paid
+ORD-10272,03/10/2026,Rizky Lestari,087849731424,rizky.lestari272@yahoo.co.id,Teh Hijau Matcha Premium,3,120000,0,22000,382000,tokopedia,delivered,paid
+ORD-10590,2026-11-20,Rani Pratama,081213984330,rani.pratama590@yahoo.co.id,Sepatu Lari Ringan,2,480000,0,35000,995000,shopee,delivered,paid
+ORD-10905,2026-11-17,Fajar Utama,+6283822262023,fajar.utama905@gmail.com,Mouse Wireless Ergonomis,1,150000,0,15000,165000,shopee,shipped,paid
+ORD-10041,2026-11-15,Rahmat Ananda,081396268397,,Tas Ransel Kanvas,1,320000,16000,22000,336000,shopee,delivered,paid
+ORD-10661,2026-10-18,Rahmat Siregar,+6281966329364,rahmat.siregar661@mail.id,Keripik Pisang Lampung 500g,1,48000,4000,15000,59000,shopee,delivered,paid
+ORD-10108,99/99/2026,Taufik Subekti,081548260510,taufik.subekti108@mail.id,Blender Mini Portable USB,1,175000,8000,9000,176000,offline,delivered,paid
+ORD-10792,2026-09-08,Bambang Laksana,6285399031467,bambang.laksana792@mail.id,Tumbler Stainless 500ml,2,96000,19000,0,173000,tokopedia,delivered,paid
+ORD-10389,22/11/2026,Lestari Firmansyah,089625189633,lestari.firmansyah389@outlook.com,Mouse Wireless Ergonomis,1,150000,0,30000,180000,shopee,delivered,paid
+ORD-10974,2026-10-02,Maya Yulianto,+6281371124923,maya.yulianto34@yahoo.co.id,Mukena Katun Rayon,2,196000,19000,25000,398000,shopee,shipped,paid
+ORD-10552,2026-11-08,Hadi Purba,0817-7985-6260,hadi.purba552@gmail.com,Blender Mini Portable USB,2,175000,35000,22000,337000,tiktok_shop,delivered,paid
+ORD-10796,2026-09-02,Dian Putra,6281211999650,dian.putra796@gmail.com,Tumbler Stainless 500ml,1,96000,4000,12000,104000,shopee,delivered,paid
+ORD-10096,2026-11-21,Bagus Subekti,6289636025314,bagus.subekti96@yahoo.co.id,Skincare Serum Vitamin C,1,116000,0,-15000,101000,shopee,pending,unpaid
+ORD-10783,2026-09-18,Fajar Nugroho,6285819155005,fajar.nugroho783@mail.id,Sarung Tenun Samarinda,2,185000,0,35000,405000,tiktok_shop,delivered,paid
+ORD-10370,2026-09-20,Gita Siregar,082230561818,gita.siregar370@mail.id,Jaket Parasut Windbreaker,2,278000,55000,35000,536000,shopee,delivered,paid
+ORD-10879,02 Okt 2026,Citra Firmansyah,+6281526918765,citra.firmansyah879@mail.id,Sepatu Lari Ringan,1,480000,24000,15000,471000,whatsapp,delivered,cod_pending
+ORD-10902,2026-11-01,Intan Adiputra,081355951720,intan.adiputra902@yahoo.co.id,Sepatu Lari Ringan,2,480000,144000,9000,825000,tiktok_shop,delivered,paid
+ORD-10063,2026-09-15,Lina Hakim,6281776890827,lina.hakim63@example.id,Madu Hutan Sumbawa 500ml,3,164000,24000,15000,478000,tokopedia,delivered,paid
+ORD-10855,01/11/2026,Irfan Anggraini,083846798988,,Kopi Arabika Gayo 250g,3,86000,12000,30000,276000,tokopedia,delivered,paid
+ORD-10804,2026-09-02,Fajar Marlina,+6281343545387,fajar.marlina804@outlook.com,Keripik Pisang Lampung 500g,1,48000,0,22000,70000,shopee,delivered,paid
+ORD-10170,2026-09-23,Ayu Gunawan,089629984682,ayu.gunawan170@example.id,,1,390000,19000,9000,380000,tokopedia,delivered,paid
+ORD-10236,2026-10-21,Yudi Wibowo,081234438599,,Powerbank 10000mAh Slim,1,210000,21000,9000,198000,offline,delivered,paid
+ORD-10502,2026-09-24,Rahmat Setiawan,0821-9869-1908,rahmat.setiawan502@mail.id,Sepatu Lari Ringan,3,480000,144000,25000,1321000,offline,shipped,paid
+ORD-10080,2026-10-29,Arief Laksana,+6281116788532,arief.laksana80@yahoo.co.id,Charger GaN 65W Fast,0,260000,0,15000,15000,tokopedia,pending,unpaid
+ORD-10524,2026-09-06,Lestari Prasetyo,089571439467,lestari.prasetyo524@yahoo.co.id,Kemeja Batik Pekalongan,1,246000,0,18000,264000,shopee,delivered,paid
+ORD-10529,2026-11-23,Bayu Hakim,+6285275880113,bayu.hakim529@example.id,Rak Buku Kayu Minimalis,2,340000,0,9000,689000,whatsapp,delivered,paid
+ORD-10175,2026-10-15,Andi Gunawan,+6287741157840,andi.gunawan175@outlook.com,Powerbank 10000mAh Slim,1,210000,0,0,210000,,confirmed,paid
+ORD-10751,2026-10-09,Angga Mahendra,+6285392241997,angga.mahendra751@yahoo.co.id,Mouse Wireless Ergonomis,2,150000,0,12000,312000,shopee,delivered,paid
+ORD-10850,2026-10-31,Dewi Kartono,0811-4111-5834,dewi.kartono850@outlook.com,Mouse Wireless Ergonomis,1,150000,7000,0,143000,shopee,delivered,cod_pending
+ORD-10573,11/11/2026,Sri Setiawan,085882226781,,Sambal Roa Manado 200g,1,62000,0,30000,92000,tiktok_shop,delivered,paid
+ORD-10775,06/11/2026,Lina Budiman,081317340737,,Kemeja Batik Pekalongan,1,246000,0,18000,264000,tokopedia,shipped,paid
+ORD-10122,2026-11-02,Dedi Hakim,0315678901,,Jaket Parasut Windbreaker,4,278000,166000,22000,968000,tiktok_shop,shipped,paid
+ORD-10822,22/09/2026,Fitri Mahendra,081541094836,fitri.mahendra822@yahoo.co.id,Bantal Leher Memory Foam,3,92000,0,0,276000,tokopedia,delivered,paid
+ORD-10079,28/09/2026,Lestari Ramadhan,082258678896,lestari.ramadhan79@outlook.com,Sambal Roa Manado 200g,0,62000,0,18000,18000,shopee,pending,unpaid
+ORD-10507,2026-09-15,Rahmat Siregar,081580055957,rahmat.siregar507@outlook.com,Sepatu Lari Ringan,1,480000,0,15000,495000,tokopedia,confirmed,paid
+ORD-10192,18-10-2026,Sri Hidayat,089662138657,sri.hidayat192@mail.id,Madu Hutan Sumbawa 500ml,1,164000,24000,35000,175000,tiktok_shop,pending,chargeback
+ORD-10898,2026-11-30,Mega Maharani,083855961908,mega.maharani898@mail.id,Mukena Katun Rayon,1,196000,0,0,196000,tiktok_shop,delivered,paid
+ORD-10704,2026-10-24,Dimas Laksana,+6282217498162,dimas.laksana704@yahoo.co.id,Keripik Pisang Lampung 500g,2,48000,14000,25000,107000,tokopedia,shipped,paid
+ORD-10125,2026-11-22,Angga Ramadhan,0274512345,,Sandal Kulit Pria,2,224000,44000,12000,416000,tiktok_shop,delivered,paid
+ORD-10669,2026-11-07,Siti Wijaya,081291520297,siti.wijaya669@outlook.com,Skincare Serum Vitamin C,1,116000,0,12000,128000,tokopedia,cancelled,unpaid
+ORD-10668,03 Nov 2026,Nadia Susanto,081564421457,nadia.susanto668@gmail.com,Mukena Katun Rayon,1,196000,19000,22000,199000,shopee,shipped,paid
+ORD-10012,2026-11-10,Budi Mahendra,089691415657,budi.mahendra12@outlook.com,Sandal Kulit Pria,2,224000,0,18000,466000,tokopedia,shipped,paid
+ORD-10709,2026-10-19,Budi Budiman,085796791517,budi.budiman709@gmail.com,Tumbler Stainless 500ml,1,96000,0,0,96000,shopee,delivered,paid
+ORD-10261,24/09/2026,Siti Permata,081339830361,siti.permata261@example.id,Madu Hutan Sumbawa 500ml,2,164000,0,22000,350000,shopee,delivered,paid
+ORD-10772,2026-11-10,Dedi Nugroho,085221488759,,Jaket Parasut Windbreaker,1,278000,13000,25000,290000,shopee,delivered,paid
+ORD-10342,2026-11-29,Wahyu Firmansyah,082132402343,wahyu.firmansyah342@mail.id,Bantal Leher Memory Foam,1,92000,4000,35000,123000,tiktok_shop,delivered,paid
+ORD-10436,2026-09-05,Sari Purba,083830348410,,Charger GaN 65W Fast,1,260000,39000,30000,251000,tokopedia,delivered,paid
+ORD-10440,10/10/2026,Mega Susanto,087812203625,mega.susanto440@gmail.com,Keripik Pisang Lampung 500g,1,48000,7000,35000,76000,tokopedia,shipped,paid
+ORD-10667,2026-09-11,Angga Maharani,081332161108,angga.maharani667@example.id,Bantal Leher Memory Foam,3,92000,0,25000,301000,tiktok_shop,pending,unpaid
+ORD-10684,2026-11-09,Reza Permata,0852-7364-5847,reza.permata684@yahoo.co.id,Teh Hijau Matcha Premium,1,120000,6000,35000,149000,tiktok_shop,delivered,cod_pending
+ORD-10654,2026-09-29,Agus Wicaksono,089546738721,agus.wicaksono654@outlook.com,Tas Ransel Kanvas,1,320000,48000,25000,297000,shopee,delivered,paid
+ORD-10911,2026-09-27,Rahmat Hidayat,085330990005,rahmat.hidayat911@yahoo.co.id,Tas Ransel Kanvas,2,320000,0,22000,662000,offline,cancelled,failed
+ORD-10856,2026-11-09,Ayu Anggraini,085713870432,ayu.anggraini856@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,0,0,150000,tokopedia,shipped,paid
+ORD-10882,25 Sep 2026,Rahmat Mahendra,085292621946,,Skincare Serum Vitamin C,2,116000,0,22000,254000,tokopedia,delivered,paid
+ORD-10379,27/11/2026,Hendro Prasetyo,0852-4170-2866,,Sepatu Lari Ringan,2,480000,144000,18000,834000,whatsapp,delivered,cod_pending
+ORD-10527,2026-10-05,Ratna Adiputra,085315885044,,Lampu Meja LED Belajar,3,140000,63000,12000,369000,shopee,delivered,paid
+ORD-10837,2026-10-24,Agus Adiputra,+6281722825399,agus.adiputra837@yahoo.co.id,Powerbank 10000mAh Slim,3,210000,0,25000,655000,tokopedia,delivered,paid
+ORD-10917,2026-10-23,Bayu Hidayat,085287052803,bayu.hidayat917@yahoo.co.id,Lampu Meja LED Belajar,2,140000,42000,18000,256000,tokopedia,confirmed,paid
+ORD-10176,2026-09-30,Hendro Utama,085867961650,hendro.utama176@mail.id,Tumbler Stainless 500ml,2,96000,0,15000,207000,,delivered,paid
+ORD-10005,2026-10-18,Hendro Laksana,083896977837,hendro.laksana5@outlook.com,Set Alat Masak Silikon,1,158000,7000,25000,176000,shopee,pending,unpaid
+ORD-10218,2026-11-12,Galih Yulianto,082272267186,,Sandal Kulit Pria,2,224000,67000,35000,416000,tiktok_shop,delivered,paid
+ORD-10417,2026-11-26,Galih Rahmawati,085721983952,galih.rahmawati417@outlook.com,Keripik Pisang Lampung 500g,3,48000,0,0,144000,tokopedia,delivered,paid
+ORD-10734,20/11/2026,Eka Utama,081953272417,eka.utama734@mail.id,Kopi Arabika Gayo 250g,2,86000,17000,12000,167000,shopee,shipped,paid
+ORD-10731,2026-10-30,Joko Puspita,+6281160283839,joko.puspita731@example.id,Rak Buku Kayu Minimalis,1,340000,17000,15000,338000,shopee,delivered,cod_pending
+ORD-10945,2026-09-25,Dimas Prasetyo,0813-4037-4151,dimas.prasetyo945@mail.id,Kemeja Batik Pekalongan,2,246000,49000,12000,455000,shopee,delivered,paid
+ORD-10357,2026-11-09,Hendro Permana,6287846953423,hendro.permana357@outlook.com,Tas Ransel Kanvas,1,320000,0,30000,350000,shopee,delivered,paid
+ORD-10875,2026-11-25,Irfan Rahmawati,081250661866,irfan.rahmawati875@gmail.com,Powerbank 10000mAh Slim,2,210000,21000,35000,434000,tokopedia,delivered,paid
+ORD-10345,2026-11-07,Rina Susanto,085256596140,rina.susanto345@gmail.com,Jaket Parasut Windbreaker,1,278000,13000,18000,283000,shopee,delivered,paid
+ORD-10356,2026-10-27,Tari Kusuma,081160703288,tari.kusuma356@gmail.com,Sarung Tenun Samarinda,2,185000,37000,18000,351000,tokopedia,delivered,paid
+ORD-10019,2026-11-07,Budi Budiman,6289620752378,budi.budiman19@gmail.com,Rak Buku Kayu Minimalis,3,340000,51000,9000,978000,offline,shipped,paid
+ORD-10199,2026-09-17,Dimas Hidayat,+6285343226234,dimas.hidayat199@mail.id,Mouse Wireless Ergonomis,2,150000,0,25000,325000,tokopedia,delivered,paid
+ORD-10371,2026-09-19,Bambang Permata,081373868130,bambang.permata371@mail.id,Sepatu Lari Ringan,1,480000,48000,25000,457000,tiktok_shop,delivered,paid
+ORD-10677,2026-11-16,Wahyu Adiputra,087774450415,wahyu.adiputra677@mail.id,Skincare Serum Vitamin C,2,116000,34000,35000,233000,shopee,delivered,paid
+ORD-10934,2026-11-25,Taufik Gunawan,+6289576142725,,Keyboard Mechanical 75%,1,650000,65000,12000,597000,tiktok_shop,delivered,paid
+ORD-10953,2026-10-23,Agus Santoso,+6283858128991,agus.santoso953@yahoo.co.id,Sepatu Lari Ringan,1,480000,0,22000,502000,tokopedia,returned,refunded
+ORD-10512,2026-11-02,Maya Putra,6285366689004,maya.putra512@yahoo.co.id,Mukena Katun Rayon,1,196000,0,22000,218000,tokopedia,shipped,paid
+ORD-10010,2026-09-14,Rina Nugroho,089691734598,rina.nugroho10@yahoo.co.id,Bantal Leher Memory Foam,4,92000,36000,0,332000,tokopedia,delivered,paid
+ORD-10841,2026-11-12,Wulan Lestari,081276225408,wulan.lestari841@example.id,Mouse Wireless Ergonomis,1,150000,22000,25000,153000,whatsapp,delivered,paid
+ORD-10006,29/09/2026,Siti Permana,+6281240742311,siti.permana6@mail.id,Sepatu Lari Ringan,1,480000,48000,22000,454000,shopee,delivered,paid
+ORD-10802,17 Nov 2026,Wulan Permata,083889317124,wulan.permata802@outlook.com,Madu Hutan Sumbawa 500ml,3,164000,73000,0,419000,tiktok_shop,delivered,paid
+ORD-10522,17 Okt 2026,Kartika Nugraha,+6283892266282,,Blender Mini Portable USB,1,175000,0,22000,197000,tiktok_shop,delivered,paid
+ORD-10017,23/11/2026,Nurul Adiputra,081341726318,nurul.adiputra17@yahoo.co.id,Keripik Pisang Lampung 500g,3,48000,0,25000,169000,shopee,delivered,paid
+ORD-10476,2026-10-31,Sri Hakim,+6285778790057,sri.hakim476@example.id,Tas Ransel Kanvas,2,320000,0,22000,662000,tokopedia,shipped,paid
+ORD-10171,2026-11-29,Dian Nugroho,0813-9774-2922,dian.nugroho171@gmail.com,,1,96000,4000,35000,127000,tokopedia,shipped,paid
+ORD-10042,2026-10-19,Fajar Putra,083820993268,fajar.putra42@gmail.com,Headset Bluetooth ANC,1,390000,0,0,375000,tiktok_shop,cancelled,unpaid
+ORD-10338,2026-11-20,Ayu Ramadhan,085344865621,ayu.ramadhan338@example.id,Headset Bluetooth ANC,1,390000,0,22000,412000,whatsapp,cancelled,unpaid
+ORD-10705,2026-09-10,Maya Wijaya,081914051460,maya.wijaya705@yahoo.co.id,Tumbler Stainless 500ml,1,96000,4000,12000,104000,tiktok_shop,delivered,paid
+ORD-10337,2026-11-20,Nanda Susanto,085375313057,nanda.susanto337@outlook.com,Teh Hijau Matcha Premium,1,120000,18000,12000,114000,shopee,confirmed,paid
+ORD-10020,2026-09-06,Reza Firmansyah,087798231132,reza.firmansyah20@example.id,Keyboard Mechanical 75%,2,650000,0,15000,1315000,shopee,delivered,paid
+ORD-10140,08-11-2026,Hadi Susanto,+6285796343485,hadi.susanto140@mail.id,Keyboard Mechanical 75%,4,650000,0,35000,2635000,shopee,cancelled,paid
+ORD-10753,2026-09-11,Hendro Utama,082298514011,,Mukena Katun Rayon,1,196000,9000,0,187000,shopee,shipped,paid
+ORD-10975,14/09/2026,Yudi Rahmawati,+6282233607110,yudi.rahmawati35@mail.id,Teh Hijau Matcha Premium,2,120000,0,30000,270000,shopee,delivered,paid
+ORD-10222,2026-10-21,Sri Permana,085370768130,sri.permana222@yahoo.co.id,Mouse Wireless Ergonomis,2,150000,30000,9000,279000,shopee,delivered,paid
+ORD-10570,2026-11-01,Fajar Wijaya,0838-6102-3340,fajar.wijaya570@yahoo.co.id,Charger GaN 65W Fast,3,260000,0,0,780000,shopee,delivered,paid
+ORD-10135,2026-10-14,Putri Pratama,phone-unknown,putri.pratama135@gmail.com,Teh Hijau Matcha Premium,1,120000,18000,22000,124000,tiktok_shop,delivered,paid
+ORD-10608,2026-10-29,Hendro Nugroho,+6285892279159,hendro.nugroho608@mail.id,Skincare Serum Vitamin C,1,116000,11000,25000,130000,tokopedia,pending,unpaid
+ORD-10473,2026-09-12,Adi Putra,083865635129,adi.putra473@outlook.com,Sandal Kulit Pria,3,224000,0,12000,684000,whatsapp,delivered,paid
+ORD-10627,2026-10-31,Dedi Hidayat,082110561104,dedi.hidayat627@example.id,Sarung Tenun Samarinda,1,185000,9000,25000,201000,offline,delivered,paid
+ORD-10333,2026-09-29,Wulan Wibowo,081717267644,wulan.wibowo333@outlook.com,Teh Hijau Matcha Premium,1,120000,6000,12000,126000,tokopedia,delivered,paid
+ORD-10027,2026-11-25,Wahyu Maharani,+6283831367172,wahyu.maharani27@gmail.com,Sarung Tenun Samarinda,1,185000,9000,22000,198000,shopee,confirmed,paid
+ORD-10823,2026-11-08,Dedi Adiputra,089513459771,dedi.adiputra823@outlook.com,Madu Hutan Sumbawa 500ml,2,164000,32000,12000,308000,whatsapp,delivered,paid
+ORD-10164,01/11/2026,,6282163235053,dimas.wijaya164@example.id,Keripik Pisang Lampung 500g,1,48000,7000,22000,63000,shopee,delivered,paid
+ORD-10251,2026-09-13,Dian Halim,+6285269473299,dian.halim251@mail.id,Powerbank 10000mAh Slim,2,210000,0,30000,450000,shopee,confirmed,paid
+ORD-10971,11/10/2026,Sari Hakim,085278064830,sari.hakim31@mail.id,Mukena Katun Rayon,1,196000,0,15000,211000,tokopedia,cancelled,unpaid
+ORD-10267,2026-09-25,Budi Puspita,081140657783,,Keyboard Mechanical 75%,2,650000,130000,35000,1205000,shopee,delivered,paid
+ORD-10580,2026-10-13,Galih Cahyono,081513741017,galih.cahyono580@outlook.com,Sambal Roa Manado 200g,3,62000,0,15000,201000,shopee,delivered,paid
+ORD-10807,2026-11-03,Bambang Lestari,6281929716823,bambang.lestari807@yahoo.co.id,Kemeja Batik Pekalongan,2,246000,0,35000,527000,whatsapp,shipped,paid
+ORD-10099,2026-09-12,Reza Wijaya,089661604364,reza.wijaya99@gmail.com,Jaket Parasut Windbreaker,3,278000,-10000,15000,859000,shopee,pending,unpaid
+ORD-10130,2026-11-17,Bayu Permana,1234567890,bayu.permana130@example.id,Blender Mini Portable USB,2,175000,0,15000,365000,tokopedia,delivered,paid
+ORD-10012,2026-11-10,Budi Mahendra,089691415657,budi.mahendra12@outlook.com,Sandal Kulit Pria,2,224000,0,18000,466000,tokopedia,shipped,paid
+ORD-10087,2026-11-25,Bagus Putra,0857-9930-0492,bagus.putra87@gmail.com,Botol Minum Kaca 1L,-2,56000,0,9000,-103000,tokopedia,cancelled,unpaid
+ORD-10722,2026-09-03,Wulan Rahmawati,083843832435,wulan.rahmawati722@gmail.com,Sepatu Lari Ringan,1,480000,0,30000,510000,whatsapp,delivered,paid
+ORD-10303,28-09-2026,Joko Siregar,081731602928,joko.siregar303@example.id,Keyboard Mechanical 75%,1,650000,97000,0,553000,whatsapp,pending,unpaid
+ORD-10319,2026-11-29,Rahmat Gunawan,087727969486,rahmat.gunawan319@gmail.com,Botol Minum Kaca 1L,2,56000,11000,25000,126000,shopee,delivered,paid
+ORD-10519,02 Sep 2026,Maya Halim,085363358890,maya.halim519@mail.id,Set Alat Masak Silikon,2,158000,0,9000,325000,tokopedia,delivered,paid
+ORD-10254,2026-10-18,Mega Wijaya,0878-3383-4879,mega.wijaya254@outlook.com,Headset Bluetooth ANC,1,390000,0,9000,399000,shopee,delivered,paid
+ORD-10410,2026-11-28,Sri Ramadhan,085751935074,sri.ramadhan410@outlook.com,Tumbler Stainless 500ml,4,96000,19000,12000,377000,shopee,confirmed,paid
+ORD-10309,2026-10-17,Nadia Adiputra,082292414513,nadia.adiputra309@yahoo.co.id,Jaket Parasut Windbreaker,1,278000,27000,12000,263000,tiktok_shop,delivered,paid
+ORD-10786,2026-09-10,Lestari Pratama,081133362909,lestari.pratama786@mail.id,Mouse Wireless Ergonomis,4,150000,60000,35000,575000,shopee,delivered,paid
+ORD-10691,2026-11-14,Ayu Purba,083894051119,ayu.purba691@mail.id,Skincare Serum Vitamin C,1,116000,0,25000,141000,shopee,delivered,paid
+ORD-10557,03/11/2026,Rina Rahmawati,+6287875705089,rina.rahmawati557@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,7000,30000,173000,shopee,shipped,paid
+ORD-10406,2026-11-06,Bagus Adiputra,085215909601,bagus.adiputra406@gmail.com,Lampu Meja LED Belajar,1,140000,0,9000,149000,tokopedia,shipped,paid
+ORD-10365,2026-11-09,Dewi Purba,0838-5831-9528,dewi.purba365@mail.id,Kopi Arabika Gayo 250g,2,86000,0,0,172000,tokopedia,returned,refunded
+ORD-10150,2026-11-27,Nadia Nugroho,6281595726382,nadia.nugroho150@outlook.com,Skincare Serum Vitamin C,1,116000,0,30000,146000,shopee,returned,paid
+ORD-10598,2026-10-08,Nadia Siregar,6281347101128,nadia.siregar598@gmail.com,Headset Bluetooth ANC,1,390000,0,22000,412000,shopee,delivered,paid
+ORD-10544,19/11/2026,Dian Hakim,082275278845,dian.hakim544@example.id,Sandal Kulit Pria,1,224000,22000,18000,220000,whatsapp,confirmed,paid
+ORD-10101,2026-10-07,Intan Putra,085390246882,intan.putra101@example.id,Tumbler Stainless 500ml,1,96000,116000,25000,5000,shopee,pending,unpaid
+ORD-10343,20/09/2026,Arief Purba,085240783635,arief.purba343@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,0,0,150000,shopee,delivered,paid
+ORD-10718,27/11/2026,Ahmad Yulianto,081242858752,ahmad.yulianto718@yahoo.co.id,Kemeja Batik Pekalongan,1,246000,0,25000,271000,whatsapp,delivered,paid
+ORD-10847,2026-10-29,Hadi Gunawan,081293882424,hadi.gunawan847@example.id,Sambal Roa Manado 200g,2,62000,0,22000,146000,tokopedia,pending,unpaid
+ORD-10077,2026-11-18,Dian Cahyono,087850559278,dian.cahyono77@gmail.com,Teh Hijau Matcha Premium,0,120000,0,9000,9000,shopee,pending,unpaid
+ORD-10202,2026-10-14,Siti Budiman,081223364695,siti.budiman202@gmail.com,Kemeja Batik Pekalongan,3,246000,0,30000,768000,tokopedia,returned,refunded
+ORD-10916,2026-10-06,Ratna Wicaksono,085817961369,ratna.wicaksono916@example.id,Bantal Leher Memory Foam,1,92000,0,9000,101000,tokopedia,delivered,cod_pending
+ORD-10154,2026-11-14,Angga Anggraini,087756241881,angga.anggraini154@gmail.com,Tumbler Stainless 500ml,4,96000,19000,0,365000,shopee,shipped,failed
+ORD-10505,2026-09-05,Dedi Kartono,083828311409,dedi.kartono505@example.id,Rak Buku Kayu Minimalis,2,340000,102000,0,578000,offline,delivered,paid
+ORD-10746,2026-10-26,Gita Permana,082136457435,gita.permana746@gmail.com,Sepatu Lari Ringan,1,480000,0,30000,510000,shopee,delivered,paid
+ORD-10091,2026-09-07,Siti Firmansyah,083869473616,siti.firmansyah91@mail.id,Madu Hutan Sumbawa 500ml,1,-164000,0,9000,-155000,tokopedia,pending,unpaid
+ORD-10036,2026-11-11,Ratna Permana,+6287892228802,,Madu Hutan Sumbawa 500ml,3,164000,49000,30000,463000,whatsapp,confirmed,paid
+ORD-10190,2026-11-30,Angga Wibowo,081582060023,angga.wibowo190@mail.id,Kemeja Batik Pekalongan,1,246000,12000,35000,269000,offline,canceled,unpaid
+ORD-10592,2026-11-07,Reza Rahmawati,081325903904,,Keyboard Mechanical 75%,1,650000,32000,22000,640000,shopee,delivered,paid
+ORD-10497,2026-11-28,Angga Nugroho,081555311134,angga.nugroho497@gmail.com,Jaket Parasut Windbreaker,2,278000,27000,35000,564000,whatsapp,delivered,paid
+ORD-10819,2026-11-29,Bambang Kurniawan,089621246035,bambang.kurniawan819@outlook.com,Headset Bluetooth ANC,2,390000,39000,25000,766000,shopee,delivered,paid
+ORD-10291,28/11/2026,Sari Budiman,085862016704,sari.budiman291@example.id,Bantal Leher Memory Foam,1,92000,13000,18000,97000,shopee,confirmed,paid
+ORD-10663,19/10/2026,Ayu Hakim,+6281980662368,ayu.hakim663@mail.id,Kemeja Batik Pekalongan,1,246000,36000,18000,228000,tokopedia,shipped,paid
+ORD-10528,2026-10-12,Andi Cahyono,085822421986,andi.cahyono528@mail.id,Tumbler Stainless 500ml,1,96000,0,12000,108000,tokopedia,delivered,paid
+ORD-10926,2026-10-19,Andi Ramadhan,087863576791,andi.ramadhan926@outlook.com,Kemeja Batik Pekalongan,1,246000,0,35000,281000,whatsapp,shipped,paid
+ORD-10604,2026-09-12,Budi Gunawan,+6281914302906,budi.gunawan604@gmail.com,Tas Ransel Kanvas,1,320000,16000,18000,322000,shopee,delivered,paid
+ORD-10892,03/09/2026,Gita Yulianto,082232341731,gita.yulianto892@gmail.com,Headset Bluetooth ANC,1,390000,39000,25000,376000,tokopedia,confirmed,paid
+ORD-10293,04/10/2026,Bambang Kartono,083810757677,bambang.kartono293@yahoo.co.id,Teh Hijau Matcha Premium,1,120000,0,0,120000,tiktok_shop,shipped,paid
+ORD-10871,2026-09-18,Irfan Permana,085266987832,irfan.permana871@example.id,Sarung Tenun Samarinda,2,185000,37000,0,333000,shopee,shipped,paid
+ORD-10226,2026-11-22,Arief Wicaksono,083820064609,arief.wicaksono226@mail.id,Mouse Wireless Ergonomis,1,150000,0,9000,159000,shopee,delivered,paid
+ORD-10506,2026-09-11,Gita Wijaya,6285218533790,gita.wijaya506@example.id,Rak Buku Kayu Minimalis,2,340000,0,25000,705000,offline,shipped,paid
+ORD-10651,17 Okt 2026,Tari Wibowo,081529811269,,Rak Buku Kayu Minimalis,3,340000,0,9000,1029000,tokopedia,delivered,paid
+ORD-10353,2026-11-06,Bagus Mahendra,089595700705,bagus.mahendra353@gmail.com,Rak Buku Kayu Minimalis,1,340000,0,15000,355000,tokopedia,delivered,paid
+ORD-10301,19 Okt 2026,Irfan Ananda,089530981381,irfan.ananda301@mail.id,Bantal Leher Memory Foam,1,92000,13000,12000,91000,shopee,delivered,cod_pending
+ORD-10752,2026-10-23,Rina Ramadhan,081580029938,rina.ramadhan752@mail.id,Sepatu Lari Ringan,1,480000,72000,30000,438000,shopee,delivered,paid
+ORD-10393,2026-09-01,Ratna Setiawan,082239108314,ratna.setiawan393@mail.id,Jaket Parasut Windbreaker,1,278000,27000,0,251000,shopee,delivered,paid
+ORD-10817,2026-11-28,Budi Cahyono,6281779108317,,Madu Hutan Sumbawa 500ml,1,164000,8000,35000,191000,shopee,delivered,paid
+ORD-10245,20/10/2026,Nanda Putra,6289586868410,nanda.putra245@gmail.com,Keripik Pisang Lampung 500g,3,48000,21000,0,123000,tokopedia,delivered,cod_pending
+ORD-10756,14/09/2026,Bayu Santoso,081524790683,,Tas Ransel Kanvas,1,320000,16000,35000,339000,tokopedia,delivered,paid
+ORD-10243,2026-09-15,Galih Puspita,6289575645462,galih.puspita243@outlook.com,Keripik Pisang Lampung 500g,1,48000,2000,22000,68000,shopee,delivered,paid
+ORD-10566,2026-11-18,Gita Kurniawan,081117851976,gita.kurniawan566@yahoo.co.id,Madu Hutan Sumbawa 500ml,3,164000,0,25000,517000,offline,delivered,cod_pending
+ORD-10487,06/09/2026,Arief Permana,089525532025,arief.permana487@example.id,Rak Buku Kayu Minimalis,4,340000,68000,15000,1307000,tokopedia,delivered,paid
+ORD-10940,2026-09-16,Putri Nugraha,081756657336,putri.nugraha940@gmail.com,Blender Mini Portable USB,1,175000,17000,15000,173000,shopee,shipped,paid
+ORD-10621,2026-09-05,Dimas Wijaya,087854116005,dimas.wijaya621@gmail.com,Blender Mini Portable USB,2,175000,17000,18000,351000,tiktok_shop,delivered,paid
+ORD-10758,2026-09-25,Fitri Kusuma,085833708904,fitri.kusuma758@mail.id,Blender Mini Portable USB,1,175000,26000,0,149000,tiktok_shop,cancelled,unpaid
+ORD-10833,2026-11-18,Reza Permata,081791196518,,Kopi Arabika Gayo 250g,2,86000,0,22000,194000,whatsapp,confirmed,paid
+ORD-10228,2026-11-18,Dimas Nugraha,6289565296657,dimas.nugraha228@gmail.com,Sepatu Lari Ringan,1,480000,24000,15000,471000,tiktok_shop,confirmed,paid
+ORD-10622,2026-10-14,Dimas Laksana,0812-9925-5596,dimas.laksana622@yahoo.co.id,Powerbank 10000mAh Slim,3,210000,63000,22000,589000,shopee,shipped,paid
+ORD-10517,2026-10-29,Siti Setiawan,081540129725,siti.setiawan517@example.id,Botol Minum Kaca 1L,2,56000,5000,12000,119000,tokopedia,delivered,paid
+ORD-10649,2026-11-26,Maya Prasetyo,085862487600,maya.prasetyo649@example.id,Mukena Katun Rayon,3,196000,88000,35000,535000,tokopedia,delivered,paid
+ORD-10128,12/11/2026,Ahmad Ananda,+14155552671,ahmad.ananda128@example.id,Sambal Roa Manado 200g,1,62000,6000,25000,81000,tokopedia,delivered,paid
+ORD-10463,2026-11-22,Agus Nugraha,082118448940,agus.nugraha463@outlook.com,Sambal Roa Manado 200g,1,62000,6000,22000,78000,tiktok_shop,confirmed,paid
+ORD-10435,2026-11-18,Rizky Gunawan,087844761889,rizky.gunawan435@outlook.com,Set Alat Masak Silikon,1,158000,7000,0,151000,whatsapp,delivered,paid
+ORD-10611,2026-10-30,Intan Permata,085836092407,intan.permata611@gmail.com,Mukena Katun Rayon,3,196000,0,30000,618000,tokopedia,delivered,paid
+ORD-10144,18/09/2026,Adi Utama,081964614193,,Sarung Tenun Samarinda,1,185000,0,18000,203000,shopee,delivered,unpaid
+ORD-10678,2026-10-04,Sri Maharani,087736630469,sri.maharani678@gmail.com,Mukena Katun Rayon,2,196000,39000,12000,365000,shopee,confirmed,paid
+ORD-10241,13/10/2026,Dewi Kusuma,+6287784371711,dewi.kusuma241@example.id,Rak Buku Kayu Minimalis,1,340000,0,9000,349000,shopee,shipped,paid
+ORD-10835,2026-10-23,Dewi Utama,082211830849,dewi.utama835@outlook.com,Kemeja Batik Pekalongan,1,246000,12000,0,234000,shopee,delivered,paid
+ORD-10283,23/10/2026,Ayu Mahendra,082135171649,,Keyboard Mechanical 75%,1,650000,0,22000,672000,shopee,delivered,paid
+ORD-10490,2026-10-05,Wulan Puspita,085773864322,,Sarung Tenun Samarinda,1,185000,0,30000,215000,shopee,delivered,paid
+ORD-10489,2026-09-14,Wahyu Kartono,0813-5881-6328,wahyu.kartono489@outlook.com,Keripik Pisang Lampung 500g,1,48000,2000,30000,76000,shopee,shipped,paid
+ORD-10767,2026-10-21,Rani Putra,083851516670,rani.putra767@example.id,Powerbank 10000mAh Slim,1,210000,10000,22000,222000,shopee,cancelled,failed
+ORD-10317,2026-11-04,Siti Putra,081791270313,siti.putra317@outlook.com,Powerbank 10000mAh Slim,1,210000,21000,35000,224000,tiktok_shop,delivered,paid
+ORD-10467,2026-10-09,Bagus Ananda,+6285877030603,,Lampu Meja LED Belajar,1,140000,21000,35000,154000,offline,delivered,paid
+ORD-10273,2026-09-06,Adi Halim,081954112109,adi.halim273@outlook.com,Sepatu Lari Ringan,3,480000,0,22000,1462000,tiktok_shop,delivered,paid
+ORD-10904,2026-09-11,Andi Ramadhan,089643282231,andi.ramadhan904@yahoo.co.id,Mukena Katun Rayon,3,196000,0,15000,603000,tiktok_shop,delivered,paid
+ORD-10213,21/09/2026,Mega Prasetyo,+6289679420474,mega.prasetyo213@yahoo.co.id,Headset Bluetooth ANC,1,390000,0,9000,399000,tiktok_shop,delivered,paid
+ORD-10084,2026-10-12,Ratna Hidayat,081326937148,ratna.hidayat84@outlook.com,Mukena Katun Rayon,1.5,196000,19000,35000,310000,shopee,delivered,paid
+ORD-10078,2026-10-29,Indah Susanto,+6287788831486,indah.susanto78@mail.id,Sambal Roa Manado 200g,0,62000,0,25000,25000,offline,pending,unpaid
+ORD-10451,2026-09-28,Reza Santoso,081961986593,reza.santoso451@yahoo.co.id,Sambal Roa Manado 200g,1,62000,0,15000,77000,shopee,delivered,paid
+ORD-10462,2026-09-15,Sri Hidayat,6289530199508,sri.hidayat462@gmail.com,Botol Minum Kaca 1L,1,56000,8000,35000,83000,offline,delivered,paid
+ORD-10082,2026-10-12,Agus Kurniawan,083817032877,agus.kurniawan82@gmail.com,Set Alat Masak Silikon,1.5,158000,7000,22000,252000,tokopedia,delivered,paid
+ORD-10288,2026-09-15,Wulan Prasetyo,089588222933,wulan.prasetyo288@mail.id,Rak Buku Kayu Minimalis,2,340000,68000,18000,630000,whatsapp,delivered,paid
+ORD-10411,2026-09-13,Lina Nugroho,087873155598,lina.nugroho411@outlook.com,Sepatu Lari Ringan,3,480000,72000,12000,1380000,tiktok_shop,shipped,paid
+ORD-10052,2026-10-08,Sri Halim,6289523769080,sri.halim52@mail.id,Sarung Tenun Samarinda,1,185000,0,0,170000,shopee,confirmed,paid
+ORD-10156,2026-11-08,Irfan Subekti,+6281739888974,irfan.subekti156@example.id,Jaket Parasut Windbreaker,2,278000,55000,25000,526000,tokopedia,shipped,failed
+ORD-10149,2026-10-28,Wulan Marlina,085350526484,wulan.marlina149@example.id,Sambal Roa Manado 200g,1,62000,0,0,62000,tiktok_shop,returned,paid
+ORD-10090,2026-11-07,Dewi Purba,087770887307,dewi.purba90@example.id,Sandal Kulit Pria,pcs,224000,67000,9000,614000,whatsapp,pending,unpaid
+ORD-10826,30/11/2026,Nanda Permana,082184916347,,Teh Hijau Matcha Premium,3,120000,54000,0,306000,shopee,shipped,paid
+ORD-10641,2026-11-26,Putri Santoso,0819-6989-9586,putri.santoso641@outlook.com,Skincare Serum Vitamin C,1,116000,0,9000,125000,shopee,returned,refunded
+ORD-10778,04/11/2026,Lestari Puspita,081226349251,lestari.puspita778@yahoo.co.id,Skincare Serum Vitamin C,3,116000,34000,18000,332000,whatsapp,shipped,paid
+ORD-10742,26 Okt 2026,Lestari Rahmawati,083852781724,lestari.rahmawati742@mail.id,Keyboard Mechanical 75%,2,650000,0,9000,1309000,tokopedia,delivered,cod_pending
+ORD-10425,2026-09-11,Bambang Siregar,081347292234,bambang.siregar425@example.id,Sepatu Lari Ringan,1,480000,0,12000,492000,whatsapp,shipped,paid
+ORD-10553,2026-11-09,Rani Mahendra,+6282250794416,,Kemeja Batik Pekalongan,2,246000,0,18000,510000,tokopedia,delivered,paid
+ORD-10840,2026-09-19,Rina Firmansyah,081585280767,,Sarung Tenun Samarinda,2,185000,0,12000,382000,tokopedia,confirmed,paid
+ORD-10162,2026-10-02,Eka Laksana,085396799390,eka.laksana162@example.id,Tumbler Stainless 500ml,1,96000,0,0,96000,shopee,delivered,refunded
+ORD-10607,2026-09-01,Bayu Ramadhan,081363584671,bayu.ramadhan607@example.id,Charger GaN 65W Fast,3,260000,39000,30000,771000,tokopedia,shipped,paid
+ORD-10944,2026-10-10,Dewi Yulianto,+6281317948672,dewi.yulianto944@mail.id,Tas Ransel Kanvas,2,320000,0,25000,665000,tiktok_shop,shipped,paid
+ORD-10186,06/11/2026,Putri Wicaksono,082269831384,putri.wicaksono186@outlook.com,Mukena Katun Rayon,1,196000,0,0,196000,instagram,delivered,paid
+ORD-10034,2026-10-02,Maya Yulianto,081371124923,maya.yulianto34@yahoo.co.id,Mukena Katun Rayon,2,196000,19000,25000,398000,shopee,shipped,paid
+ORD-10431,2026-09-14,Siti Ramadhan,+6285739449560,siti.ramadhan431@gmail.com,Kopi Arabika Gayo 250g,2,86000,0,15000,187000,offline,shipped,paid
+ORD-10158,16/11/2026,Siti Budiman,082215937353,siti.budiman158@yahoo.co.id,Sandal Kulit Pria,3,224000,0,12000,684000,tokopedia,confirmed,refunded
+ORD-10110,invalid-date,Ahmad Nugraha,+6289528628439,ahmad.nugraha110@outlook.com,Kopi Arabika Gayo 250g,3,86000,0,18000,276000,shopee,delivered,paid
+ORD-10609,2026-11-12,Ayu Puspita,6281242171352,ayu.puspita609@outlook.com,Botol Minum Kaca 1L,2,56000,0,15000,127000,whatsapp,delivered,paid
+ORD-10532,2026-10-02,Nanda Rahmawati,085286307568,nanda.rahmawati532@gmail.com,Blender Mini Portable USB,1,175000,8000,25000,192000,shopee,shipped,paid
+ORD-10208,2026-11-17,Fitri Ananda,085237574457,fitri.ananda208@mail.id,Botol Minum Kaca 1L,2,56000,0,30000,142000,tokopedia,delivered,paid
+ORD-10366,2026-10-09,Dian Laksana,+6285312912708,,Sepatu Lari Ringan,3,480000,144000,35000,1331000,tokopedia,shipped,paid
+ORD-10321,2026-10-25,Rahmat Pratama,+6283863345392,rahmat.pratama321@outlook.com,Sarung Tenun Samarinda,1,185000,18000,35000,202000,tokopedia,returned,refunded
+ORD-10093,2026-09-16,Adi Setiawan,087733581357,adi.setiawan93@yahoo.co.id,Blender Mini Portable USB,2,-175000,0,22000,-328000,shopee,pending,unpaid
+ORD-10340,2026-09-22,Rina Permata,087794728082,rina.permata340@gmail.com,Tumbler Stainless 500ml,1,96000,0,22000,118000,shopee,delivered,paid
+ORD-10055,2026-09-27,Rina Laksana,083898641164,rina.laksana55@outlook.com,Tumbler Stainless 500ml,1,96000,4000,30000,112000,tiktok_shop,delivered,paid
+ORD-10009,2026-09-02,Siti Hakim,083896028436,siti.hakim9@yahoo.co.id,Jaket Parasut Windbreaker,1,278000,41000,18000,255000,offline,confirmed,paid
+ORD-10596,2026-10-25,Intan Wibowo,081960211839,intan.wibowo596@gmail.com,Botol Minum Kaca 1L,1,56000,0,15000,71000,tokopedia,delivered,paid
+ORD-10088,29/09/2026,Ayu Prasetyo,+6285725419645,ayu.prasetyo88@mail.id,Bantal Leher Memory Foam,dua,92000,36000,35000,367000,shopee,pending,unpaid
+ORD-10647,2026-11-29,Ahmad Wijaya,085351458705,ahmad.wijaya647@example.id,Mukena Katun Rayon,2,196000,58000,15000,349000,tokopedia,shipped,paid
+ORD-10008,03/11/2026,Arief Budiman,081530514014,arief.budiman8@mail.id,Powerbank 10000mAh Slim,1,210000,10000,30000,230000,tokopedia,cancelled,failed
+ORD-10857,2026-11-09,Fajar Kusuma,+6281154649538,fajar.kusuma857@example.id,Mukena Katun Rayon,1,196000,19000,22000,199000,tokopedia,cancelled,unpaid
+ORD-10324,2026-10-22,Reza Subekti,085290191410,reza.subekti324@yahoo.co.id,Sambal Roa Manado 200g,1,62000,0,15000,77000,whatsapp,pending,unpaid
+ORD-10499,22/09/2026,Reza Nugroho,085768517739,reza.nugroho499@gmail.com,Bantal Leher Memory Foam,1,92000,0,0,92000,shopee,shipped,paid
+ORD-10134,2026-10-17,Putri Nugraha,008123456789,putri.nugraha134@example.id,Powerbank 10000mAh Slim,2,210000,0,12000,432000,offline,delivered,paid
+ORD-10918,18-09-2026,Yudi Cahyono,6285358483417,yudi.cahyono918@yahoo.co.id,Tas Ransel Kanvas,1,320000,0,30000,350000,tokopedia,delivered,paid
+ORD-10480,28-11-2026,Nanda Susanto,081566015266,nanda.susanto480@yahoo.co.id,Kopi Arabika Gayo 250g,1,86000,0,22000,108000,shopee,delivered,paid
+ORD-10325,2026-09-25,Ahmad Wijaya,089679231333,ahmad.wijaya325@gmail.com,Headset Bluetooth ANC,1,390000,0,12000,402000,shopee,delivered,paid
+ORD-10422,2026-11-01,Taufik Pratama,081587882357,taufik.pratama422@yahoo.co.id,Set Alat Masak Silikon,2,158000,0,30000,346000,tokopedia,delivered,paid
+ORD-10155,2026-11-22,Tari Putra,085761335545,,Keripik Pisang Lampung 500g,1,48000,7000,35000,76000,shopee,shipped,failed
+ORD-10872,2026-10-18,Indah Permata,089610213612,indah.permata872@gmail.com,Sambal Roa Manado 200g,1,62000,3000,15000,74000,shopee,delivered,paid
+ORD-10587,2026-10-25,Hendro Kusuma,6282195973808,hendro.kusuma587@example.id,Keyboard Mechanical 75%,2,650000,195000,30000,1135000,tokopedia,delivered,paid
+ORD-10780,2026-09-13,Rani Setiawan,085799617131,rani.setiawan780@gmail.com,Jaket Parasut Windbreaker,1,278000,13000,12000,277000,shopee,delivered,paid
+ORD-10764,2026-11-24,Mega Mahendra,085771572485,mega.mahendra764@example.id,Blender Mini Portable USB,2,175000,35000,30000,345000,shopee,shipped,paid
+ORD-10017,23/11/2026,Nurul Adiputra,081341726318,nurul.adiputra17@yahoo.co.id,Keripik Pisang Lampung 500g,3,48000,0,25000,169000,shopee,delivered,paid
+ORD-10931,2026-09-04,Mega Laksana,085264177562,,Sepatu Lari Ringan,2,480000,0,0,960000,shopee,delivered,cod_pending
+ORD-10801,2026-09-03,Intan Purba,087815961354,intan.purba801@mail.id,Bantal Leher Memory Foam,1,92000,0,0,92000,tokopedia,delivered,paid
+ORD-10863,2026-11-08,Rahmat Laksana,087756563019,rahmat.laksana863@example.id,Keyboard Mechanical 75%,1,650000,65000,35000,620000,whatsapp,confirmed,paid
+ORD-10454,2026-11-15,Bayu Wibowo,0811-6607-2388,bayu.wibowo454@mail.id,Set Alat Masak Silikon,2,158000,0,25000,341000,tokopedia,delivered,paid
+ORD-10939,29/10/2026,Sari Gunawan,085379668788,sari.gunawan939@mail.id,Sambal Roa Manado 200g,1,62000,6000,12000,68000,shopee,cancelled,failed
+ORD-10595,2026-10-18,Nanda Saputra,089573586743,nanda.saputra595@outlook.com,Sambal Roa Manado 200g,1,62000,0,15000,77000,tokopedia,delivered,paid
+ORD-10530,2026-10-20,Maya Marlina,+6287722109438,maya.marlina530@outlook.com,Tas Ransel Kanvas,1,320000,16000,9000,313000,shopee,delivered,paid
+ORD-10968,04/09/2026,Sari Kusuma,+6285854058573,sari.kusuma28@example.id,Headset Bluetooth ANC,2,390000,39000,35000,776000,shopee,delivered,paid
+ORD-10161,2026-09-24,Wulan Susanto,+6289542342202,wulan.susanto161@yahoo.co.id,Jaket Parasut Windbreaker,3,278000,83000,25000,776000,offline,shipped,refunded
+ORD-10574,2026-11-16,Hendro Purba,081911131640,hendro.purba574@yahoo.co.id,Jaket Parasut Windbreaker,1,278000,41000,0,237000,tiktok_shop,shipped,paid
+ORD-10567,2026-10-01,Wulan Wijaya,082276166580,wulan.wijaya567@gmail.com,Sepatu Lari Ringan,1,480000,24000,35000,491000,tokopedia,delivered,paid
+ORD-10205,25/10/2026,Sri Halim,089519506414,sri.halim205@gmail.com,Kemeja Batik Pekalongan,1,246000,0,12000,258000,tokopedia,confirmed,paid
+ORD-10053,2026-09-09,Irfan Setiawan,081387446468,irfan.setiawan53@yahoo.co.id,Charger GaN 65W Fast,3,260000,0,15000,800000,shopee,confirmed,paid
+ORD-10423,2026-10-02,Maya Cahyono,085292280717,maya.cahyono423@gmail.com,Sarung Tenun Samarinda,1,185000,9000,22000,198000,tokopedia,cancelled,unpaid
+ORD-10594,2026-09-27,Tari Firmansyah,089599053757,tari.firmansyah594@mail.id,Sandal Kulit Pria,3,224000,67000,22000,627000,tokopedia,delivered,paid
+ORD-10579,2026-10-11,Adi Puspita,082154923454,adi.puspita579@gmail.com,Set Alat Masak Silikon,1,158000,23000,25000,160000,offline,pending,unpaid
+ORD-10743,2026-10-03,Rani Putra,+6285291051682,rani.putra743@outlook.com,Headset Bluetooth ANC,1,390000,0,12000,402000,tiktok_shop,delivered,paid
+ORD-10482,25/10/2026,Sri Hakim,+6281312524153,sri.hakim482@gmail.com,Keyboard Mechanical 75%,1,650000,97000,35000,588000,tokopedia,delivered,paid
+ORD-10964,2026-11-02,Kartika Halim,085838884210,kartika.halim964@example.id,Lampu Meja LED Belajar,1,140000,14000,25000,151000,shopee,delivered,paid
+ORD-10403,22/09/2026,Rahmat Wijaya,085835149571,,Sandal Kulit Pria,1,224000,0,0,224000,shopee,delivered,paid
+ORD-10219,2026-10-23,Agus Lestari,+6285795354668,,Lampu Meja LED Belajar,1,140000,21000,25000,144000,whatsapp,shipped,paid
+ORD-10842,2026-11-11,Mega Susanto,0895-5201-2319,mega.susanto842@mail.id,Mukena Katun Rayon,1,196000,19000,9000,186000,whatsapp,delivered,paid
+ORD-10002,11 Nov 2026,Dedi Susanto,087739587039,dedi.susanto2@gmail.com,Sandal Kulit Pria,2,224000,67000,25000,406000,tokopedia,delivered,paid
+ORD-10419,2026-09-23,Maya Halim,082184547422,,Madu Hutan Sumbawa 500ml,1,164000,24000,12000,152000,shopee,delivered,paid
+ORD-10925,2026-09-30,Dewi Prasetyo,6281128429726,,Kemeja Batik Pekalongan,3,246000,36000,0,702000,tokopedia,confirmed,paid
+ORD-10576,2026-09-15,Fajar Wibowo,089676305077,fajar.wibowo576@outlook.com,Rak Buku Kayu Minimalis,2,340000,68000,12000,624000,shopee,delivered,paid
+ORD-10859,2026-11-21,Wahyu Adiputra,085246743866,wahyu.adiputra859@mail.id,Charger GaN 65W Fast,3,260000,0,30000,810000,shopee,pending,unpaid
+ORD-10664,2026-09-22,Gita Purba,+6281956328320,gita.purba664@outlook.com,Bantal Leher Memory Foam,2,92000,9000,30000,205000,tokopedia,delivered,paid
+ORD-10196,09/11/2026,Dewi Rahmawati,+6281597734330,dewi.rahmawati196@gmail.com,Jaket Parasut Windbreaker,1,278000,0,30000,308000,whatsapp,delivered,paid
+ORD-10223,2026-10-23,Bagus Susanto,085737868462,bagus.susanto223@gmail.com,Tumbler Stainless 500ml,1,96000,14000,18000,100000,whatsapp,shipped,paid
+ORD-10658,2026-11-24,Nurul Ramadhan,081787453221,nurul.ramadhan658@example.id,Powerbank 10000mAh Slim,1,210000,0,9000,219000,tiktok_shop,delivered,paid
+ORD-10794,2026-09-30,Agus Budiman,081136330066,,Rak Buku Kayu Minimalis,2,340000,0,35000,715000,tokopedia,delivered,paid
+ORD-10543,2026-11-03,Galih Maharani,082184736526,galih.maharani543@example.id,Headset Bluetooth ANC,2,390000,0,35000,815000,shopee,delivered,paid
+ORD-10137,2026-09-03,Indah Permata,+6581234567,indah.permata137@gmail.com,Powerbank 10000mAh Slim,1,210000,31000,15000,194000,tiktok_shop,shipped,paid
+ORD-10409,2026-11-09,Lestari Budiman,081713891332,lestari.budiman409@gmail.com,Keripik Pisang Lampung 500g,1,48000,2000,25000,71000,shopee,shipped,paid
+ORD-10334,11 Okt 2026,Sri Adiputra,081138286706,sri.adiputra334@example.id,Powerbank 10000mAh Slim,3,210000,0,35000,665000,shopee,delivered,paid
+ORD-10928,24/10/2026,Irfan Gunawan,0857-5837-1054,irfan.gunawan928@mail.id,Sambal Roa Manado 200g,1,62000,9000,9000,62000,tiktok_shop,confirmed,paid
+ORD-10373,25/11/2026,Joko Rahmawati,085756749089,joko.rahmawati373@gmail.com,Sandal Kulit Pria,1,224000,0,30000,254000,tokopedia,delivered,paid
+ORD-10475,2026-09-23,Mega Maharani,+6281126019511,mega.maharani475@gmail.com,Powerbank 10000mAh Slim,2,210000,42000,30000,408000,tokopedia,confirmed,paid
+ORD-10600,2026-11-23,Nadia Hidayat,085840545068,nadia.hidayat600@mail.id,Skincare Serum Vitamin C,1,116000,11000,30000,135000,tiktok_shop,delivered,paid
+ORD-10455,2026-09-13,Lestari Setiawan,082221152355,lestari.setiawan455@mail.id,Keyboard Mechanical 75%,1,650000,0,15000,665000,tiktok_shop,delivered,paid
+ORD-10464,25/11/2026,Sri Subekti,087871472671,sri.subekti464@example.id,Tas Ransel Kanvas,2,320000,0,30000,670000,tokopedia,delivered,paid
+ORD-10472,2026-09-21,Tari Rahmawati,+6287728732457,tari.rahmawati472@yahoo.co.id,Keyboard Mechanical 75%,1,650000,65000,22000,607000,shopee,cancelled,unpaid
+ORD-10428,2026-11-08,Dian Purba,085873698335,dian.purba428@mail.id,Kopi Arabika Gayo 250g,1,86000,4000,25000,107000,tiktok_shop,cancelled,unpaid
+ORD-10432,2026-09-16,Arief Wijaya,081760460287,,Charger GaN 65W Fast,2,260000,0,9000,529000,tiktok_shop,delivered,paid
+ORD-10416,2026-09-18,Rani Adiputra,081798701999,rani.adiputra416@mail.id,Powerbank 10000mAh Slim,2,210000,0,15000,435000,tiktok_shop,delivered,paid
+ORD-10214,2026-10-05,Nanda Cahyono,083887396877,nanda.cahyono214@outlook.com,Headset Bluetooth ANC,1,390000,39000,12000,363000,tokopedia,delivered,paid
+ORD-10362,2026-11-07,Ahmad Cahyono,0852-2046-0308,,Kemeja Batik Pekalongan,1,246000,0,35000,281000,tokopedia,delivered,paid
+ORD-10129,2026-11-09,Fitri Nugroho,0812-ABCD-890,fitri.nugroho129@example.id,Jaket Parasut Windbreaker,1,278000,0,12000,290000,tokopedia,delivered,paid
+ORD-10873,20/10/2026,Rizky Kurniawan,087730232996,rizky.kurniawan873@mail.id,Teh Hijau Matcha Premium,1,120000,6000,12000,126000,shopee,shipped,paid
+ORD-10233,07/11/2026,Maya Adiputra,085392427773,maya.adiputra233@yahoo.co.id,Lampu Meja LED Belajar,1,140000,0,12000,152000,tiktok_shop,confirmed,paid
+ORD-10555,25/11/2026,Taufik Wibowo,081760689435,taufik.wibowo555@example.id,Blender Mini Portable USB,2,175000,0,30000,380000,shopee,shipped,paid
+ORD-10421,2026-10-20,Hendro Lestari,081967011913,hendro.lestari421@yahoo.co.id,Mukena Katun Rayon,1,196000,9000,35000,222000,tokopedia,delivered,paid
+ORD-10471,2026-10-20,Indah Adiputra,085256294407,,Bantal Leher Memory Foam,1,92000,13000,30000,109000,tiktok_shop,delivered,paid
+ORD-10044,2026-09-21,Galih Gunawan,081151870192,,Keripik Pisang Lampung 500g,1,48000,7000,15000,74000,shopee,shipped,paid
+ORD-10603,13/10/2026,Rahmat Wijaya,085861179711,rahmat.wijaya603@outlook.com,Keripik Pisang Lampung 500g,1,48000,0,22000,70000,tokopedia,delivered,paid
+ORD-10308,2026-09-28,Ahmad Utama,6283882943217,ahmad.utama308@yahoo.co.id,Headset Bluetooth ANC,1,390000,39000,18000,369000,shopee,delivered,paid
+ORD-10443,2026-11-26,Irfan Permana,081587304983,irfan.permana443@yahoo.co.id,Sandal Kulit Pria,1,224000,0,22000,246000,shopee,delivered,paid
+ORD-10022,02 Okt 2026,Indah Nugraha,+6281968812137,indah.nugraha22@outlook.com,Sambal Roa Manado 200g,1,62000,9000,35000,88000,shopee,shipped,paid
+ORD-10377,2026-11-24,Indah Gunawan,6281149258091,indah.gunawan377@yahoo.co.id,Keripik Pisang Lampung 500g,1,48000,7000,9000,50000,whatsapp,delivered,paid
+ORD-10740,2026-10-17,Bagus Laksana,081153961638,bagus.laksana740@yahoo.co.id,Sepatu Lari Ringan,1,480000,0,9000,489000,tokopedia,delivered,paid
+ORD-10264,2026-09-21,Mega Firmansyah,081792474074,mega.firmansyah264@mail.id,Sarung Tenun Samarinda,1,185000,0,35000,220000,shopee,delivered,paid
+ORD-10703,2026-09-03,Indah Utama,6289527930505,indah.utama703@example.id,Headset Bluetooth ANC,3,390000,0,18000,1188000,tokopedia,confirmed,paid
+,2026-11-11,Dimas Wibowo,089632761034,dimas.wibowo179@example.id,Botol Minum Kaca 1L,1,56000,0,9000,65000,shopee,delivered,paid
+ORD-10962,2026-11-17,Dian Prasetyo,082272449688,dian.prasetyo962@mail.id,Powerbank 10000mAh Slim,1,210000,21000,25000,214000,shopee,returned,refunded
+ORD-10148,2026-09-23,Reza Puspita,087779159799,reza.puspita148@gmail.com,Tas Ransel Kanvas,4,320000,64000,22000,1238000,offline,returned,paid
+ORD-10626,2026-10-09,Ratna Susanto,+6281784202557,ratna.susanto626@mail.id,Botol Minum Kaca 1L,1,56000,2000,35000,89000,tokopedia,delivered,paid
+ORD-10369,2026-10-15,Kartika Putra,+6281540429530,kartika.putra369@gmail.com,Sambal Roa Manado 200g,2,62000,6000,0,118000,shopee,delivered,paid
+ORD-10899,29/09/2026,Indah Wibowo,085749086658,indah.wibowo899@outlook.com,Sambal Roa Manado 200g,1,62000,9000,30000,83000,tiktok_shop,delivered,paid
+ORD-10610,2026-09-16,Indah Cahyono,+6281577698729,indah.cahyono610@mail.id,Tas Ransel Kanvas,1,320000,32000,0,288000,tokopedia,delivered,paid
+ORD-10890,2026-11-03,Wulan Santoso,085270324953,,Keripik Pisang Lampung 500g,1,48000,4000,22000,66000,tiktok_shop,shipped,paid
+ORD-10708,2026-10-22,Reza Budiman,082262652401,reza.budiman708@outlook.com,Powerbank 10000mAh Slim,3,210000,94000,30000,566000,tokopedia,shipped,paid
+ORD-10024,07 Sep 2026,Arief Rahmawati,083815917225,arief.rahmawati24@example.id,Tas Ransel Kanvas,2,320000,64000,25000,601000,tokopedia,delivered,paid
+ORD-10009,2026-09-02,Siti Hakim,083896028436,siti.hakim9@yahoo.co.id,Jaket Parasut Windbreaker,1,278000,41000,18000,255000,offline,confirmed,paid
+ORD-10891,2026-09-13,Intan Wicaksono,087766139192,intan.wicaksono891@outlook.com,Skincare Serum Vitamin C,1,116000,11000,35000,140000,offline,shipped,paid
+ORD-10960,12/11/2026,Dedi Putra,081979601473,dedi.putra960@mail.id,Set Alat Masak Silikon,1,158000,0,18000,176000,tokopedia,delivered,paid
+ORD-10244,2026-10-04,Dian Marlina,+6281230284415,dian.marlina244@gmail.com,Rak Buku Kayu Minimalis,1,340000,34000,25000,331000,offline,shipped,paid
+ORD-10461,2026-10-08,Lestari Yulianto,085718808386,,Tumbler Stainless 500ml,1,96000,0,18000,114000,offline,delivered,paid
+ORD-10629,2026-11-30,Mega Pratama,081297363169,mega.pratama629@yahoo.co.id,Skincare Serum Vitamin C,1,116000,0,0,116000,tiktok_shop,shipped,paid
+ORD-10877,2026-10-29,Kartika Budiman,087847811007,,Jaket Parasut Windbreaker,1,278000,27000,22000,273000,shopee,delivered,paid
+ORD-10396,2026-11-10,Angga Nugraha,089528058430,,Lampu Meja LED Belajar,1,140000,14000,15000,141000,tiktok_shop,shipped,paid
+ORD-10586,19/09/2026,Maya Nugroho,085349065941,maya.nugroho586@outlook.com,Rak Buku Kayu Minimalis,2,340000,0,15000,695000,tokopedia,confirmed,paid
+ORD-10488,2026-09-25,Angga Saputra,085734064874,angga.saputra488@gmail.com,Keripik Pisang Lampung 500g,1,48000,7000,9000,50000,shopee,delivered,paid
+ORD-10021,2026-10-29,Gita Cahyono,081171510041,gita.cahyono21@gmail.com,Tumbler Stainless 500ml,1,96000,9000,18000,105000,shopee,delivered,paid
+ORD-10076,2026-11-08,Bagus Santoso,085745186708,bagus.santoso76@example.id,Kemeja Batik Pekalongan,0,246000,0,0,0,tokopedia,pending,unpaid
+ORD-10559,06/11/2026,Bayu Hakim,0857-5092-6285,bayu.hakim559@mail.id,Kopi Arabika Gayo 250g,2,86000,0,25000,197000,shopee,delivered,cod_pending
+ORD-10578,2026-11-23,Andi Permana,087764609958,andi.permana578@mail.id,Sarung Tenun Samarinda,1,185000,0,15000,200000,shopee,pending,unpaid
+ORD-10750,2026-09-14,Gita Rahmawati,082232842710,gita.rahmawati750@example.id,Bantal Leher Memory Foam,4,92000,55000,0,313000,shopee,confirmed,paid
+ORD-10230,06/10/2026,Andi Saputra,+6289657973830,,Tas Ransel Kanvas,1,320000,48000,15000,287000,shopee,confirmed,paid
+ORD-10719,2026-11-25,Arief Prasetyo,087872879488,,Jaket Parasut Windbreaker,1,278000,0,9000,287000,whatsapp,pending,unpaid
+ORD-10581,2026-09-07,Hadi Subekti,+6282219785926,hadi.subekti581@gmail.com,Sambal Roa Manado 200g,1,62000,0,9000,71000,offline,pending,unpaid
+ORD-10397,2026-11-20,Nanda Firmansyah,6289591171931,,Botol Minum Kaca 1L,1,56000,0,18000,74000,tokopedia,returned,refunded
+ORD-10060,12-10-2026,Sari Gunawan,081954265498,sari.gunawan60@mail.id,Sandal Kulit Pria,2,224000,22000,9000,425000,shopee,delivered,paid
+ORD-10887,2026-10-30,Agus Hidayat,081993787448,agus.hidayat887@gmail.com,Sandal Kulit Pria,4,224000,89000,30000,837000,offline,delivered,paid
+ORD-10004,2026-11-20,Reza Pratama,082119335534,reza.pratama4@example.id,Tumbler Stainless 500ml,3,96000,0,25000,313000,shopee,shipped,paid
+ORD-10795,2026-09-17,Kartika Rahmawati,081725513314,,Headset Bluetooth ANC,1,390000,0,25000,415000,whatsapp,delivered,paid
+ORD-10007,2026-11-22,Lina Hidayat,083828740864,lina.hidayat7@example.id,Set Alat Masak Silikon,2,158000,31000,25000,310000,tokopedia,returned,refunded
+ORD-10240,2026-09-10,Putri Firmansyah,0853-8972-9429,,Mukena Katun Rayon,1,196000,29000,12000,179000,tokopedia,delivered,paid
+ORD-10861,2026-09-25,Wahyu Halim,085217158543,wahyu.halim861@example.id,Mouse Wireless Ergonomis,2,150000,15000,15000,300000,whatsapp,delivered,paid
+ORD-10015,13/09/2026,Ayu Rahmawati,085766851760,,Teh Hijau Matcha Premium,2,120000,36000,9000,213000,shopee,shipped,paid
+ORD-10950,25/11/2026,Fajar Gunawan,089585251955,fajar.gunawan950@outlook.com,Blender Mini Portable USB,3,175000,78000,25000,472000,shopee,delivered,paid
+ORD-10696,2026-10-05,Rina Susanto,+6281512846476,rina.susanto696@example.id,Kemeja Batik Pekalongan,1,246000,12000,12000,246000,shopee,delivered,paid
+ORD-10897,2026-10-04,Wulan Wicaksono,081532676550,wulan.wicaksono897@yahoo.co.id,Skincare Serum Vitamin C,2,116000,0,18000,250000,shopee,shipped,paid
+ORD-10174,,Galih Kartono,+6282286060638,galih.kartono174@outlook.com,Lampu Meja LED Belajar,1,140000,21000,12000,131000,tiktok_shop,shipped,paid
+ORD-10634,2026-09-08,Wahyu Kurniawan,0821-4480-9624,,Jaket Parasut Windbreaker,2,278000,55000,9000,510000,whatsapp,delivered,paid
+ORD-10018,2026-10-29,Fitri Rahmawati,089530776478,fitri.rahmawati18@gmail.com,Charger GaN 65W Fast,2,260000,0,22000,542000,shopee,shipped,paid
+ORD-10832,2026-10-25,Irfan Mahendra,081246012929,irfan.mahendra832@gmail.com,Botol Minum Kaca 1L,1,56000,0,12000,68000,tokopedia,confirmed,paid
+ORD-10711,2026-10-11,Arief Nugroho,+6281157868637,,Blender Mini Portable USB,1,175000,8000,22000,189000,offline,shipped,paid
+ORD-10763,2026-10-08,Dian Subekti,+6289632455261,dian.subekti763@gmail.com,Botol Minum Kaca 1L,2,56000,0,30000,142000,tokopedia,delivered,paid
+ORD-10067,2026-11-15,Hadi Gunawan,087823383077,hadi.gunawan67@yahoo.co.id,Madu Hutan Sumbawa 500ml,3,164000,0,9000,511000,tokopedia,cancelled,failed
+ORD-10793,18/11/2026,Arief Utama,089527376441,arief.utama793@gmail.com,Sarung Tenun Samarinda,1,185000,27000,22000,180000,tokopedia,delivered,paid
+ORD-10059,2026-09-06,Wulan Kurniawan,089579654147,,Tas Ransel Kanvas,4,320000,64000,30000,1231000,offline,delivered,paid
+ORD-10686,2026-09-17,Fitri Anggraini,+6281235526992,fitri.anggraini686@outlook.com,Blender Mini Portable USB,4,175000,0,30000,730000,tiktok_shop,delivered,paid
+ORD-10561,2026-11-17,Bambang Halim,089695424250,bambang.halim561@mail.id,Mouse Wireless Ergonomis,3,150000,0,9000,459000,tiktok_shop,shipped,paid
+ORD-10694,2026-09-13,Intan Purba,+6281124768716,intan.purba694@gmail.com,Mouse Wireless Ergonomis,1,150000,0,18000,168000,shopee,shipped,paid
+ORD-10165,2026-10-30,,085337263310,ayu.saputra165@outlook.com,Skincare Serum Vitamin C,2,116000,0,18000,250000,tokopedia,shipped,paid
+ORD-10571,2026-09-12,Irfan Hakim,0817-8468-9357,,Keyboard Mechanical 75%,2,650000,0,22000,1322000,tokopedia,cancelled,failed
+ORD-10851,2026-11-05,Lestari Rahmawati,089553901191,lestari.rahmawati851@yahoo.co.id,Bantal Leher Memory Foam,1,92000,4000,30000,118000,tokopedia,confirmed,paid
+ORD-10972,2026-09-23,Reza Wibowo,+6285264502486,reza.wibowo32@example.id,Keyboard Mechanical 75%,1,650000,65000,22000,607000,tokopedia,delivered,paid
+ORD-10617,02-09-2026,Intan Laksana,087839540811,intan.laksana617@outlook.com,Headset Bluetooth ANC,1,390000,0,25000,415000,shopee,shipped,paid
+ORD-10252,2026-11-06,Indah Budiman,089631336920,indah.budiman252@mail.id,Mouse Wireless Ergonomis,2,150000,30000,0,270000,shopee,delivered,cod_pending
+ORD-10019,2026-11-07,Budi Budiman,6289620752378,budi.budiman19@gmail.com,Rak Buku Kayu Minimalis,3,340000,51000,9000,978000,offline,shipped,paid
+ORD-10963,2026-10-28,Putri Budiman,6285773971718,putri.budiman963@example.id,Tumbler Stainless 500ml,4,96000,0,18000,402000,offline,shipped,paid
+ORD-10026,11 Nov 2026,Joko Yulianto,6281741774346,,Tas Ransel Kanvas,3,320000,0,12000,972000,tiktok_shop,delivered,paid
+ORD-10450,2026-09-15,Gita Lestari,+6281541825487,,Keripik Pisang Lampung 500g,3,48000,0,30000,174000,tokopedia,delivered,paid
+ORD-10344,2026-10-31,Lina Susanto,083883624500,,Mukena Katun Rayon,1,196000,19000,30000,207000,tokopedia,shipped,paid
+ORD-10200,2026-09-12,Irfan Siregar,083859535894,irfan.siregar200@outlook.com,Kopi Arabika Gayo 250g,3,86000,38000,9000,229000,tiktok_shop,delivered,paid
+ORD-10643,2026-10-13,Dian Wibowo,081396434410,,Set Alat Masak Silikon,2,158000,15000,35000,336000,offline,delivered,paid
+ORD-10702,2026-10-24,Putri Setiawan,089581467508,putri.setiawan702@gmail.com,Charger GaN 65W Fast,2,260000,52000,15000,483000,tiktok_shop,delivered,paid
+ORD-10231,08/09/2026,Wulan Lestari,6285857621071,,Tas Ransel Kanvas,1,320000,32000,22000,310000,tiktok_shop,shipped,paid
+ORD-10066,2026-10-20,Dian Putra,+6281252704903,dian.putra66@mail.id,Keripik Pisang Lampung 500g,4,48000,28000,12000,161000,tokopedia,delivered,paid
+ORD-10518,2026-10-07,Tari Kusuma,087734208834,tari.kusuma518@example.id,Sepatu Lari Ringan,1,480000,24000,15000,471000,tokopedia,shipped,paid
+ORD-10943,2026-09-26,Fajar Budiman,085849795077,fajar.budiman943@mail.id,Sarung Tenun Samarinda,1,185000,0,18000,203000,shopee,delivered,paid
+ORD-10682,2026-10-13,Galih Hakim,081599784619,galih.hakim682@yahoo.co.id,Lampu Meja LED Belajar,1,140000,0,35000,175000,tokopedia,delivered,paid
+ORD-10390,2026-09-26,Lina Firmansyah,083853496580,,Tas Ransel Kanvas,2,320000,0,9000,649000,shopee,delivered,paid
+ORD-10401,2026-10-31,Ahmad Halim,089530855594,,Bantal Leher Memory Foam,3,92000,13000,25000,288000,whatsapp,delivered,paid
+ORD-10058,2026-11-03,Lestari Firmansyah,+6281267985905,lestari.firmansyah58@gmail.com,Tumbler Stainless 500ml,1,96000,14000,0,117000,offline,shipped,paid
+ORD-10660,2026-09-21,Irfan Santoso,081344115380,,Mouse Wireless Ergonomis,1,150000,0,18000,168000,offline,shipped,paid
+ORD-10747,2026-11-13,Agus Nugraha,+6281196391469,agus.nugraha747@gmail.com,Jaket Parasut Windbreaker,1,278000,13000,0,265000,whatsapp,pending,unpaid
+ORD-10474,2026-10-09,Rani Nugroho,+6289585065432,rani.nugroho474@gmail.com,Mouse Wireless Ergonomis,1,150000,22000,30000,158000,shopee,shipped,paid
+ORD-10359,2026-11-07,Siti Setiawan,081792280734,siti.setiawan359@example.id,Kemeja Batik Pekalongan,1,246000,36000,9000,219000,shopee,pending,unpaid
+,10/09/2026,Indah Mahendra,082293890601,indah.mahendra180@mail.id,Kemeja Batik Pekalongan,1,246000,0,25000,271000,shopee,shipped,paid
+ORD-10257,2026-11-14,Ayu Adiputra,0896-9889-9843,ayu.adiputra257@outlook.com,Sambal Roa Manado 200g,2,62000,0,18000,142000,tiktok_shop,delivered,paid
+ORD-10350,2026-09-30,Arief Hidayat,081176247126,arief.hidayat350@mail.id,Headset Bluetooth ANC,1,390000,0,22000,412000,shopee,confirmed,paid
+ORD-10157,2026-10-15,Bayu Marlina,082125145751,bayu.marlina157@outlook.com,Sandal Kulit Pria,3,224000,0,15000,687000,shopee,shipped,failed
+ORD-10015,13/09/2026,Ayu Rahmawati,085766851760,,Teh Hijau Matcha Premium,2,120000,36000,9000,213000,shopee,shipped,paid
+ORD-10583,2026-11-19,Wulan Putra,+6282290473708,wulan.putra583@mail.id,Keripik Pisang Lampung 500g,1,48000,2000,9000,55000,shopee,pending,unpaid
+ORD-10045,2026-09-14,Sri Nugroho,+6281585958181,sri.nugroho45@mail.id,Rak Buku Kayu Minimalis,1,340000,34000,22000,346000,shopee,delivered,paid
+ORD-10326,2026-11-25,Irfan Puspita,082179490249,irfan.puspita326@gmail.com,Bantal Leher Memory Foam,1,92000,9000,22000,105000,tokopedia,confirmed,paid
+ORD-10216,2026-09-05,Putri Putra,082253191535,,Lampu Meja LED Belajar,1,140000,0,22000,162000,shopee,shipped,paid
+ORD-10016,2026-09-14,Dimas Kusuma,082181979055,dimas.kusuma16@example.id,Jaket Parasut Windbreaker,1,278000,0,30000,308000,tiktok_shop,confirmed,paid
+ORD-10516,22/09/2026,Andi Puspita,087790583348,andi.puspita516@example.id,Tas Ransel Kanvas,3,320000,0,0,960000,tiktok_shop,delivered,paid
+ORD-10744,2026-10-02,Angga Laksana,085759924201,angga.laksana744@gmail.com,Lampu Meja LED Belajar,2,140000,42000,22000,260000,shopee,shipped,paid
+ORD-10748,2026-11-22,Agus Cahyono,+6289522766765,agus.cahyono748@example.id,Sepatu Lari Ringan,1,480000,0,25000,505000,shopee,confirmed,paid
+ORD-10612,2026-10-02,Taufik Ramadhan,+6281773188059,taufik.ramadhan612@yahoo.co.id,Kopi Arabika Gayo 250g,2,86000,0,18000,190000,shopee,confirmed,paid
+ORD-10453,23/10/2026,Nanda Setiawan,082189400640,nanda.setiawan453@gmail.com,Set Alat Masak Silikon,1,158000,0,15000,173000,shopee,shipped,paid
+ORD-10147,2026-11-04,Lina Marlina,082125119192,lina.marlina147@example.id,Mukena Katun Rayon,1,196000,29000,22000,189000,tiktok_shop,delivered,unpaid
+ORD-10449,2026-09-21,Agus Setiawan,089625577992,agus.setiawan449@mail.id,Charger GaN 65W Fast,2,260000,26000,15000,509000,tiktok_shop,delivered,cod_pending
+ORD-10816,2026-11-20,Yudi Kusuma,081970944129,yudi.kusuma816@example.id,Sandal Kulit Pria,2,224000,22000,9000,435000,shopee,delivered,paid
+ORD-10631,06/11/2026,Dedi Rahmawati,081967293719,dedi.rahmawati631@outlook.com,Rak Buku Kayu Minimalis,3,340000,102000,18000,936000,tiktok_shop,confirmed,paid
+ORD-10447,2026-11-19,Indah Susanto,089639430744,indah.susanto447@yahoo.co.id,Sepatu Lari Ringan,1,480000,0,12000,492000,tiktok_shop,cancelled,failed
+ORD-10248,2026-09-02,Sri Yulianto,089666316931,sri.yulianto248@outlook.com,Charger GaN 65W Fast,2,260000,0,9000,529000,tokopedia,delivered,paid
+ORD-10070,2026-10-23,Rahmat Kurniawan,081933497411,,Powerbank 10000mAh Slim,2,210000,21000,12000,416000,shopee,shipped,paid
+ORD-10086,2026-09-20,Siti Saputra,+6281322243983,siti.saputra86@gmail.com,Set Alat Masak Silikon,-2,158000,0,35000,-281000,shopee,cancelled,unpaid
+ORD-10189,2026-09-30,Irfan Kurniawan,081995963619,irfan.kurniawan189@outlook.com,Keyboard Mechanical 75%,1,650000,32000,25000,643000,shopee,in_transit,unpaid
+ORD-10398,2026-09-17,Reza Wibowo,+6289579753731,reza.wibowo398@yahoo.co.id,Powerbank 10000mAh Slim,1,210000,0,15000,225000,shopee,delivered,paid
+ORD-10039,2026-09-03,Wulan Wibowo,085874019136,wulan.wibowo39@mail.id,Madu Hutan Sumbawa 500ml,1,164000,24000,35000,210000,tiktok_shop,delivered,cod_pending
+ORD-10235,28 Nov 2026,Reza Prasetyo,082299326148,reza.prasetyo235@example.id,Set Alat Masak Silikon,2,158000,0,12000,328000,tiktok_shop,cancelled,unpaid
+ORD-10115,2027-05-18,Ahmad Nugraha,+6282115879578,,Lampu Meja LED Belajar,3,140000,42000,25000,403000,offline,delivered,paid
+ORD-10885,2026-10-20,Maya Utama,081156030066,maya.utama885@mail.id,Mouse Wireless Ergonomis,1,150000,22000,30000,158000,shopee,shipped,paid
+ORD-10491,2026-11-20,Bambang Ananda,+6281517093731,bambang.ananda491@gmail.com,Tas Ransel Kanvas,1,320000,48000,22000,294000,shopee,shipped,paid
+ORD-10481,06-11-2026,Wulan Permata,081950894029,wulan.permata481@yahoo.co.id,Mouse Wireless Ergonomis,3,150000,0,15000,465000,shopee,delivered,paid
+ORD-10037,2026-10-04,Wulan Maharani,083879967676,wulan.maharani37@mail.id,Tumbler Stainless 500ml,2,96000,0,18000,200000,shopee,delivered,cod_pending
+ORD-10937,2026-11-21,Ahmad Maharani,081963252708,ahmad.maharani937@mail.id,Headset Bluetooth ANC,1,390000,39000,25000,376000,tokopedia,delivered,paid
+ORD-10131,13-09-2026,Andi Nugraha,N/A,,Tas Ransel Kanvas,2,320000,64000,22000,598000,shopee,delivered,paid
+ORD-10878,2026-09-04,Nurul Marlina,081949357964,nurul.marlina878@example.id,Botol Minum Kaca 1L,2,56000,11000,9000,110000,tokopedia,delivered,paid
+ORD-10854,2026-09-26,Lestari Pratama,089636157506,lestari.pratama854@gmail.com,Headset Bluetooth ANC,3,390000,117000,0,1053000,tokopedia,delivered,paid
+ORD-10569,2026-09-19,Indah Susanto,081942905017,indah.susanto569@outlook.com,Jaket Parasut Windbreaker,1,278000,13000,18000,283000,tiktok_shop,delivered,paid
+ORD-10089,2026-10-05,Agus Kurniawan,6283851471222,agus.kurniawan89@yahoo.co.id,Mouse Wireless Ergonomis,satu,150000,15000,9000,294000,shopee,pending,unpaid
+ORD-10207,2026-09-28,Arief Gunawan,081726529882,arief.gunawan207@mail.id,Lampu Meja LED Belajar,2,140000,0,18000,298000,tiktok_shop,delivered,paid
+ORD-10749,2026-09-07,Irfan Nugroho,+6287876214520,,Kemeja Batik Pekalongan,3,246000,73000,9000,674000,shopee,delivered,paid
+ORD-10123,2026-10-08,Galih Kartono,0248312345,galih.kartono123@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,7000,0,143000,tokopedia,shipped,paid
+ORD-10112,2027-02-20,Agus Siregar,082229270557,agus.siregar112@example.id,Skincare Serum Vitamin C,2,116000,0,9000,241000,tokopedia,delivered,paid
+ORD-10268,2026-09-05,Intan Mahendra,0812-8971-5138,intan.mahendra268@gmail.com,Teh Hijau Matcha Premium,2,120000,12000,30000,258000,tokopedia,delivered,paid
+ORD-10584,2026-10-29,Nanda Permata,082124496399,nanda.permata584@gmail.com,Charger GaN 65W Fast,2,260000,0,12000,532000,tokopedia,delivered,paid
+ORD-10726,21-11-2026,Rani Gunawan,+6281239343051,rani.gunawan726@outlook.com,Sandal Kulit Pria,1,224000,11000,15000,228000,tokopedia,cancelled,unpaid
+ORD-10294,2026-10-09,Mega Wibowo,+6285719781894,mega.wibowo294@yahoo.co.id,Tas Ransel Kanvas,1,320000,32000,12000,300000,tokopedia,delivered,paid
+ORD-10733,2026-11-13,Kartika Halim,085833315937,kartika.halim733@yahoo.co.id,Madu Hutan Sumbawa 500ml,1,164000,24000,12000,152000,tokopedia,shipped,paid
+ORD-10292,2026-10-27,Dian Pratama,082135970823,dian.pratama292@gmail.com,Tas Ransel Kanvas,4,320000,192000,35000,1123000,shopee,delivered,paid
+ORD-10408,19/11/2026,Putri Siregar,081537726346,putri.siregar408@example.id,Mouse Wireless Ergonomis,3,150000,0,15000,465000,shopee,delivered,paid
+ORD-10712,2026-10-23,Wahyu Siregar,+6281577401071,wahyu.siregar712@outlook.com,Keripik Pisang Lampung 500g,1,48000,0,18000,66000,shopee,shipped,paid
+ORD-10815,2026-09-17,Nurul Maharani,087788484532,nurul.maharani815@example.id,Lampu Meja LED Belajar,1,140000,0,25000,165000,tokopedia,cancelled,failed
+ORD-10263,2026-11-12,Lina Hidayat,+6285334207075,lina.hidayat263@yahoo.co.id,Lampu Meja LED Belajar,2,140000,0,30000,310000,shopee,confirmed,paid
+ORD-10936,2026-10-05,Wulan Halim,085366642693,wulan.halim936@gmail.com,Set Alat Masak Silikon,3,158000,23000,0,451000,tiktok_shop,cancelled,failed
+ORD-10336,30/09/2026,Ayu Marlina,082284536479,ayu.marlina336@yahoo.co.id,Set Alat Masak Silikon,1,158000,0,12000,170000,tokopedia,delivered,paid
+ORD-10550,2026-11-24,Nanda Nugraha,6287763955904,nanda.nugraha550@example.id,Set Alat Masak Silikon,2,158000,0,0,316000,whatsapp,delivered,cod_pending
+ORD-10188,06 Sep 2026,Taufik Hakim,081156047142,taufik.hakim188@yahoo.co.id,Set Alat Masak Silikon,1,158000,0,35000,193000,shopee,processing,unpaid
+ORD-10069,2026-09-12,Kartika Gunawan,081569549527,kartika.gunawan69@gmail.com,Teh Hijau Matcha Premium,1,120000,0,18000,123000,tokopedia,delivered,paid
+ORD-10501,2026-10-26,Sari Susanto,085336853878,sari.susanto501@outlook.com,Jaket Parasut Windbreaker,2,278000,55000,12000,513000,whatsapp,shipped,paid
+ORD-10163,2026-09-10,,082174343201,,Botol Minum Kaca 1L,4,56000,0,15000,239000,offline,cancelled,unpaid
+ORD-10119,2026-09-10,Sari Puspita,0224231122,sari.puspita119@gmail.com,Mouse Wireless Ergonomis,3,150000,67000,30000,413000,shopee,delivered,paid
+ORD-10118,08 Okt 2026,Galih Ramadhan,0215551234,galih.ramadhan118@gmail.com,Set Alat Masak Silikon,3,158000,0,25000,499000,shopee,cancelled,failed
+ORD-10653,19/10/2026,Yudi Firmansyah,087897283256,yudi.firmansyah653@mail.id,Headset Bluetooth ANC,1,390000,0,9000,399000,shopee,shipped,paid
+ORD-10073,2026-09-07,Ratna Setiawan,085240885967,ratna.setiawan73@yahoo.co.id,Powerbank 10000mAh Slim,1,210000,31000,12000,166000,tokopedia,delivered,cod_pending
+ORD-10229,2026-11-09,Agus Purba,085774382155,agus.purba229@outlook.com,Blender Mini Portable USB,1,175000,0,12000,187000,shopee,shipped,paid
+ORD-10762,2026-10-04,Angga Kartono,081189726022,angga.kartono762@gmail.com,Sarung Tenun Samarinda,3,185000,27000,9000,537000,shopee,delivered,paid
+ORD-10679,2026-09-20,Dian Hakim,081763859314,,Mouse Wireless Ergonomis,1,150000,15000,15000,150000,shopee,delivered,paid
+ORD-10132,30/10/2026,Mega Nugroho,081200,mega.nugroho132@mail.id,Skincare Serum Vitamin C,1,116000,0,0,116000,shopee,delivered,paid
+ORD-10460,2026-10-05,Nadia Rahmawati,083817309497,nadia.rahmawati460@mail.id,Blender Mini Portable USB,1,175000,0,30000,205000,tiktok_shop,shipped,paid
+ORD-10713,2026-11-20,Arief Lestari,082197807942,arief.lestari713@outlook.com,Blender Mini Portable USB,4,175000,70000,35000,665000,offline,delivered,paid
+ORD-10845,2026-11-23,Budi Hidayat,085280229592,budi.hidayat845@example.id,Blender Mini Portable USB,2,175000,17000,30000,363000,shopee,delivered,paid
+ORD-10405,2026-09-20,Dedi Permata,089580280155,dedi.permata405@gmail.com,Blender Mini Portable USB,2,175000,0,15000,365000,tiktok_shop,delivered,paid
+ORD-10710,2026-09-28,Ratna Adiputra,085235198547,ratna.adiputra710@gmail.com,Skincare Serum Vitamin C,1,116000,11000,0,105000,tokopedia,confirmed,paid
+ORD-10769,15 Nov 2026,Bagus Budiman,089551046667,bagus.budiman769@gmail.com,Teh Hijau Matcha Premium,1,120000,0,18000,138000,tiktok_shop,delivered,paid
+ORD-10761,2026-11-01,Wahyu Nugroho,082232848229,wahyu.nugroho761@yahoo.co.id,Lampu Meja LED Belajar,3,140000,0,0,420000,tiktok_shop,delivered,paid
+ORD-10003,2026-10-14,Ayu Firmansyah,085822981052,ayu.firmansyah3@example.id,Teh Hijau Matcha Premium,2,120000,24000,9000,225000,offline,delivered,paid
+ORD-10260,2026-09-25,Hadi Lestari,089558116670,hadi.lestari260@outlook.com,Tas Ransel Kanvas,1,320000,16000,12000,316000,tiktok_shop,shipped,paid
+ORD-10500,19/11/2026,Wahyu Firmansyah,081589438729,wahyu.firmansyah500@outlook.com,Sarung Tenun Samarinda,1,185000,0,9000,194000,tiktok_shop,delivered,paid
+ORD-10195,2026-09-22,Yudi Santoso,089583782999,yudi.santoso195@example.id,Sandal Kulit Pria,1,224000,0,35000,259000,whatsapp,delivered,paid
+ORD-10285,14-11-2026,Maya Siregar,081987652255,maya.siregar285@gmail.com,Keripik Pisang Lampung 500g,2,48000,9000,22000,109000,tokopedia,delivered,paid
+ORD-10866,2026-09-03,Lestari Yulianto,087889668254,lestari.yulianto866@mail.id,Sarung Tenun Samarinda,3,185000,0,22000,577000,tokopedia,delivered,paid
+ORD-10424,2026-10-08,Budi Anggraini,085285659375,budi.anggraini424@outlook.com,Tas Ransel Kanvas,2,320000,96000,18000,562000,tiktok_shop,shipped,paid
+ORD-10426,2026-10-18,Citra Mahendra,082275084661,citra.mahendra426@gmail.com,Lampu Meja LED Belajar,4,140000,0,12000,572000,whatsapp,confirmed,paid
+ORD-10011,2026-10-17,Galih Maharani,6281242329237,,Tumbler Stainless 500ml,2,96000,0,35000,227000,tiktok_shop,delivered,paid
+ORD-10707,2026-10-21,Kartika Santoso,083886781282,kartika.santoso707@mail.id,Tas Ransel Kanvas,1,320000,0,35000,355000,tokopedia,cancelled,unpaid
+ORD-10420,02/11/2026,Sari Rahmawati,081721363335,sari.rahmawati420@mail.id,Mukena Katun Rayon,2,196000,19000,12000,385000,tokopedia,delivered,paid
+ORD-10280,2026-09-03,Ayu Puspita,087714809280,ayu.puspita280@gmail.com,Powerbank 10000mAh Slim,4,210000,126000,18000,732000,whatsapp,shipped,paid
+ORD-10755,2026-09-17,Dian Pratama,6285870724380,dian.pratama755@mail.id,Keyboard Mechanical 75%,1,650000,32000,12000,630000,tiktok_shop,cancelled,unpaid
+ORD-10670,2026-10-19,Budi Pratama,6281555360034,budi.pratama670@outlook.com,Sandal Kulit Pria,3,224000,0,18000,690000,tokopedia,delivered,paid
+ORD-10210,2026-09-03,Rani Cahyono,081145189912,,Keripik Pisang Lampung 500g,1,48000,7000,35000,76000,tiktok_shop,delivered,paid
+ORD-10318,2026-11-17,Nurul Adiputra,087780067590,,Mukena Katun Rayon,1,196000,0,30000,226000,tiktok_shop,delivered,paid
+ORD-10870,2026-11-01,Budi Prasetyo,081573189799,budi.prasetyo870@yahoo.co.id,Sarung Tenun Samarinda,2,185000,18000,15000,367000,tiktok_shop,delivered,paid
+ORD-10728,2026-11-06,Wulan Permata,081533597329,wulan.permata728@outlook.com,Powerbank 10000mAh Slim,1,210000,10000,25000,225000,shopee,shipped,paid
+ORD-10800,2026-09-05,Dimas Ramadhan,087825332850,dimas.ramadhan800@example.id,Sepatu Lari Ringan,2,480000,0,9000,969000,shopee,confirmed,paid
+ORD-10697,2026-10-20,Bayu Prasetyo,6285240317689,bayu.prasetyo697@gmail.com,Sarung Tenun Samarinda,1,185000,0,15000,200000,shopee,cancelled,unpaid
+ORD-10433,2026-09-10,Rina Santoso,083867308741,rina.santoso433@example.id,Sepatu Lari Ringan,1,480000,0,18000,498000,tiktok_shop,delivered,paid
+ORD-10265,2026-10-12,Wulan Subekti,082112404661,wulan.subekti265@yahoo.co.id,Skincare Serum Vitamin C,2,116000,0,18000,250000,shopee,delivered,paid
+ORD-10919,2026-10-04,Eka Wijaya,081128826712,eka.wijaya919@mail.id,Sarung Tenun Samarinda,2,185000,37000,0,333000,whatsapp,delivered,paid
+ORD-10637,11/10/2026,Dimas Pratama,085860792779,,Lampu Meja LED Belajar,2,140000,0,30000,310000,whatsapp,delivered,paid
+ORD-10915,2026-10-06,Ayu Cahyono,082231530932,ayu.cahyono915@outlook.com,Sarung Tenun Samarinda,4,185000,0,25000,765000,tiktok_shop,delivered,cod_pending
+ORD-10614,2026-11-24,Ayu Purba,085269590884,ayu.purba614@mail.id,Sandal Kulit Pria,1,224000,0,22000,246000,whatsapp,delivered,paid
+ORD-10146,2026-10-21,Mega Kurniawan,085215028625,mega.kurniawan146@gmail.com,Lampu Meja LED Belajar,1,140000,21000,35000,154000,tokopedia,delivered,unpaid
+ORD-10160,2026-09-23,Rina Rahmawati,0895-1629-2676,,Rak Buku Kayu Minimalis,1,340000,34000,22000,328000,tiktok_shop,shipped,refunded
+ORD-10947,2026-09-20,Angga Permata,083815499119,,Kemeja Batik Pekalongan,2,246000,24000,12000,480000,whatsapp,shipped,paid
+ORD-10412,2026-10-12,Lina Setiawan,081118773168,lina.setiawan412@mail.id,Tas Ransel Kanvas,1,320000,0,12000,332000,tokopedia,delivered,paid
+ORD-10381,2026-10-10,Ratna Permata,087882777382,ratna.permata381@outlook.com,Bantal Leher Memory Foam,2,92000,0,12000,196000,shopee,shipped,paid
+ORD-10234,10 Sep 2026,Indah Puspita,081555172462,indah.puspita234@yahoo.co.id,Set Alat Masak Silikon,3,158000,71000,30000,433000,tiktok_shop,delivered,paid
+ORD-10400,2026-11-10,Gita Adiputra,081554732472,gita.adiputra400@outlook.com,Kopi Arabika Gayo 250g,3,86000,0,22000,280000,whatsapp,pending,unpaid
+ORD-10958,2026-10-20,Ayu Nugraha,0813-5346-4571,ayu.nugraha958@gmail.com,Skincare Serum Vitamin C,1,116000,17000,18000,117000,shopee,delivered,paid
+ORD-10339,13 Nov 2026,Rizky Susanto,081948199537,rizky.susanto339@mail.id,Sandal Kulit Pria,2,224000,0,25000,473000,tokopedia,delivered,paid
+ORD-10900,2026-09-17,Bayu Wijaya,085261570031,bayu.wijaya900@yahoo.co.id,Charger GaN 65W Fast,1,260000,26000,0,234000,shopee,shipped,paid
+ORD-10247,2026-11-20,Bayu Wijaya,6283852916049,,Tumbler Stainless 500ml,1,96000,9000,25000,112000,tokopedia,confirmed,paid
+ORD-10970,2026-11-30,Kartika Adiputra,+6289682269803,,Set Alat Masak Silikon,2,158000,0,25000,341000,shopee,shipped,paid
+ORD-10298,2026-11-20,Angga Laksana,+6282166936428,angga.laksana298@mail.id,Sambal Roa Manado 200g,2,62000,0,12000,136000,shopee,shipped,paid
+ORD-10920,2026-10-26,Ahmad Siregar,085382317772,ahmad.siregar920@gmail.com,Set Alat Masak Silikon,1,158000,0,35000,193000,tiktok_shop,delivered,paid
+ORD-10706,2026-11-07,Sri Nugroho,+6289565233612,sri.nugroho706@gmail.com,Botol Minum Kaca 1L,1,56000,0,0,56000,tokopedia,delivered,paid
+ORD-10211,21 Nov 2026,Nurul Susanto,081747241089,nurul.susanto211@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,7000,9000,152000,shopee,delivered,paid
+ORD-10391,2026-11-07,Taufik Purba,0896-9215-0984,taufik.purba391@mail.id,Teh Hijau Matcha Premium,2,120000,0,12000,252000,shopee,delivered,paid
+ORD-10047,2026-10-12,Dimas Firmansyah,083870505620,dimas.firmansyah47@outlook.com,Rak Buku Kayu Minimalis,1,340000,0,30000,388000,whatsapp,delivered,paid
+ORD-10016,2026-09-14,Dimas Kusuma,082181979055,dimas.kusuma16@example.id,Jaket Parasut Windbreaker,1,278000,0,30000,308000,tiktok_shop,confirmed,paid
+ORD-10929,03/09/2026,Fajar Permana,+6281228889241,fajar.permana929@gmail.com,Mouse Wireless Ergonomis,1,150000,0,30000,180000,tiktok_shop,delivered,paid
+ORD-10656,2026-09-27,Sari Hakim,081990410190,sari.hakim656@mail.id,Lampu Meja LED Belajar,1,140000,0,15000,155000,tiktok_shop,delivered,paid
+ORD-10954,21/09/2026,Dewi Utama,+6285363864375,dewi.utama954@yahoo.co.id,Sarung Tenun Samarinda,3,185000,0,22000,577000,tokopedia,shipped,paid
+ORD-10212,2026-10-01,Andi Maharani,081368315400,andi.maharani212@gmail.com,Botol Minum Kaca 1L,2,56000,16000,12000,108000,shopee,shipped,paid
+ORD-10508,14 Nov 2026,Wahyu Purba,082266756516,wahyu.purba508@yahoo.co.id,Sepatu Lari Ringan,1,480000,0,0,480000,tokopedia,delivered,paid
+ORD-10209,2026-09-10,Nanda Adiputra,085752476240,,Charger GaN 65W Fast,1,260000,26000,12000,246000,tiktok_shop,cancelled,unpaid
+ORD-10732,2026-09-04,Bayu Pratama,089690523345,bayu.pratama732@outlook.com,Madu Hutan Sumbawa 500ml,1,164000,8000,15000,171000,tokopedia,delivered,paid
+ORD-10075,2026-10-03,Maya Nugraha,085325457816,maya.nugraha75@yahoo.co.id,Rak Buku Kayu Minimalis,2,340000,34000,35000,666000,tokopedia,confirmed,paid
+ORD-10328,2026-11-13,Eka Ramadhan,085885587210,eka.ramadhan328@example.id,Sandal Kulit Pria,1,224000,11000,0,213000,tokopedia,delivered,paid
+ORD-10730,2026-11-21,Lestari Siregar,081299618537,lestari.siregar730@yahoo.co.id,Sandal Kulit Pria,1,224000,11000,9000,222000,shopee,delivered,paid
+ORD-10227,2026-11-13,Kartika Puspita,089513957046,kartika.puspita227@example.id,Keyboard Mechanical 75%,3,650000,0,18000,1968000,tokopedia,delivered,paid
+ORD-10191,2026-10-21,Rani Hakim,+6285757242616,rani.hakim191@example.id,Powerbank 10000mAh Slim,2,210000,63000,12000,369000,shopee,pending,settled
+ORD-10469,2026-10-10,Agus Puspita,082269857441,agus.puspita469@outlook.com,Sambal Roa Manado 200g,1,62000,6000,15000,71000,tiktok_shop,confirmed,paid
+ORD-10895,05-09-2026,Siti Putra,6289673110413,siti.putra895@mail.id,Sepatu Lari Ringan,3,480000,144000,9000,1305000,tiktok_shop,shipped,paid
+ORD-10220,2026-11-07,Dimas Putra,0895-1803-8980,dimas.putra220@example.id,Tumbler Stainless 500ml,1,96000,0,35000,131000,tokopedia,delivered,cod_pending
+ORD-10046,2026-10-26,Indah Santoso,081768450095,indah.santoso46@example.id,Powerbank 10000mAh Slim,2,210000,42000,30000,426000,tokopedia,confirmed,paid
+ORD-10848,2026-10-25,Rani Nugroho,+6285793819096,,Bantal Leher Memory Foam,1,92000,13000,15000,94000,shopee,delivered,paid
+ORD-10698,2026-11-18,Hadi Hakim,6285721382241,hadi.hakim698@yahoo.co.id,Madu Hutan Sumbawa 500ml,1,164000,16000,12000,160000,tiktok_shop,delivered,paid
+ORD-10380,2026-09-04,Putri Marlina,082230361927,putri.marlina380@yahoo.co.id,Tumbler Stainless 500ml,2,96000,19000,15000,188000,tokopedia,shipped,paid
+ORD-10025,2026-11-28,Bayu Susanto,081259555330,bayu.susanto25@yahoo.co.id,Teh Hijau Matcha Premium,1,120000,0,22000,142000,shopee,delivered,paid
+ORD-10183,2026-11-10,Agus Santoso,+6282168848427,agus.santoso183@gmail.com,Madu Hutan Sumbawa 500ml,2,164000,0,18000,346000,lazada,shipped,paid
+ORD-10537,2026-10-26,Rina Susanto,082121555280,rina.susanto537@mail.id,Madu Hutan Sumbawa 500ml,1,164000,0,12000,176000,tiktok_shop,delivered,paid
+ORD-10521,2026-11-03,Hadi Santoso,081722032348,hadi.santoso521@yahoo.co.id,Sepatu Lari Ringan,1,480000,0,12000,492000,tokopedia,cancelled,failed
+ORD-10955,2026-09-30,Gita Nugroho,081522137642,gita.nugroho955@mail.id,Sambal Roa Manado 200g,1,62000,3000,15000,74000,shopee,shipped,paid
+ORD-10445,01 Sep 2026,Adi Kurniawan,081397477181,adi.kurniawan445@mail.id,Mukena Katun Rayon,1,196000,0,18000,214000,tokopedia,delivered,paid
+ORD-10849,2026-10-06,Citra Mahendra,+6281527005934,citra.mahendra849@mail.id,Lampu Meja LED Belajar,2,140000,28000,18000,270000,offline,shipped,paid
+ORD-10054,19 Nov 2026,Dian Subekti,6285870467027,dian.subekti54@outlook.com,Madu Hutan Sumbawa 500ml,1,164000,16000,0,158000,tokopedia,confirmed,paid
+ORD-10949,2026-11-21,Ayu Marlina,083843778683,ayu.marlina949@example.id,Headset Bluetooth ANC,1,390000,0,30000,420000,shopee,delivered,paid
+ORD-10361,2026-09-02,Dewi Setiawan,+6281372821834,dewi.setiawan361@outlook.com,Set Alat Masak Silikon,3,158000,23000,22000,473000,tiktok_shop,delivered,paid
+ORD-10844,2026-11-10,Joko Puspita,081149829248,,Set Alat Masak Silikon,3,158000,71000,18000,421000,tokopedia,shipped,paid
+ORD-10395,2026-09-23,Budi Nugraha,+6281971114408,budi.nugraha395@gmail.com,Tumbler Stainless 500ml,2,96000,0,22000,214000,whatsapp,confirmed,paid
+ORD-10311,2026-11-23,Gita Gunawan,+6289695035920,gita.gunawan311@example.id,Charger GaN 65W Fast,1,260000,0,25000,285000,tiktok_shop,delivered,paid
+ORD-10049,2026-11-02,Lestari Ananda,081349491631,lestari.ananda49@example.id,Rak Buku Kayu Minimalis,2,340000,34000,35000,671000,tokopedia,delivered,paid
+ORD-10966,11 Nov 2026,Joko Yulianto,+6281741774346,,Tas Ransel Kanvas,3,320000,0,12000,972000,tiktok_shop,delivered,paid
+ORD-10548,2026-10-02,Bayu Subekti,087740626070,bayu.subekti548@mail.id,Jaket Parasut Windbreaker,4,278000,111000,22000,1023000,offline,delivered,paid
+ORD-10050,2026-10-13,Hendro Santoso,083851154241,hendro.santoso50@yahoo.co.id,Lampu Meja LED Belajar,1,140000,14000,12000,148000,shopee,shipped,paid
+ORD-10757,11/09/2026,Hendro Rahmawati,082130215880,hendro.rahmawati757@example.id,Teh Hijau Matcha Premium,1,120000,0,9000,129000,shopee,delivered,paid
+ORD-10322,2026-11-30,Irfan Halim,081540839382,irfan.halim322@yahoo.co.id,Kemeja Batik Pekalongan,1,246000,12000,22000,256000,tiktok_shop,shipped,paid
+ORD-10657,2026-09-05,Arief Hakim,089650074450,arief.hakim657@mail.id,Rak Buku Kayu Minimalis,1,340000,0,0,340000,offline,delivered,paid
+ORD-10178,2026-11-11,Nadia Putra,081513524813,nadia.putra178@outlook.com,Powerbank 10000mAh Slim,2,210000,21000,0,399000,shopee,,unpaid
+ORD-10556,2026-09-11,Arief Budiman,087727456803,arief.budiman556@example.id,Rak Buku Kayu Minimalis,1,340000,34000,35000,341000,tokopedia,delivered,paid
+ORD-10585,2026-11-19,Lestari Kurniawan,+6282228478117,lestari.kurniawan585@example.id,Charger GaN 65W Fast,1,260000,39000,22000,243000,shopee,delivered,cod_pending
+ORD-10766,19/10/2026,Rina Gunawan,083894139980,,Jaket Parasut Windbreaker,4,278000,111000,12000,1013000,shopee,shipped,paid
+ORD-10602,24 Nov 2026,Hendro Permata,082266257000,hendro.permata602@outlook.com,Botol Minum Kaca 1L,1,56000,0,0,56000,whatsapp,delivered,paid
+ORD-10315,2026-10-22,Ratna Wibowo,+6281198817918,,Keyboard Mechanical 75%,1,650000,32000,30000,648000,shopee,confirmed,paid
+ORD-10092,2026-11-15,Mega Subekti,085216095815,,Teh Hijau Matcha Premium,1,-120000,0,15000,-105000,tiktok_shop,pending,unpaid
+ORD-10909,2026-10-27,Bagus Kurniawan,089510874735,,Sarung Tenun Samarinda,1,185000,0,9000,194000,tiktok_shop,shipped,paid
+ORD-10906,2026-10-30,Ayu Susanto,+6281252796441,ayu.susanto906@mail.id,Kemeja Batik Pekalongan,1,246000,12000,15000,249000,shopee,shipped,paid
+ORD-10541,2026-09-25,Maya Prasetyo,087841152352,maya.prasetyo541@example.id,Powerbank 10000mAh Slim,3,210000,94000,30000,566000,shopee,delivered,paid
+ORD-10057,2026-10-05,Bayu Cahyono,+6281232269779,bayu.cahyono57@outlook.com,Botol Minum Kaca 1L,1,56000,2000,18000,77000,tiktok_shop,cancelled,unpaid
+ORD-10716,2026-10-17,Hendro Firmansyah,081334049971,hendro.firmansyah716@mail.id,Sepatu Lari Ringan,2,480000,48000,12000,924000,offline,cancelled,failed
+ORD-10701,2026-10-20,Hendro Permana,089566885777,,Powerbank 10000mAh Slim,2,210000,0,12000,432000,tiktok_shop,shipped,paid
+ORD-10924,13-09-2026,Agus Susanto,081227089076,,Lampu Meja LED Belajar,3,140000,0,15000,435000,shopee,delivered,paid
+ORD-10295,2026-09-29,Dewi Permata,085358425464,,Powerbank 10000mAh Slim,1,210000,21000,0,189000,shopee,delivered,paid
+ORD-10790,2026-10-13,Agus Lestari,085243739900,agus.lestari790@yahoo.co.id,Botol Minum Kaca 1L,1,56000,5000,15000,66000,whatsapp,pending,unpaid
+ORD-10806,2026-11-11,Dewi Putra,6281287788611,dewi.putra806@outlook.com,Bantal Leher Memory Foam,1,92000,0,30000,122000,shopee,confirmed,paid
+ORD-10933,30 Okt 2026,Joko Susanto,6287828039586,joko.susanto933@gmail.com,Botol Minum Kaca 1L,1,56000,0,12000,68000,shopee,delivered,paid
+ORD-10967,25/11/2026,Wahyu Maharani,+6283831367172,wahyu.maharani27@gmail.com,Sarung Tenun Samarinda,1,185000,9000,22000,198000,shopee,confirmed,paid
+ORD-10923,2026-11-26,Yudi Permana,087897726411,yudi.permana923@outlook.com,Headset Bluetooth ANC,3,390000,175000,12000,1007000,shopee,delivered,paid
+ORD-10625,01/11/2026,Arief Pratama,085860696383,arief.pratama625@outlook.com,Powerbank 10000mAh Slim,2,210000,0,30000,450000,shopee,delivered,paid
+ORD-10496,2026-11-14,Agus Permata,085823066102,,Madu Hutan Sumbawa 500ml,1,164000,24000,15000,155000,shopee,shipped,paid
+ORD-10575,2026-09-25,Arief Yulianto,085239681939,arief.yulianto575@example.id,Teh Hijau Matcha Premium,1,120000,18000,15000,117000,shopee,cancelled,failed
+ORD-10330,2026-09-10,Putri Kurniawan,089552127291,,Sepatu Lari Ringan,1,480000,72000,15000,423000,tokopedia,delivered,paid
+ORD-10107,TBD,Yudi Purba,089680794454,yudi.purba107@yahoo.co.id,Powerbank 10000mAh Slim,1,210000,0,0,210000,tiktok_shop,delivered,cod_pending
+ORD-10504,2026-09-21,Eka Wijaya,082264474404,eka.wijaya504@gmail.com,Skincare Serum Vitamin C,2,116000,0,30000,262000,tokopedia,returned,refunded
+ORD-10025,2026-11-28,Bayu Susanto,081259555330,bayu.susanto25@yahoo.co.id,Teh Hijau Matcha Premium,1,120000,0,22000,142000,shopee,delivered,paid
+ORD-10948,2026-10-08,Dian Subekti,0815-2188-8060,dian.subekti948@outlook.com,Headset Bluetooth ANC,1,390000,58000,30000,362000,whatsapp,cancelled,unpaid
+ORD-10085,2026-11-29,Bagus Utama,082167723010,bagus.utama85@example.id,Jaket Parasut Windbreaker,-1,278000,0,9000,-269000,shopee,cancelled,unpaid
+ORD-10387,2026-11-08,Nanda Anggraini,089624672184,nanda.anggraini387@gmail.com,Skincare Serum Vitamin C,1,116000,5000,0,111000,tokopedia,delivered,paid
+ORD-10446,18-11-2026,Sri Anggraini,081977093782,sri.anggraini446@example.id,Headset Bluetooth ANC,1,390000,39000,15000,366000,shopee,returned,refunded
+ORD-10907,2026-10-09,Rahmat Adiputra,087724968484,rahmat.adiputra907@yahoo.co.id,Charger GaN 65W Fast,2,260000,52000,30000,498000,offline,delivered,paid
+ORD-10437,2026-09-09,Nurul Lestari,0811-6159-6498,nurul.lestari437@mail.id,Kemeja Batik Pekalongan,2,246000,0,22000,514000,tiktok_shop,delivered,paid
+ORD-10642,2026-10-12,Intan Marlina,082244578317,,Rak Buku Kayu Minimalis,1,340000,0,35000,375000,tokopedia,delivered,paid
+ORD-10300,08/11/2026,Adi Yulianto,081388598977,adi.yulianto300@example.id,Blender Mini Portable USB,1,175000,26000,18000,167000,tokopedia,delivered,paid
+ORD-10203,2026-11-28,Bambang Nugroho,081946778269,bambang.nugroho203@gmail.com,Headset Bluetooth ANC,2,390000,117000,12000,675000,shopee,shipped,paid
+ORD-10782,2026-09-21,Hendro Siregar,089638290431,hendro.siregar782@mail.id,Blender Mini Portable USB,1,175000,26000,12000,161000,tokopedia,shipped,paid
+ORD-10921,2026-09-12,Rahmat Santoso,+6282119809109,rahmat.santoso921@example.id,Jaket Parasut Windbreaker,1,278000,41000,12000,249000,tiktok_shop,delivered,paid
+ORD-10139,2026-10-23,Nadia Yulianto,089518359252,nadia.yulianto139@outlook.com,Lampu Meja LED Belajar,4,140000,28000,35000,567000,tokopedia,cancelled,paid
+ORD-10889,16/11/2026,Fajar Permana,085794594167,,Sambal Roa Manado 200g,2,62000,0,35000,159000,tokopedia,delivered,paid
+ORD-10290,2026-09-05,Hendro Ramadhan,6281592692727,hendro.ramadhan290@yahoo.co.id,Set Alat Masak Silikon,2,158000,15000,15000,316000,tokopedia,confirmed,paid
+ORD-10206,2026-11-22,Siti Hidayat,081381203615,siti.hidayat206@yahoo.co.id,Jaket Parasut Windbreaker,1,278000,0,12000,290000,whatsapp,shipped,paid
+ORD-10659,2026-09-19,Galih Laksana,081790818451,galih.laksana659@example.id,Mouse Wireless Ergonomis,2,150000,15000,9000,294000,tokopedia,delivered,paid
+ORD-10560,2026-09-28,Citra Setiawan,081126418573,citra.setiawan560@gmail.com,Madu Hutan Sumbawa 500ml,1,164000,0,30000,194000,whatsapp,confirmed,paid
+ORD-10776,2026-09-16,Wahyu Wicaksono,089617116259,wahyu.wicaksono776@outlook.com,Set Alat Masak Silikon,4,158000,0,15000,647000,whatsapp,shipped,paid
+ORD-10404,18/10/2026,Lestari Nugroho,082180477785,lestari.nugroho404@gmail.com,Sandal Kulit Pria,1,224000,0,30000,254000,tokopedia,confirmed,paid
+ORD-10535,2026-09-01,Irfan Hakim,081133049928,irfan.hakim535@mail.id,Rak Buku Kayu Minimalis,4,340000,136000,30000,1254000,shopee,confirmed,paid
+ORD-10545,2026-11-17,Sari Gunawan,+6281268764105,,Sandal Kulit Pria,1,224000,0,9000,233000,whatsapp,delivered,paid
+ORD-10720,26 Sep 2026,Irfan Permata,081352585253,irfan.permata720@yahoo.co.id,Mukena Katun Rayon,2,196000,0,18000,410000,tokopedia,delivered,paid
+ORD-10589,2026-11-01,Wahyu Permata,085837557095,wahyu.permata589@gmail.com,Headset Bluetooth ANC,1,390000,0,0,390000,tokopedia,delivered,paid
+ORD-10973,31/10/2026,Wahyu Kartono,081348089166,wahyu.kartono33@example.id,Tumbler Stainless 500ml,2,96000,0,18000,210000,shopee,delivered,paid
+ORD-10540,2026-11-13,Gita Utama,6281345950066,gita.utama540@mail.id,Kemeja Batik Pekalongan,1,246000,36000,22000,232000,tokopedia,delivered,paid
+ORD-10329,29/09/2026,Siti Lestari,0853-6535-4876,siti.lestari329@gmail.com,Mukena Katun Rayon,3,196000,0,18000,606000,shopee,shipped,paid
+ORD-10671,2026-11-20,Rahmat Puspita,6282150912220,,Blender Mini Portable USB,2,175000,0,30000,380000,whatsapp,confirmed,paid
+ORD-10680,2026-10-10,Sri Lestari,082255121027,sri.lestari680@mail.id,Sambal Roa Manado 200g,1,62000,0,18000,80000,tokopedia,cancelled,unpaid
+ORD-10094,2026-09-03,Lina Cahyono,085387277086,lina.cahyono94@mail.id,Botol Minum Kaca 1L,1,56000,0,-15000,41000,shopee,pending,unpaid
+ORD-10533,2026-10-03,Hendro Mahendra,081377571186,hendro.mahendra533@mail.id,Tas Ransel Kanvas,2,320000,32000,0,608000,shopee,delivered,cod_pending
+ORD-10869,2026-09-19,Dedi Kurniawan,085251275542,dedi.kurniawan869@yahoo.co.id,Madu Hutan Sumbawa 500ml,1,164000,0,12000,176000,tiktok_shop,confirmed,paid
+ORD-10102,2026-11-17,Bayu Permata,081388213973,,Botol Minum Kaca 1L,4,56000,244000,25000,5000,shopee,pending,unpaid
+ORD-10606,2026-09-27,Bambang Laksana,+6285268008992,bambang.laksana606@yahoo.co.id,Powerbank 10000mAh Slim,2,210000,0,15000,435000,tokopedia,shipped,paid
+ORD-10860,12 Sep 2026,Citra Permana,+6281132727871,citra.permana860@example.id,Jaket Parasut Windbreaker,1,278000,41000,15000,252000,shopee,shipped,paid
+ORD-10773,2026-11-04,Siti Prasetyo,087857539093,siti.prasetyo773@mail.id,Jaket Parasut Windbreaker,1,278000,27000,0,251000,offline,delivered,paid
+ORD-10725,2026-10-11,Adi Hidayat,087829795314,adi.hidayat725@mail.id,Sepatu Lari Ringan,1,480000,0,30000,510000,offline,confirmed,paid
+ORD-10676,2026-11-04,Tari Purba,0817-2472-8084,tari.purba676@yahoo.co.id,Mouse Wireless Ergonomis,1,150000,0,15000,165000,shopee,confirmed,paid
+ORD-10864,2026-09-27,Eka Laksana,087845010146,eka.laksana864@yahoo.co.id,Sarung Tenun Samarinda,1,185000,18000,22000,189000,tokopedia,delivered,paid
+ORD-10831,02/11/2026,Ratna Putra,082213887287,ratna.putra831@mail.id,Teh Hijau Matcha Premium,2,120000,0,18000,258000,tiktok_shop,delivered,paid
+ORD-10492,2026-09-10,Sari Subekti,089572548391,sari.subekti492@mail.id,Blender Mini Portable USB,1,175000,0,35000,210000,tokopedia,cancelled,unpaid
+ORD-10061,22/10/2026,Nadia Adiputra,087865465150,nadia.adiputra61@outlook.com,Sandal Kulit Pria,1,224000,11000,0,218000,shopee,delivered,paid
+ORD-10367,2026-10-29,Hendro Hidayat,081745566111,hendro.hidayat367@yahoo.co.id,Sepatu Lari Ringan,2,480000,0,25000,985000,tokopedia,delivered,paid
+ORD-10043,2026-09-03,Reza Hidayat,082226941092,reza.hidayat43@yahoo.co.id,Jaket Parasut Windbreaker,2,278000,0,12000,553000,tokopedia,cancelled,unpaid
+ORD-10414,2026-11-28,Rani Rahmawati,+6287786129797,rani.rahmawati414@yahoo.co.id,Tas Ransel Kanvas,2,320000,0,30000,670000,shopee,shipped,paid
+ORD-10814,23/10/2026,Indah Firmansyah,085785223282,,Sambal Roa Manado 200g,1,62000,0,30000,92000,tiktok_shop,delivered,paid
+ORD-10193,11 Nov 2026,Budi Setiawan,085228830282,budi.setiawan193@outlook.com,Teh Hijau Matcha Premium,3,120000,0,30000,390000,shopee,pending,pending_verification
+ORD-10503,2026-09-26,Indah Santoso,081742262445,indah.santoso503@example.id,Madu Hutan Sumbawa 500ml,1,164000,0,15000,179000,whatsapp,delivered,paid
+ORD-10838,26-09-2026,Ayu Mahendra,089560543809,ayu.mahendra838@mail.id,Bantal Leher Memory Foam,1,92000,0,35000,127000,tokopedia,delivered,paid
+ORD-10246,2026-11-26,Reza Hidayat,081570269093,,Keyboard Mechanical 75%,2,650000,0,0,1300000,tokopedia,returned,refunded
+ORD-10145,12/09/2026,Rizky Wibowo,+6282281826922,,Teh Hijau Matcha Premium,3,120000,0,25000,385000,whatsapp,delivered,unpaid
+ORD-10375,2026-10-31,Agus Permata,082182209870,agus.permata375@example.id,Bantal Leher Memory Foam,1,92000,13000,12000,91000,tiktok_shop,shipped,paid
+ORD-10253,2026-09-08,Dimas Anggraini,6287816785951,dimas.anggraini253@example.id,Headset Bluetooth ANC,2,390000,78000,25000,727000,tokopedia,delivered,paid
+ORD-10347,2026-11-10,Indah Kusuma,087785236332,indah.kusuma347@mail.id,Keripik Pisang Lampung 500g,1,48000,0,25000,73000,tokopedia,delivered,paid
+ORD-10068,28-11-2026,Irfan Firmansyah,085381621574,irfan.firmansyah68@mail.id,Bantal Leher Memory Foam,1,92000,0,15000,142000,tokopedia,pending,unpaid
+ORD-10568,2026-09-30,Agus Marlina,+6281543059986,agus.marlina568@yahoo.co.id,Botol Minum Kaca 1L,2,56000,5000,9000,116000,whatsapp,delivered,paid
+ORD-10685,2026-11-11,Hendro Pratama,087894539000,,Tumbler Stainless 500ml,1,96000,9000,35000,122000,tiktok_shop,delivered,paid
+ORD-10120,2026-10-17,Indah Purba,(021) 789-1234,indah.purba120@example.id,Headset Bluetooth ANC,1,390000,0,12000,402000,tokopedia,delivered,paid
+ORD-10459,2026-09-18,Hadi Maharani,081597112459,,Charger GaN 65W Fast,3,260000,117000,15000,678000,tiktok_shop,confirmed,paid
+ORD-10803,2026-11-26,Fitri Susanto,087866886173,fitri.susanto803@outlook.com,Sepatu Lari Ringan,1,480000,24000,30000,486000,tiktok_shop,pending,unpaid
+ORD-10399,2026-09-16,Wahyu Laksana,087765571661,wahyu.laksana399@yahoo.co.id,Kopi Arabika Gayo 250g,2,86000,25000,18000,165000,shopee,delivered,paid
+ORD-10852,2026-09-11,Ratna Laksana,+6281995063153,ratna.laksana852@mail.id,Bantal Leher Memory Foam,1,92000,13000,18000,97000,tiktok_shop,delivered,paid
+ORD-10562,2026-09-30,Irfan Permata,6281299985448,irfan.permata562@gmail.com,Tas Ransel Kanvas,2,320000,64000,18000,594000,tokopedia,delivered,paid
+ORD-10675,05/09/2026,Budi Kusuma,0895-9928-7389,budi.kusuma675@mail.id,Bantal Leher Memory Foam,1,92000,13000,12000,91000,shopee,confirmed,paid
+ORD-10466,2026-11-13,Bambang Ramadhan,083859616555,bambang.ramadhan466@gmail.com,Rak Buku Kayu Minimalis,1,340000,0,12000,352000,tokopedia,delivered,paid
+ORD-10346,2026-09-18,Hendro Nugraha,089581819757,,Sandal Kulit Pria,1,224000,0,25000,249000,tiktok_shop,shipped,paid
+ORD-10628,2026-11-22,Rani Cahyono,0877-1521-1257,rani.cahyono628@outlook.com,Tas Ransel Kanvas,1,320000,16000,18000,322000,tiktok_shop,confirmed,paid
+ORD-10004,2026-11-20,Reza Pratama,082119335534,reza.pratama4@example.id,Tumbler Stainless 500ml,3,96000,0,25000,313000,shopee,shipped,paid
+ORD-10618,14/09/2026,Taufik Susanto,0819-4381-4834,taufik.susanto618@mail.id,Rak Buku Kayu Minimalis,3,340000,153000,12000,879000,shopee,shipped,paid
+ORD-10198,2026-11-30,Fitri Nugraha,0838-7904-3610,fitri.nugraha198@gmail.com,Mouse Wireless Ergonomis,4,150000,30000,0,570000,offline,confirmed,paid
+ORD-10510,2026-11-17,Ahmad Budiman,082243954789,ahmad.budiman510@example.id,Rak Buku Kayu Minimalis,1,340000,0,30000,370000,tokopedia,delivered,cod_pending
+ORD-10103,31/02/2026,Intan Permata,081799941500,,Rak Buku Kayu Minimalis,3,340000,0,25000,1045000,tokopedia,delivered,paid
+ORD-10922,2026-10-14,Lina Subekti,087712883470,lina.subekti922@outlook.com,Keripik Pisang Lampung 500g,1,48000,0,22000,70000,tokopedia,delivered,paid
+ORD-10172,,Mega Rahmawati,0853-8594-7990,,Blender Mini Portable USB,3,175000,0,15000,540000,whatsapp,shipped,paid
+ORD-10531,29/09/2026,Rizky Hidayat,089580770150,rizky.hidayat531@example.id,Jaket Parasut Windbreaker,1,278000,13000,18000,283000,shopee,delivered,paid
+ORD-10605,2026-10-29,Andi Pratama,089611482715,,Madu Hutan Sumbawa 500ml,1,164000,0,12000,176000,tokopedia,delivered,paid
+ORD-10185,2026-10-02,Sari Prasetyo,081996838849,sari.prasetyo185@mail.id,Sandal Kulit Pria,1,224000,11000,9000,222000,bukalapak,delivered,paid
+ORD-10006,29/09/2026,Siti Permana,+6281240742311,siti.permana6@mail.id,Sepatu Lari Ringan,1,480000,48000,22000,454000,shopee,delivered,paid
+ORD-10358,2026-09-01,Yudi Siregar,6285834901990,yudi.siregar358@example.id,Sandal Kulit Pria,2,224000,0,9000,457000,tiktok_shop,delivered,paid
+ORD-10111,2027-01-15,Nanda Rahmawati,081548668339,nanda.rahmawati111@yahoo.co.id,Madu Hutan Sumbawa 500ml,2,164000,32000,30000,326000,shopee,confirmed,paid
+ORD-10299,2026-09-10,Andi Kurniawan,083884904794,andi.kurniawan299@example.id,Madu Hutan Sumbawa 500ml,1,164000,24000,25000,165000,tokopedia,delivered,paid
+ORD-10320,01/09/2026,Rahmat Subekti,081579761254,rahmat.subekti320@example.id,Madu Hutan Sumbawa 500ml,1,164000,0,25000,189000,tiktok_shop,delivered,paid
+ORD-10827,2026-09-29,Siti Kusuma,083873097822,siti.kusuma827@mail.id,Botol Minum Kaca 1L,1,56000,8000,9000,57000,offline,confirmed,paid
+ORD-10124,10-11-2026,Bambang Yulianto,0614567890,,Set Alat Masak Silikon,1,158000,7000,25000,176000,whatsapp,delivered,paid
+ORD-10813,13 Nov 2026,Fitri Maharani,+6285342624751,,Skincare Serum Vitamin C,1,116000,17000,9000,108000,tiktok_shop,delivered,paid
+ORD-10910,27/10/2026,Hadi Susanto,+6281935983948,hadi.susanto910@yahoo.co.id,Botol Minum Kaca 1L,1,56000,0,35000,91000,tokopedia,shipped,paid
+ORD-10551,2026-09-19,Sri Puspita,087896420023,sri.puspita551@outlook.com,Sambal Roa Manado 200g,1,62000,0,25000,87000,tiktok_shop,delivered,cod_pending
+ORD-10040,05/10/2026,Kartika Setiawan,081162191530,kartika.setiawan40@mail.id,Set Alat Masak Silikon,1,158000,7000,12000,148000,offline,delivered,paid
+ORD-10638,2026-09-18,Agus Wijaya,081581219864,agus.wijaya638@yahoo.co.id,Headset Bluetooth ANC,1,390000,58000,30000,362000,tokopedia,shipped,paid
+ORD-10032,2026-09-23,Reza Wibowo,085264502486,reza.wibowo32@example.id,Keyboard Mechanical 75%,1,650000,65000,22000,607000,tokopedia,delivered,paid
+ORD-10456,2026-10-10,Budi Santoso,081171047698,budi.santoso456@mail.id,Tas Ransel Kanvas,2,320000,0,30000,670000,tiktok_shop,delivered,paid
+ORD-10839,2026-10-21,Indah Susanto,081570702699,,Keripik Pisang Lampung 500g,2,48000,4000,22000,114000,tokopedia,delivered,paid
+ORD-10834,2026-11-23,Andi Subekti,082158599937,,Bantal Leher Memory Foam,1,92000,13000,15000,94000,shopee,delivered,paid
+ORD-10153,2026-10-28,Andi Santoso,081778886959,andi.santoso153@outlook.com,Jaket Parasut Windbreaker,2,278000,0,0,556000,tokopedia,shipped,failed
+ORD-10520,2026-10-31,Hendro Wijaya,081210719539,hendro.wijaya520@example.id,Keripik Pisang Lampung 500g,2,48000,0,35000,131000,shopee,delivered,paid
+ORD-10965,2026-10-11,Adi Yulianto,081258096857,adi.yulianto965@gmail.com,Powerbank 10000mAh Slim,1,210000,10000,12000,212000,tiktok_shop,delivered,paid
+ORD-10791,22/10/2026,Reza Budiman,081588218402,,Sepatu Lari Ringan,2,480000,0,22000,982000,tokopedia,delivered,paid
+ORD-10901,2026-11-06,Irfan Saputra,081956199559,irfan.saputra901@outlook.com,Lampu Meja LED Belajar,1,140000,7000,30000,163000,tiktok_shop,delivered,cod_pending
+ORD-10867,2026-09-06,Dian Siregar,081566503782,dian.siregar867@outlook.com,Keripik Pisang Lampung 500g,2,48000,0,35000,131000,shopee,delivered,paid
+ORD-10724,29 Nov 2026,Kartika Prasetyo,085811332984,,Keyboard Mechanical 75%,1,650000,97000,12000,565000,shopee,returned,refunded
+ORD-10452,2026-10-06,Bambang Hakim,087871549421,bambang.hakim452@yahoo.co.id,Botol Minum Kaca 1L,2,56000,16000,12000,108000,tokopedia,delivered,paid
+ORD-10913,2026-10-10,Kartika Wibowo,085865985387,,Teh Hijau Matcha Premium,4,120000,0,12000,492000,offline,confirmed,paid
+ORD-10182,2026-10-08,Wahyu Setiawan,082253739710,wahyu.setiawan182@mail.id,Headset Bluetooth ANC,1,390000,39000,15000,,tokopedia,pending,unpaid
+ORD-10588,2026-10-13,Reza Nugroho,087754106502,reza.nugroho588@gmail.com,Sarung Tenun Samarinda,1,185000,0,15000,200000,tiktok_shop,delivered,paid
+ORD-10021,2026-10-29,Gita Cahyono,081171510041,gita.cahyono21@gmail.com,Tumbler Stainless 500ml,1,96000,9000,18000,105000,shopee,delivered,paid
+ORD-10615,2026-09-04,Adi Permata,082199784876,,Kemeja Batik Pekalongan,2,246000,73000,12000,431000,tiktok_shop,delivered,paid
+ORD-10159,2026-11-13,Gita Wibowo,085341796721,gita.wibowo159@outlook.com,Skincare Serum Vitamin C,1,116000,0,0,116000,tokopedia,confirmed,refunded
+ORD-10935,2026-09-13,Taufik Puspita,085292545856,taufik.puspita935@yahoo.co.id,Set Alat Masak Silikon,2,158000,0,30000,346000,tiktok_shop,delivered,paid
+ORD-10700,2026-11-23,Bayu Permana,081762425387,bayu.permana700@mail.id,Tumbler Stainless 500ml,1,96000,4000,18000,110000,shopee,delivered,paid
+ORD-10894,2026-11-17,Lestari Maharani,081971928895,lestari.maharani894@outlook.com,Lampu Meja LED Belajar,3,140000,0,15000,435000,tokopedia,cancelled,unpaid
+ORD-10100,2026-09-08,Lestari Gunawan,085321318464,lestari.gunawan100@yahoo.co.id,Mukena Katun Rayon,1,196000,216000,35000,15000,tokopedia,pending,unpaid
+ORD-10354,2026-10-06,Rani Hakim,085842626898,rani.hakim354@mail.id,Mukena Katun Rayon,2,196000,0,9000,401000,shopee,delivered,paid
+ORD-10224,2026-10-12,Bayu Firmansyah,082257746984,bayu.firmansyah224@example.id,Sepatu Lari Ringan,2,480000,0,0,960000,offline,confirmed,paid
+ORD-10549,2026-11-06,Angga Firmansyah,085352252354,angga.firmansyah549@mail.id,Teh Hijau Matcha Premium,1,120000,0,12000,132000,whatsapp,delivered,paid
+ORD-10187,2026-09-11,Bagus Hidayat,085751861213,bagus.hidayat187@outlook.com,Sarung Tenun Samarinda,1,185000,0,30000,215000,tiktok_shop,completed,unpaid
+ORD-10511,2026-10-03,Galih Firmansyah,082249919426,,Jaket Parasut Windbreaker,2,278000,83000,25000,498000,tiktok_shop,delivered,paid
+ORD-10636,2026-09-06,Ayu Laksana,089610974683,ayu.laksana636@example.id,Sarung Tenun Samarinda,1,185000,0,25000,210000,shopee,shipped,paid
+ORD-10652,2026-09-16,Nadia Permata,087729940502,nadia.permata652@gmail.com,Kemeja Batik Pekalongan,1,246000,12000,18000,252000,tiktok_shop,cancelled,unpaid
+ORD-10194,2026-11-04,Rizky Setiawan,087775998330,rizky.setiawan194@mail.id,Tas Ransel Kanvas,1,320000,0,15000,335000,shopee,pending,void
+ORD-10177,2026-11-21,Bayu Purba,085358412365,bayu.purba177@example.id,Jaket Parasut Windbreaker,1,278000,0,9000,287000,shopee,,unpaid
+ORD-10014,2026-09-05,Hadi Cahyono,089641944441,hadi.cahyono14@outlook.com,Mouse Wireless Ergonomis,2,150000,30000,30000,300000,shopee,delivered,paid
+ORD-10072,2026-11-01,Ayu Maharani,085886762164,ayu.maharani72@example.id,Kopi Arabika Gayo 250g,4,86000,51000,25000,293000,shopee,shipped,paid
+ORD-10880,2026-11-07,Rahmat Santoso,081220272507,rahmat.santoso880@outlook.com,Set Alat Masak Silikon,2,158000,0,25000,341000,tokopedia,shipped,paid
+ORD-10384,2026-09-30,Siti Ananda,085720667011,siti.ananda384@outlook.com,Powerbank 10000mAh Slim,1,210000,31000,22000,201000,shopee,delivered,paid
+ORD-10577,2026-10-04,Rahmat Lestari,089646819677,rahmat.lestari577@outlook.com,Powerbank 10000mAh Slim,1,210000,21000,30000,219000,shopee,delivered,paid
+ORD-10582,2026-11-28,Angga Halim,081269313284,angga.halim582@mail.id,Tumbler Stainless 500ml,1,96000,0,35000,131000,shopee,confirmed,paid
+ORD-10927,2026-09-27,Bagus Setiawan,085752530857,bagus.setiawan927@gmail.com,Blender Mini Portable USB,1,175000,0,35000,210000,shopee,delivered,paid
+ORD-10820,2026-10-06,Yudi Gunawan,082249909444,yudi.gunawan820@outlook.com,Blender Mini Portable USB,2,175000,17000,18000,351000,shopee,delivered,paid
+ORD-10029,2026-10-04,Citra Wicaksono,083815134794,citra.wicaksono29@example.id,Madu Hutan Sumbawa 500ml,2,164000,32000,9000,305000,tokopedia,shipped,paid
+ORD-10314,2026-09-21,Rizky Putra,081142704875,rizky.putra314@yahoo.co.id,Mouse Wireless Ergonomis,2,150000,0,12000,312000,shopee,delivered,paid
+ORD-10394,2026-11-11,Dewi Budiman,081929898606,dewi.budiman394@yahoo.co.id,Teh Hijau Matcha Premium,2,120000,24000,18000,234000,shopee,delivered,paid
+ORD-10335,2026-10-14,Indah Kurniawan,089566900650,indah.kurniawan335@example.id,Headset Bluetooth ANC,3,390000,0,30000,1200000,shopee,delivered,paid
+ORD-10005,2026-10-18,Hendro Laksana,083896977837,hendro.laksana5@outlook.com,Set Alat Masak Silikon,1,158000,7000,25000,176000,shopee,pending,unpaid
+ORD-10013,2026-11-06,Lestari Hakim,082240158366,lestari.hakim13@outlook.com,Skincare Serum Vitamin C,2,116000,0,9000,241000,tiktok_shop,delivered,paid
+ORD-10542,2026-10-24,Siti Pratama,089531746728,siti.pratama542@gmail.com,Rak Buku Kayu Minimalis,1,340000,0,15000,355000,shopee,delivered,paid
+ORD-10022,02 Okt 2026,Indah Nugraha,+6281968812137,indah.nugraha22@outlook.com,Sambal Roa Manado 200g,1,62000,9000,35000,88000,shopee,shipped,paid
+ORD-10002,11 Nov 2026,Dedi Susanto,087739587039,dedi.susanto2@gmail.com,Sandal Kulit Pria,2,224000,67000,25000,406000,tokopedia,delivered,paid
+ORD-10173,,Ahmad Cahyono,083882884346,ahmad.cahyono173@example.id,Kopi Arabika Gayo 250g,4,86000,34000,12000,322000,tiktok_shop,shipped,paid
