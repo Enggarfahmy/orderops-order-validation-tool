@@ -4,7 +4,7 @@ OrderOps is a web app that audits e-commerce order data the way a meticulous ope
 
 Built with **Python · Streamlit · pandas · DuckDB (SQL) · openpyxl**, with a 63-test pytest suite.
 
-<!-- LIVE DEMO LINK — added after Streamlit Cloud deploy -->
+**Live Demo: [orderops-tool.streamlit.app](https://orderops-tool.streamlit.app/)** — open it and click **Try with sample data + payments** to see the full audit instantly, no files needed.
 
 ## The Problem
 
